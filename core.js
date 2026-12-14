@@ -1,5 +1,5 @@
-/* SARING deterministic engine, v1.0.0-rc10.2 */
-export const VERSION='1.0.0-rc10.2', LIMIT=2000;
+/* SARING deterministic engine, v1.0.0-rc10.1 */
+export const VERSION='1.0.0-rc10.1', LIMIT=2000;
 export const modes=['Pangan kemasan','Minuman kemasan','Makanan siap konsumsi','Bahan mentah','Bumbu dan penyedap','Resep lengkap'];
 export const num=(v,{positive=false,max=1e9}={})=>{if(v===null||v===undefined||(typeof v==='string'&&!v.trim()))return null;if(typeof v!=='number'&&typeof v!=='string')throw Error('Tipe angka tidak valid');if(typeof v==='string'&&!/^\d+(\.\d+)?$/.test(v.trim()))throw Error('Gunakan angka desimal dengan titik tanpa pemisah ribuan');let n=Number(v);if(!Number.isFinite(n)||n<0||(positive&&n<=0)||n>max)throw Error('Angka di luar batas');return n};
 export const required=(v,opts)=>{let n=num(v,opts);if(n===null)throw Error('Angka wajib diisi');return n};

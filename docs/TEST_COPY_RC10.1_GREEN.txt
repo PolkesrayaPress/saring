@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: COPY-1: explicit single JSON fence, no prose, unchanged schema
+ok 1 - COPY-1: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 3.167574
+  type: 'test'
+  ...
+# Subtest: COPY-2: explicit single JSON fence, no prose, unchanged schema
+ok 2 - COPY-2: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 1.499446
+  type: 'test'
+  ...
+# Subtest: COPY-3: explicit single JSON fence, no prose, unchanged schema
+ok 3 - COPY-3: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 0.137266
+  type: 'test'
+  ...
+# Subtest: COPY-4: explicit single JSON fence, no prose, unchanged schema
+ok 4 - COPY-4: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 0.655812
+  type: 'test'
+  ...
+# Subtest: COPY-5: explicit single JSON fence, no prose, unchanged schema
+ok 5 - COPY-5: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 0.23389
+  type: 'test'
+  ...
+# Subtest: COPY-6: explicit single JSON fence, no prose, unchanged schema
+ok 6 - COPY-6: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 0.234662
+  type: 'test'
+  ...
+# Subtest: COPY-07 raw JSON and CRLF fenced response still accepted
+ok 7 - COPY-07 raw JSON and CRLF fenced response still accepted
+  ---
+  duration_ms: 0.304075
+  type: 'test'
+  ...
+# Subtest: COPY-08 reject extra prose, multiple blocks, malformed, non-object, wrong mode
+ok 8 - COPY-08 reject extra prose, multiple blocks, malformed, non-object, wrong mode
+  ---
+  duration_ms: 1.285776
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 106.643274

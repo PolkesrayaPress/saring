@@ -1,0 +1,176 @@
+TAP version 13
+# Subtest: COPY-1: explicit single JSON fence, no prose, unchanged schema
+not ok 1 - COPY-1: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 34.364742
+  type: 'test'
+  location: '/tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:4:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes('satu blok kode Markdown berbahasa JSON'))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:6:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: COPY-2: explicit single JSON fence, no prose, unchanged schema
+not ok 2 - COPY-2: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 0.291137
+  type: 'test'
+  location: '/tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:4:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes('satu blok kode Markdown berbahasa JSON'))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:6:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: COPY-3: explicit single JSON fence, no prose, unchanged schema
+not ok 3 - COPY-3: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 0.202314
+  type: 'test'
+  location: '/tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:4:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes('satu blok kode Markdown berbahasa JSON'))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:6:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: COPY-4: explicit single JSON fence, no prose, unchanged schema
+not ok 4 - COPY-4: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 0.217267
+  type: 'test'
+  location: '/tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:4:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes('satu blok kode Markdown berbahasa JSON'))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:6:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: COPY-5: explicit single JSON fence, no prose, unchanged schema
+not ok 5 - COPY-5: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 3.31068
+  type: 'test'
+  location: '/tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:4:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes('satu blok kode Markdown berbahasa JSON'))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:6:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: COPY-6: explicit single JSON fence, no prose, unchanged schema
+not ok 6 - COPY-6: explicit single JSON fence, no prose, unchanged schema
+  ---
+  duration_ms: 0.528433
+  type: 'test'
+  location: '/tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:4:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes('satu blok kode Markdown berbahasa JSON'))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring101/tests/personal-ai-copy-rc10.1.test.js:6:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: COPY-07 raw JSON and CRLF fenced response still accepted
+ok 7 - COPY-07 raw JSON and CRLF fenced response still accepted
+  ---
+  duration_ms: 3.748928
+  type: 'test'
+  ...
+# Subtest: COPY-08 reject extra prose, multiple blocks, malformed, non-object, wrong mode
+ok 8 - COPY-08 reject extra prose, multiple blocks, malformed, non-object, wrong mode
+  ---
+  duration_ms: 0.727291
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 2
+# fail 6
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 218.217535

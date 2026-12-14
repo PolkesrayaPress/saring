@@ -1,10 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {makePersonalPrompt,personalExample,parsePersonalJSON,assertImportMode} from '../personal-ai.js';
-for(const mode of [1,2,3,4,5,6])test(`COPY-${mode}: explicit single JSON fence, only fixed return notice, unchanged schema`,()=>{
+for(const mode of [1,2,3,4,5,6])test(`COPY-${mode}: explicit single JSON fence, no prose, unchanged schema`,()=>{
  const p=makePersonalPrompt(mode,'fixture');
  assert.ok(p.includes('satu blok kode Markdown berbahasa JSON'));
- assert.ok(p.includes('secara persis di luar blok kode')); assert.ok(p.includes('Jangan tulis teks lain, komentar, atau objek tambahan'));
+ assert.ok(p.includes('Jangan tulis teks di luar blok kode'));
  const f=p.match(/```json\n([\s\S]*?)\n```$/);
  assert.ok(f);const ex=JSON.parse(f[1]);assert.deepEqual(ex,personalExample(mode));
  assert.ok(Object.values(ex.nutrition).every(v=>v===null));
