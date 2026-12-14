@@ -1,0 +1,6 @@
+# Data review RC5
+- 10 PDFs / 905 PDF pages, 376 source/variant entries (284 DASHAT, 24 Kemenkes, 68 Progas variants of 34 menus). 308 entries have extracted ingredient fragments; 68 Progas variants lack ingredient extraction. 276 entries have at least one macro value candidate. Counts are not unique dishes and completeness is not certified.
+- Progas PDF p28 visually checked: sodium row 434.41 and 424.41 without explicit unit; keep raw and do not calculate. p32/p34 repeated raw sodium values, review required. p66 column arrangement review.
+- Kemenkes PDF p13 visually checked: 98 kcal and 45.1 g protein printed together; retained as source candidate and flagged, not corrected. Other macro-energy conflict flags are algorithmic triage, not confirmed source errors.
+- DASHAT Aceh cover/title indicate Aceh while copyright page indicates Jawa Timur. Use cover region pending review. Copyright and redistribution status unverified. No book images included.
+- All sodium_mg null; all rows PENDING and UNVERIFIED. Use for local review only; no transfer to calculator, no public distribution. Source file SHA-256 and page pointers are in separate JSON. Extraction based on text layer, no OCR; per-row visual reconciliation NOT_RUN.

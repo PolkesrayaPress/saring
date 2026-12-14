@@ -1,0 +1,24 @@
+v22.16.0
+PASS akg.js
+PASS alg-reference.js
+PASS app.js
+PASS atlas.js
+PASS catalog.js
+PASS converter.js
+PASS core.js
+PASS dayak-catalog.js
+PASS food-intelligence.js
+PASS harvest-review.js
+PASS help-content.js
+PASS label-review.js
+PASS local-intelligence.js
+PASS nutrition-tools.js
+PASS photo-manager.js
+PASS preventive.js
+PASS product-catalog.js
+PASS product-overlay.js
+PASS regulatory.js
+PASS santap-adapter.js
+PASS scan.js
+PASS storage.js
+PASS sw.js

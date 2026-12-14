@@ -1,0 +1,3 @@
+390 light OFF + harvest search; basis confirmation; calculator draft; state isolation; layout PASS
+390 dark OFF + harvest search; basis confirmation; calculator draft; state isolation; layout PASS
+Invalid JSON preserves prior dataset; explicit clear; no page errors PASS

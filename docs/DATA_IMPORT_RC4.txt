@@ -1,0 +1,15 @@
+{
+  "off": 1458,
+  "harvest": 328,
+  "sourceRecords": 1786,
+  "sourceCounts": {
+    "gizipedia": 226,
+    "nilaigizi": 102
+  },
+  "catalog": 9266,
+  "offExactStringMatches": 1458,
+  "offUnresolved100": 1434,
+  "offTransferBlocked": 54,
+  "harvestTransferBlocked": 25,
+  "offBarcodeExample": 1
+}
