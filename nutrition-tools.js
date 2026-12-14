@@ -8,10 +8,11 @@ export const PUBLIC_MENUS=Object.freeze([
  ['diary','Catat makanan','Lihat natrium dari catatan Anda.'],
  ['literacy','Belajar bijak garam','Kuis dan kebiasaan keluarga.']
 ].map(Object.freeze));
+export const PROFESSIONAL_MENUS=Object.freeze([...PUBLIC_MENUS,Object.freeze(['research','Evaluasi edukasi','Catat hasil tes awal dan akhir kegiatan edukasi.'])]);
 export const PUBLIC_PARENT=Object.freeze({hidden:'vision',database:'products',compare:'products',intelligence:'calculator',umami:'recipe',budget:'diary',family:'literacy'});
 export const modeOf=v=>v==='professional'?'professional':'public';
 export function routeForMode(route,mode){return modeOf(mode)==='public'&&route==='research'?'literacy':route;}
-export const menuParent=(route,mode)=>modeOf(mode)==='public'?(PUBLIC_PARENT[route]??route):(['products','intelligence'].includes(route)?'database':route);
+export const menuParent=(route,mode)=>PUBLIC_PARENT[routeForMode(route,mode)]??routeForMode(route,mode);
 const sameUnit=u=>{if(!['g','ml'].includes(u))throw Error('Pilih satuan gram atau mL.');return u};
 const portionCount=v=>{const p=required(v,{positive:true,max:10000});if(!Number.isInteger(p))throw Error('Jumlah porsi harus bilangan bulat positif.');return p};
 export function packagedSodium({mg,serving,unit,amount,amountUnit,portions}){
