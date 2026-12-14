@@ -1,3 +1,10 @@
+
+## RC5: Referensi resep Nusantara (telaah lokal)
+- Di menu Masak lebih sehat / Kurangi garam resep, buka Referensi resep Nusantara. Impor `SARING_RESEP_NUSANTARA_REVIEW.json` yang dikirim terpisah. 376 entri kandidat, 10 sumber, termasuk 68 varian Progas dari 34 menu. Tidak ada data resep baru yang dibundel ke aplikasi.
+- Cari berdasarkan nama/bahan, sumber dan kelompok sasaran. Angka natrium mentah tanpa satuan tetap tidak terverifikasi; semua `sodium_mg` null. Bahan mungkin tidak lengkap, nilai gizi lain perlu telaah. Tidak ada pemindahan angka atau bahan ke kalkulator.
+- Pasang hanya pada salinan lengkap RC4 yang sudah berjalan: backup file dan catatan, tutup tab, timpa anggota UPDATE RC5 sesuai path. Jangan mengekstrak UPDATE ini sebagai aplikasi mandiri. Uji staging, kedua mode, impor, hapus sesi, fungsi lama dan cache. Rollback dengan memulihkan seluruh RC4 termasuk file service worker dan cache setelah backup; hapus file baru recipe-review.js dan tests/recipe-review-rc5.test.js bila perlu.
+- Kandidat uji lokal, bukan STABLE; full RC4 tidak tersedia di batch ini. Hak publikasi belum dikonfirmasi. Jangan unggah JSON resep ke repo publik.
+
 # Sumber database SARING
 
 Katalog `2026-12-05.2` adalah snapshot referensi natrium, bukan hasil pengujian laboratorium SARING. Nilai tidak diketahui tetap `null`; nol FDA dapat merupakan pembulatan. Referensi Kanada dan AS tidak otomatis cocok dengan produk atau resep Indonesia. Konfirmasikan identitas, jenis pengolahan, basis dan porsi.
@@ -60,3 +67,6 @@ BPOM 10/2026 Lampiran III hlm 55–56: 39 baris × 6 kelompok, 234 sel termasuk 
 
 ## RC3: Gizipedia dan NilaiGizi.id
 Hasil Harvester tanggal 11 Desember 2026 ditelaah sebagai data sekunder terpisah. Tidak ada data mentah atau staging dibundel di aplikasi; izin redistribusi tidak terverifikasi. Lihat docs/HARVEST_DATA_RC3.md. Jangan mengambil skor Nutri-Level pihak ketiga sebagai klasifikasi resmi. Tidak ada barcode pada batch ini.
+
+## RC4: Overlay lokal
+Sumber tambahan: staging OFF Indonesia (1.458 kandidat, ODbL-1.0 dinyatakan pada file; kewajiban lisensi distribusi perlu dipenuhi), Gizipedia (226) dan NilaiGizi.id (102). Ketiganya tidak dibundel. Shelfpedia tidak lagi ditargetkan sebagai sumber pengayaan terpisah karena turunan OFF; catatan historis tidak dihapus. Perbedaan entitas, basis, kondisi produk dan hak redistribusi tidak direkonsiliasi otomatis. Tidak ada promosi otomatis ke katalog bawaan. Audit angka struktur bukan validasi label, ilmiah atau hak pakai.

@@ -1,3 +1,29 @@
+# RC8 FULL: Personal AI Edition (uji terbatas)
+
+API gateway RC7 dinonaktifkan dari alur aktif. NutriBestie AI pribadi opsional menggunakan salin instruksi, unggah manual di AI pilihan pengguna, dan impor JSON; OCR/manual tetap tersedia. Enam kegiatan utama pada kedua mode, ditambah Evaluasi edukasi pada mode profesional. Semua URL lama dan modul tetap tersedia sesuai mode. Lihat `docs/SARING_RC8_PANDUAN.md`. Bagian RC7/RC6 di bawah merupakan riwayat, bukan petunjuk instalasi RC8. Jangan publikasi sebelum validasi domain, runtime, keamanan dan hak sumber.
+
+# RC7 FULL: NutriBestie Adaptive AI Gateway (uji terbatas)
+
+Gunakan aplikasi RC7 dan Worker RC7 bersama. Panduan `docs/SARING_RC7_PANDUAN_API.md`. Gemini perlu konfirmasi proyek Free Tier tanpa penagihan; status konfigurasi tidak membuktikan koneksi. Jeda lokal Worker bukan kuota global. Tidak ada penambahan provider, perubahan database, rumus atau palet. RC6 dan versi lebih lama di bawah merupakan riwayat. Rollback ke RC6 FULL dan Worker RC6 secara berpasangan. Jangan publikasi sebelum gate hak, runtime, keamanan dan domain selesai.
+
+# RC6 FULL: NutriBestie dual API (uji terbatas)
+
+Panel Periksa foto & label menyediakan Gemini dan OpenRouter Free lewat gateway Worker terpisah. Kunci API di secret server, token akses hanya di memori halaman. Baca `docs/SARING_RC6_PANDUAN_API.md`. Tidak ada aktivasi otomatis, tidak ada perubahan data atau kalkulator. RC5 FULL di bawah adalah riwayat, bukan langkah instalasi RC6. Rollback ke RC5 FULL setelah cadangan. Tidak untuk publik sebelum gate hak sumber dan domain terpenuhi.
+
+## RC5 FULL: rekonstruksi paket lokal (2026-12-14)
+Paket FULL ini dirakit dari enam PART RC2, lalu UPDATE RC3, RC4, RC5 secara berurutan. Tidak perlu memasang update satu per satu bila menggunakan FULL ini. Versi runtime tetap 1.0.0-rc5. Gunakan hanya untuk uji lokal/staging yang aksesnya terbatas. Jangan unggah ke repository publik atau hosting publik sebelum hak seluruh sumber dipastikan. Ekstrak isi ZIP ke direktori staging baru; jalankan melalui hosting HTTP/HTTPS yang berizin, bukan membuka index.html langsung melalui file://. Simpan cadangan JSON catatan dan salinan file RC4 terlebih dahulu. Tutup tab lama; pastikan semua file berasal dari paket yang sama sebelum membuka kembali. Buka Masak Lebih Sehat > Referensi resep Nusantara, impor file SARING_RESEP_NUSANTARA_REVIEW.json terpisah. Data 376 entri masih telaah, tidak masuk kalkulator dan hilang saat sesi berakhir.
+Rollback: tutup tab, pulihkan seluruh RC4 dari paket FULL-Reconstructed yang disertakan terpisah, gunakan kembali cache versi yang sesuai pada origin/scope staging, cek catatan sebelum/sesudah. Jangan hapus storage pengguna tanpa backup. Hasil tes sebelumnya adalah historis; pemeriksaan saat ini hanya struktur, hash, referensi statis, dan sintaks, bukan eksekusi aplikasi. Lihat manifest rekonstruksi eksternal dan TEST_REPORT. Hak redistribusi, validasi ahli, regresi penuh dan PWA native belum ditutup.
+
+---
+Dokumentasi pengembangan sebelum rekonstruksi FULL (termasuk petunjuk paket UPDATE):
+
+
+## RC5: Referensi resep Nusantara (telaah lokal)
+- Di menu Masak lebih sehat / Kurangi garam resep, buka Referensi resep Nusantara. Impor `SARING_RESEP_NUSANTARA_REVIEW.json` yang dikirim terpisah. 376 entri kandidat, 10 sumber, termasuk 68 varian Progas dari 34 menu. Tidak ada data resep baru yang dibundel ke aplikasi.
+- Cari berdasarkan nama/bahan, sumber dan kelompok sasaran. Angka natrium mentah tanpa satuan tetap tidak terverifikasi; semua `sodium_mg` null. Bahan mungkin tidak lengkap, nilai gizi lain perlu telaah. Tidak ada pemindahan angka atau bahan ke kalkulator.
+- Pasang hanya pada salinan lengkap RC4 yang sudah berjalan: backup file dan catatan, tutup tab, timpa anggota UPDATE RC5 sesuai path. Jangan mengekstrak UPDATE ini sebagai aplikasi mandiri. Uji staging, kedua mode, impor, hapus sesi, fungsi lama dan cache. Rollback dengan memulihkan seluruh RC4 termasuk file service worker dan cache setelah backup; hapus file baru recipe-review.js dan tests/recipe-review-rc5.test.js bila perlu.
+- Kandidat uji lokal, bukan STABLE; full RC4 tidak tersedia di batch ini. Hak publikasi belum dikonfirmasi. Jangan unggah JSON resep ke repo publik.
+
 <p align="center"><img src="assets/icon-192.png" alt="Logo SARING" width="112"></p>
 
 # SARING | Saring Sebelum Memilih
@@ -6,7 +32,7 @@
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `1.0.0-rc2` · **Status:** Kandidat rilis uji terbatas · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `1.0.0-rc8` · **Status:** Kandidat rilis uji terbatas · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
@@ -344,5 +370,16 @@ Pada modul 01 Periksa foto dan label, buka panel BPOM 10/2026. Pilih format labe
 ## RC1: tabel ALG dan sumber produk kemasan
 Pada Periksa foto dan label pilih Tabel ALG lengkap (39 komponen, enam kelompok, Lampiran III halaman 55–56). Nilai tidak ditetapkan bukan nol; batas kolesterol bukan penyebut persentase. Mesin persentase natrium dan AKG tiga mineral tetap sama. Pada Cari produk kemasan buka Telaah data label tambahan untuk delapan rujukan dan telaah file JSON opsional. File hanya tersedia pada halaman aktif, tidak menimpa katalog, tidak disimpan ke catatan konsumsi. Lihat [petunjuk dan sumber](docs/PRODUCT_DATA_RC1.md). Paket tidak membawa angka natrium baru dari situs eksternal. AKG lengkap, seluruh takaran saji, Logo Pilihan Lebih Sehat, OCR mandiri masih ditunda. Jangan publikasikan paket sebelum hak dan validasi ahli/native selesai.
 
-## RC3: Database hasil Harvester (telaah lokal)
-Mode Tenaga Kesehatan > Cari produk kemasan > Database hasil Harvester. Pilih JSON staging yang diberikan terpisah, telaah dan cari produk. Cocokkan dengan label sebelum simulasi. Data tidak mengganti katalog/diari, tidak disimpan setelah berpindah halaman. Jangan unggah data staging ke repo publik. Lihat docs/HARVEST_DATA_RC3.md. RC3 kandidat uji terbatas, rollback RC2 setelah backup.
+## Riwayat RC3: Database hasil Harvester (telaah lokal)
+Mode Tenaga Kesehatan > Cari produk kemasan > Database hasil Harvester. Pilih JSON staging yang diberikan terpisah, telaah dan cari produk. Cocokkan dengan label sebelum simulasi. Data tidak mengganti katalog/diari, tidak disimpan setelah berpindah halaman. Jangan unggah data staging ke repo publik. Lihat docs/HARVEST_DATA_RC3.md. RC3 adalah baseline historis. Mekanisme RC4 menggantikannya seperti dijelaskan di bawah.
+
+## RC4: Pencarian data tambahan dan draf kalkulator
+1. Untuk pembaruan dari RC3 asli, cadangkan catatan SARING dan timpa file sesuai struktur ZIP UPDATE pada lingkungan uji. Jangan hapus site data. Tutup tab lama dan muat ulang saat online; pastikan footer v1.0.0-rc4.
+2. Buka Bijak Berbelanja / Cari Produk Kemasan, lalu Cari informasi natrium tambahan. Pada mode Masyarakat, buka bagian Muat file data lokal.
+3. Pilih file staging `SARING-OFF-Indonesia-1458-kandidat-staging.json`, klik Muat data. Ulangi untuk `SARING-Harvest-328-staging.json`. Kedua file disediakan terpisah dari ZIP aplikasi, hanya untuk telaah lokal. Tidak menerima CSV mentah, file Shelfpedia atau skema lain.
+4. Cari nama, merek atau barcode. Data bawaan dan tambahan tetap tampil terpisah. Nama mirip tidak dianggap produk identik; data Harvester tidak punya barcode.
+5. Buka kandidat, cocokkan label asli termasuk kondisi produk. Untuk OFF pilih angka yang sama dengan label, tentukan g/mL; jika basis per sajian isi ukuran sajian yang benar. Untuk angka per 100 g/mL, ukuran acuan 100, bukan ukuran sajian konsumen. Jangan tebak basis. Jika ada flag konflik atau label berbeda, isi manual dari label.
+6. Isi jumlah dan konfirmasi untuk simulasi, atau Buka kalkulator dengan draf. Kalkulator menerima draf acuan, bukan catatan konsumsi; periksa dan konfirmasi kembali sebelum menghitung.
+7. Data tambahan tersedia sepanjang tab/sesi aplikasi, termasuk setelah pindah menu atau mode. Reload/tab ditutup menghapus data tambahan. Kosongkan data tambahan untuk menghapusnya dari sesi. File gagal tidak mengganti data sebelumnya. Pilihan mode dan penyimpanan catatan lama tidak berubah.
+
+Rollback: cadangkan catatan; tutup tab aplikasi; kembalikan seluruh file RC3 asli (gunakan snapshot/repo terverifikasi), termasuk version/cache, hapus hanya file tambahan RC4 dari deployment uji bila diperlukan. Jangan menghapus IndexedDB/site data. RC4 tetap kandidat uji terbatas, tidak ada izin publikasi atau STABLE. Lihat docs/TEST_REPORT.md dan docs/SARING_SCOPE_RC4.md.

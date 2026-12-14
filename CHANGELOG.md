@@ -1,3 +1,37 @@
+# RC8 | 1.0.0-rc8 (2026-12-14)
+
+- Nonaktifkan gateway API dari entry point dan precache; arsip client RC7 tetap tidak terhubung.
+- Satukan prompt, tautan AI pribadi, JSON dan pemeriksaan dalam satu panel opsional; alternatif salin manual, JSON fence, dan pemeriksaan mode.
+- Enam kegiatan bersama, satu evaluasi profesional; submenu di bagian atas, footer dan beranda mengikuti mode. URL, database, CSS, formula dan penyimpanan dipertahankan.
+- Cache/version RC8; uji terbatas, bukan STABLE.
+
+# RC7 | 1.0.0-rc7 (2026-12-14)
+
+- Registry tetap Gemini/OpenRouter Free, konfirmasi Free Tier Gemini, capability gate dan konfigurasi aktif/nonaktif.
+- Cooldown isolate pada 429/5xx/network, bounded fallback dan metadata model requested/reported.
+- Status konfigurasi tanpa upstream, protokol RC7, persetujuan foto dibatalkan jika konfigurasi berubah, batas respons gateway.
+- Pilot terbatas; tidak ada jaminan billing/kuota atau audit domain, live API dan browser native belum ditutup.
+
+# RC6 | 1.0.0-rc6 (2026-12-14)
+
+- NutriBestie dual API via gateway terpisah, mode manual/otomatis, tes koneksi sintetis, persetujuan foto, validasi draf dan token sesi.
+- Preservasi menu, CSS, data, formula; cache RC6; update FAQ dan dokumentasi.
+- Kandidat uji terbatas. Live API, full runtime, domain/rights belum ditutup.
+
+# RC5 | 1.0.0-rc5 (2026-12-14)
+
+- Panel telaah lokal Nusantara, validasi JSON, pencarian dan provenance. Tidak ada perubahan formula atau penyimpanan.
+- Dataset terpisah; hak dan unit natrium belum diverifikasi.
+- UPDATE parsial, bukan FULL.
+
+# RC4 | 1.0.0-rc4 (2026-12-13)
+
+- Pencarian kandidat natrium lokal bersama untuk dua mode: OFF Indonesia dan staging Gizipedia/NilaiGizi.id, tanpa Shelfpedia baru.
+- Validasi angka mentah OFF, GTIN, basis, sumber dan konflik; per 100 g/mL tidak ditebak.
+- Draf kalkulator setelah konfirmasi label; konfirmasi kalkulator tetap wajib.
+- Penyimpanan tambahan hanya dalam sesi, tidak mengubah katalog atau data pribadi.
+- Version/cache diperbarui; 150 aset lama identik. Kandidat uji terbatas, tidak ada deployment.
+
 # RC2 | 1.0.0-rc2 (2026-12-11)
 
 - Enam kegiatan masyarakat dan 12 modul tenaga kesehatan; preferensi lokal, navigasi dan footer adaptif.
@@ -187,3 +221,6 @@
 ## v1.0.0-rc3 (2026-12-11) - local harvested product review
 - Professional-only optional staging importer for Gizipedia and NilaiGizi, with source filtering, confirmation-gated calculation, strict provenance/URL and null handling. Base catalogue/diary unchanged.
 - Separate staging delivery; no scraped dataset in deployable application. 328 source records after deduplication; publication remains blocked by rights and scientific review.
+
+## RC5 FULL reconstruction | 2026-12-14
+- Assemble exact supplied RC2 parts and RC3/RC4/RC5 updates. Runtime unchanged. Correct stale RC4 cache expectation in C08 only. Add full assembly/rollback documentation. No functional regression or deployment claim.
