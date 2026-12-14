@@ -1,0 +1,33 @@
+{
+  "changed": [
+    "CHANGELOG.md",
+    "README.md",
+    "app.js",
+    "core.js",
+    "docs/SARING_PROJECT_STATE.md",
+    "index.html",
+    "package.json",
+    "recipe-review.js",
+    "sw.js",
+    "tests/catalog.test.js",
+    "tests/hardening-alpha29.test.js",
+    "tests/ui-static.test.js"
+  ],
+  "added_before_report": [
+    "docs/SARING_RC9_PANDUAN.md",
+    "docs/SARING_SCOPE_RC9.md",
+    "docs/TEST_DATA_RC9.txt",
+    "docs/TEST_RECIPE_MAPPING_RC9.txt",
+    "recipe-mapping.js",
+    "tests/recipe-mapping-rc9.test.js"
+  ],
+  "removed": [],
+  "assets_identical": 150,
+  "syntax_checked": 62,
+  "precache_paths": 67,
+  "app_diff_only_mount_argument": true,
+  "core_diff_only_version": true,
+  "schema_validator_identical": true,
+  "preserved_personal_ai_css_storage_navigation": true
+}
+Static assertions, not browser/runtime proof. No archive scripts executed.

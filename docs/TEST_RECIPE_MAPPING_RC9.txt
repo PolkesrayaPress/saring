@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: M01 keeps original and decimal quantity text, no conversion
+ok 1 - M01 keeps original and decimal quantity text, no conversion
+  ---
+  duration_ms: 3.368605
+  type: 'test'
+  ...
+# Subtest: M02 explicit food state not erased
+ok 2 - M02 explicit food state not erased
+  ---
+  duration_ms: 0.289395
+  type: 'test'
+  ...
+# Subtest: M03 generic food ambiguous across states
+ok 3 - M03 generic food ambiguous across states
+  ---
+  duration_ms: 0.205539
+  type: 'test'
+  ...
+# Subtest: M04 no substring substitution or assumed synonym
+ok 4 - M04 no substring substitution or assumed synonym
+  ---
+  duration_ms: 0.184177
+  type: 'test'
+  ...
+# Subtest: M05 duplicate fragments flagged not dropped
+ok 5 - M05 duplicate fragments flagged not dropped
+  ---
+  duration_ms: 0.333261
+  type: 'test'
+  ...
+# Subtest: M06 numeric zero distinguished from unknown, no numeric value output
+ok 6 - M06 numeric zero distinguished from unknown, no numeric value output
+  ---
+  duration_ms: 0.274072
+  type: 'test'
+  ...
+# Subtest: M07 empty ingredients and raw sodium remain unverified
+ok 7 - M07 empty ingredients and raw sodium remain unverified
+  ---
+  duration_ms: 0.572311
+  type: 'test'
+  ...
+# Subtest: M08 bounded displayed results and full count
+ok 8 - M08 bounded displayed results and full count
+  ---
+  duration_ms: 0.331779
+  type: 'test'
+  ...
+# Subtest: M09 source issue filter
+ok 9 - M09 source issue filter
+  ---
+  duration_ms: 0.499592
+  type: 'test'
+  ...
+# Subtest: M10 valid strict legacy import; unchanged raw sodium
+ok 10 - M10 valid strict legacy import; unchanged raw sodium
+  ---
+  duration_ms: 1.493726
+  type: 'test'
+  ...
+# Subtest: M11 rejects injected sodium, units, status, out-of-range page and duplicate
+ok 11 - M11 rejects injected sodium, units, status, out-of-range page and duplicate
+  ---
+  duration_ms: 2.468101
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 120.877337
