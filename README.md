@@ -1,4 +1,7 @@
-## RC11.1 Nusantara Recipe Intelligence (current candidate)
+# RC11.2 | Resep Nusantara siap dibuka (KANDIDAT STAGING TERBATAS)
+Menu Resep Nusantara langsung tersedia pada kedua mode dan dari Masak lebih sehat. Katalog 376 entri kandidat otomatis dimuat dari aset lokal aplikasi; pengguna tidak perlu impor, simpan, atau hapus file. Data 308 entri berisi fragmen bahan; 68 entri belum memiliki rincian bahan. Seluruh angka gizi dari sumber tambahan telah dikosongkan pada salinan katalog, sumber asli tidak diubah. Hanya bahan terpilih dan sudah diperiksa dapat masuk sebagai draf kosong. Tidak ada API baru. 75 resep Kalimantan Tengah tetap pada Masak lebih sehat. Katalog tambahan masih PENDING/UNVERIFIED; paket ini hanya untuk uji lokal/staging terbatas, JANGAN unggah ke repository publik atau Pages sebelum hak penggunaan diverifikasi. Lihat docs/SARING_RC11.2_PANDUAN.md. Riwayat versi di bawah bukan petunjuk penggunaan aktif.
+
+## RC11.1 Nusantara Recipe Intelligence (historical)
 Katalog telaah Nusantara dapat diingat lokal setelah impor dengan persetujuan; hanya nama/fragmen bahan yang dipilih ditransfer sebagai draf kosong. Tidak ada dataset tambahan dalam paket, angka gizi terverifikasi atau API. Lihat `docs/SARING_RC11.1_PANDUAN.md`. Riwayat versi di bawah tetap historis.
 
 # RC10.2 FULL: Petunjuk kembali ke SARING (uji terbatas)

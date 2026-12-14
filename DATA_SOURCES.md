@@ -1,3 +1,6 @@
+# RC11.2: Katalog Resep Nusantara (staging terbatas)
+Katalog otomatis `assets/datasets/nusantara-recipes.json` merupakan turunan dari `SARING_RESEP_NUSANTARA_REVIEW.json` (SHA256 47b4a1d677c0cf169f81d0dc2909e4cf8440cb81b21c8e9aff3315774defdf55). 376 kandidat dari 10 dokumen; 3.258 fragmen bahan pada 308 entri; 68 tanpa rincian. Semua bidang angka gizi dan nilai natrium sumber dikosongkan; porsi tercatat hanya sebagai referensi. Sumber, halaman dan status PENDING/UNVERIFIED dipertahankan. Tidak ada izin redistribusi atau validasi ilmiah baru. Jangan publikasikan aset ini atau paket FULL/UPDATE sebelum hak penggunaan diverifikasi. Informasi RC5 di bawah merupakan riwayat, bukan alur pengguna aktif.
+
 
 ## RC5: Referensi resep Nusantara (telaah lokal)
 - Di menu Masak lebih sehat / Kurangi garam resep, buka Referensi resep Nusantara. Impor `SARING_RESEP_NUSANTARA_REVIEW.json` yang dikirim terpisah. 376 entri kandidat, 10 sumber, termasuk 68 varian Progas dari 34 menu. Tidak ada data resep baru yang dibundel ke aplikasi.

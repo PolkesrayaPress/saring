@@ -5,6 +5,7 @@ export const PUBLIC_MENUS=Object.freeze([
  ['calculator','Hitung natrium','Hitung jumlah dari label dan porsi.'],
  ['products','Bijak berbelanja','Cari dan bandingkan makanan.'],
  ['recipe','Masak lebih sehat','Coba kurangi garam dalam resep.'],
+ ['nusantara','Resep Nusantara','Cari masakan, lihat bahan, dan coba hitung natrium.'],
  ['diary','Catat makanan','Lihat natrium dari catatan Anda.'],
  ['literacy','Belajar bijak garam','Kuis dan kebiasaan keluarga.']
 ].map(Object.freeze));

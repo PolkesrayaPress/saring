@@ -1,3 +1,10 @@
+# 1.0.0-rc11.2 | Candidate staging terbatas
+- Menu Resep Nusantara berdiri sendiri di sidebar, beranda, footer dan tautan Masak lebih sehat pada kedua mode; 7/8 menu utama. Rute lama tetap.
+- Pemuatan otomatis katalog 376 entri dari aset aplikasi, tanpa impor JSON atau menu penyimpanan resep untuk pengguna. Pencarian nama/bahan, wilayah, pagination, status gagal dan coba lagi; filter telaah lanjutan khusus tenaga kesehatan.
+- Semua angka gizi sumber tambahan dikosongkan pada katalog turunan, sumber/halaman dan fragmen bahan dipertahankan. Draf bahan tanpa angka/satuan/porsi; konfirmasi manusia tetap wajib.
+- Entry point dan modul berubah menggunakan query versi; cache PWA diperbarui. Kode lama yang mungkin tersimpan tidak dihapus secara destruktif. Tidak ada perubahan formula, storage, AI, CSS atau data Dayak.
+- Hak redistribusi belum terkonfirmasi, domain/browser/regresi menyeluruh belum lulus. Paket hanya uji lokal/staging terbatas.
+
 # 1.0.0-rc10.2 | Candidate
 - Petunjuk kembali ke SARING setelah blok JSON pada keenam mode.
 - Parser menerima petunjuk tetap persis hanya setelah satu blok; prosa bebas tetap ditolak.
