@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: N01 gateway HTTPS worker origin only
+ok 1 - N01 gateway HTTPS worker origin only
+  ---
+  duration_ms: 4.38104
+  type: 'test'
+  ...
+# Subtest: N02 client rejects malformed, wrong mode, negative and ambiguous basis
+ok 2 - N02 client rejects malformed, wrong mode, negative and ambiguous basis
+  ---
+  duration_ms: 4.833483
+  type: 'test'
+  ...
+# Subtest: N03 client clears nutrition of dishes, unknown remains null
+ok 3 - N03 client clears nutrition of dishes, unknown remains null
+  ---
+  duration_ms: 1.122813
+  type: 'test'
+  ...
+# Subtest: N04 fetch contract, no credentials/caching/redirect and provider identity
+ok 4 - N04 fetch contract, no credentials/caching/redirect and provider identity
+  ---
+  duration_ms: 44.304413
+  type: 'test'
+  ...
+# Subtest: N05 errors redacted, no false success
+ok 5 - N05 errors redacted, no false success
+  ---
+  duration_ms: 2.744593
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 277.522609

@@ -1,0 +1,4 @@
+FAIL T01 no gateway import/mount/precache
+FAIL T02 personal prompt panel + parser + selected-mode guard
+FAIL T03 common menu and professional evaluation
+FAIL T04 RC8 version/cache

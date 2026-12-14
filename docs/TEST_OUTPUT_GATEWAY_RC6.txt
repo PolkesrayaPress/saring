@@ -1,0 +1,76 @@
+TAP version 13
+# Subtest: G01 Gemini primary one call, no provider key in response, no cache
+ok 1 - G01 Gemini primary one call, no provider key in response, no cache
+  ---
+  duration_ms: 72.666086
+  type: 'test'
+  ...
+# Subtest: G02 429 fallback exactly once, fixed free router, correct image and header
+ok 2 - G02 429 fallback exactly once, fixed free router, correct image and header
+  ---
+  duration_ms: 2.697143
+  type: 'test'
+  ...
+# Subtest: G03 manual OpenRouter only
+ok 3 - G03 manual OpenRouter only
+  ---
+  duration_ms: 1.925925
+  type: 'test'
+  ...
+# Subtest: G04 bad origin/token/consent/mode blocked before fetch
+ok 4 - G04 bad origin/token/consent/mode blocked before fetch
+  ---
+  duration_ms: 4.095332
+  type: 'test'
+  ...
+# Subtest: G05 no fallback on auth, refusal, broken JSON or non-200 request
+ok 5 - G05 no fallback on auth, refusal, broken JSON or non-200 request
+  ---
+  duration_ms: 4.099332
+  type: 'test'
+  ...
+# Subtest: G06 dish mode never yields nutrition or basis
+ok 6 - G06 dish mode never yields nutrition or basis
+  ---
+  duration_ms: 0.290447
+  type: 'test'
+  ...
+# Subtest: G07 strict numbers, no basis inference, correct mode
+ok 7 - G07 strict numbers, no basis inference, correct mode
+  ---
+  duration_ms: 0.574728
+  type: 'test'
+  ...
+# Subtest: G08 separate synthetic connection test no image
+ok 8 - G08 separate synthetic connection test no image
+  ---
+  duration_ms: 1.513779
+  type: 'test'
+  ...
+# Subtest: G09 preflight origin and limited methods
+ok 9 - G09 preflight origin and limited methods
+  ---
+  duration_ms: 0.750287
+  type: 'test'
+  ...
+# Subtest: G10 request size capped and manual mode no fallback on quota
+ok 10 - G10 request size capped and manual mode no fallback on quota
+  ---
+  duration_ms: 16.718297
+  type: 'test'
+  ...
+# Subtest: G11 double failure redacted and limited to two calls
+ok 11 - G11 double failure redacted and limited to two calls
+  ---
+  duration_ms: 1.405054
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 237.279809

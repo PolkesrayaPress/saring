@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: N701 valid URL and token, RC7 protocol, no browser cookies/referrer/cache
+ok 1 - N701 valid URL and token, RC7 protocol, no browser cookies/referrer/cache
+  ---
+  duration_ms: 42.452693
+  type: 'test'
+  ...
+# Subtest: N702 mismatched version and requested/reported provider identity rejected
+ok 2 - N702 mismatched version and requested/reported provider identity rejected
+  ---
+  duration_ms: 3.579397
+  type: 'test'
+  ...
+# Subtest: N703 status validates exact distinct providers, no quota claim, no image in request
+ok 3 - N703 status validates exact distinct providers, no quota claim, no image in request
+  ---
+  duration_ms: 2.62352
+  type: 'test'
+  ...
+# Subtest: N704 errors are mapped, raw upstream detail not displayed
+ok 4 - N704 errors are mapped, raw upstream detail not displayed
+  ---
+  duration_ms: 3.074197
+  type: 'test'
+  ...
+# Subtest: N705 dish no numbers, label unknown/null, zero literal, basis validation
+ok 5 - N705 dish no numbers, label unknown/null, zero literal, basis validation
+  ---
+  duration_ms: 0.487482
+  type: 'test'
+  ...
+# Subtest: N706 non-worker destinations and invalid token never fetch
+ok 6 - N706 non-worker destinations and invalid token never fetch
+  ---
+  duration_ms: 0.5586
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 194.047883

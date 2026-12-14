@@ -1,0 +1,8 @@
+PASS assets identical: 150/150
+PASS CSS, core except version, storage/OCR/recipe/domain and archived client byte-preserved
+PASS local import graph 23 reachable modules, 36 import edges; no gateway client
+PASS menu coverage 6 common, 1 professional evaluation; all 12 legacy professional route IDs retained; related routes present
+PASS 66/66 precache paths exist
+PASS 60/60 JavaScript syntax parses
+PASS zero deleted baseline files; changed 13 baseline paths: CHANGELOG.md, README.md, app.js, core.js, help-content.js, index.html, nutrition-tools.js, package.json, sw.js, tests/catalog.test.js, tests/hardening-alpha29.test.js, tests/rc2.test.js, tests/ui-static.test.js
+Added before reports: docs/SARING_SCOPE_RC8.md, docs/TEST_PERSONAL_AI_RC8.txt, docs/TEST_RED_RC8.txt, docs/TEST_STATIC_RC8.txt, personal-ai.js, tests/personal-ai-rc8.test.js

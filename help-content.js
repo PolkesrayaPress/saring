@@ -8,7 +8,7 @@ export const GUIDE = [
       "Pilih jenis makanan: makanan kemasan, minuman kemasan, makanan siap makan, bahan mentah, bumbu, atau resep lengkap. Pilihan ini menentukan cara aplikasi menangani angka natrium.",
       "Jika ada kemasan, foto bagian Informasi Nilai Gizi dan daftar komposisi. Pastikan angka, satuan mg, dan takaran saji terlihat jelas. Anda boleh memilih beberapa foto (maksimal 6, masing-masing 10 MB).",
       "Tekan Baca teks foto bila tersedia, pilih satu hasil foto dan tekan Gunakan teks foto terpilih. Koreksi teks terlebih dahulu. Jika tidak berhasil, ketik sendiri baris natrium, takaran saji dan jumlah sajian per kemasan seperti tertulis pada label, lalu tekan Cari angka natrium. SARING menyarankan angka yang jelas terbaca; periksa kembali semua isian dan pilih sendiri apakah angka berlaku per sajian atau per 100 g/mL. Masukkan komposisi pada kolom bahan.",
-      "Bila ingin bantuan AI, tekan Salin instruksi AI. Buka layanan AI pilihan Anda, unggah foto tanpa informasi pribadi, tempel instruksi, lalu salin jawaban berbentuk JSON (teks data berformat khusus) ke kolom hasil AI pada bagian Bantuan AI (opsional) di SARING, lalu tekan Periksa data AI. Langkah ini opsional.",
+      "Bila ingin bantuan AI, buka NutriBestie AI pribadi (opsional), salin instruksi, buka AI pilihan Anda, unggah foto tanpa informasi pribadi, tempel instruksi, lalu salin jawaban JSON ke kolom hasil AI di panel yang sama dan tekan Periksa data AI. Tidak perlu API key.",
       "Periksa nama produk, angka natrium, apakah angka tersebut per sajian atau per 100 g/mL, serta jumlah yang benar-benar akan dimakan. Isi kolom tambahan jika datanya tersedia. Jangan mengisi 0 jika angka tidak diketahui.",
       "Centang kotak konfirmasi setelah cocok dengan label, lalu tekan Hitung dan tampilkan hasil. Pilih Rencanakan sebelum makan untuk membawa jumlah natrium ke rencana harian, atau Siapkan catatan makan bila sudah dikonsumsi. Periksa kembali sebelum menyimpan. Gunakan Periksa natrium tersembunyi untuk membaca bahan. Untuk hidangan gunakan Hitung bahan dan porsi. Panel referensi BPOM 10/2026 menyediakan persen ALG natrium dan simulasi Nutri-Level khusus minuman; baca syarat dan konfirmasi label. Hasil tidak otomatis masuk catatan makan."
     ],
@@ -239,7 +239,7 @@ export const FAQ = [
   ],
   [
     "Haruskah saya membuka NutriBestie atau SANTAP?",
-    "Tidak. SARING adalah aplikasi mandiri. NutriBestie dan SANTAP merupakan referensi pengembangan. Bantuan AI eksternal hanya salah satu pilihan untuk membaca foto."
+    "Tidak. SARING mandiri. Panel NutriBestie AI pribadi opsional memakai AI pilihan pengguna melalui salin instruksi dan impor JSON. SARING tidak mengirim foto ke AI dan tidak membutuhkan API key. OCR, input manual, dan impor JSON SANTAP tetap tersedia."
   ],
   [
     "Apakah saya perlu memasukkan database sendiri?",

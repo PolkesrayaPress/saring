@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: A01 primary Gemini only, fixed URL, correct header and image, requested versus reported model
+ok 1 - A01 primary Gemini only, fixed URL, correct header and image, requested versus reported model
+  ---
+  duration_ms: 76.41492
+  type: 'test'
+  ...
+# Subtest: A02 quota fallback once, fixed free router, correct image and isolated credential
+ok 2 - A02 quota fallback once, fixed free router, correct image and isolated credential
+  ---
+  duration_ms: 3.241091
+  type: 'test'
+  ...
+# Subtest: A03 Gemini free attestation required; auto skips unconfirmed, manual fails closed
+ok 3 - A03 Gemini free attestation required; auto skips unconfirmed, manual fails closed
+  ---
+  duration_ms: 6.773611
+  type: 'test'
+  ...
+# Subtest: A04 configured disabled/missing keys cannot call provider
+ok 4 - A04 configured disabled/missing keys cannot call provider
+  ---
+  duration_ms: 1.153279
+  type: 'test'
+  ...
+# Subtest: A05 local cooldown honors retry-after; status costs no upstream; expires
+ok 5 - A05 local cooldown honors retry-after; status costs no upstream; expires
+  ---
+  duration_ms: 17.204959
+  type: 'test'
+  ...
+# Subtest: A06 local cooldown not global and not applied on auth/refusal/invalid draft
+ok 6 - A06 local cooldown not global and not applied on auth/refusal/invalid draft
+  ---
+  duration_ms: 18.315525
+  type: 'test'
+  ...
+# Subtest: A07 access, origin, protocol, arbitrary model/provider, image and consent fail before upstream
+ok 7 - A07 access, origin, protocol, arbitrary model/provider, image and consent fail before upstream
+  ---
+  duration_ms: 4.034708
+  type: 'test'
+  ...
+# Subtest: A08 synthetic text-only tests and redacted status
+ok 8 - A08 synthetic text-only tests and redacted status
+  ---
+  duration_ms: 3.157776
+  type: 'test'
+  ...
+# Subtest: A09 unknown model provenance is null, raw secret model string suppressed
+ok 9 - A09 unknown model provenance is null, raw secret model string suppressed
+  ---
+  duration_ms: 2.986528
+  type: 'test'
+  ...
+# Subtest: A10 dish modes suppress all numeric values; null and zero distinct; invalid label rejected
+ok 10 - A10 dish modes suppress all numeric values; null and zero distinct; invalid label rejected
+  ---
+  duration_ms: 1.334793
+  type: 'test'
+  ...
+# Subtest: A11 manual mode never falls back; dual outage max two calls; no raw error
+ok 11 - A11 manual mode never falls back; dual outage max two calls; no raw error
+  ---
+  duration_ms: 3.769835
+  type: 'test'
+  ...
+# Subtest: A12 request/response bounds and CORS preflight
+ok 12 - A12 request/response bounds and CORS preflight
+  ---
+  duration_ms: 46.268721
+  type: 'test'
+  ...
+# Subtest: A13 network failure falls back, upstream temporary failure starts 15s cooldown
+ok 13 - A13 network failure falls back, upstream temporary failure starts 15s cooldown
+  ---
+  duration_ms: 1.38034
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 364.820292

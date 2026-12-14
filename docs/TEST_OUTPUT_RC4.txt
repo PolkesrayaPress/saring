@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: RC4-01 OFF source and unresolved basis retained
+ok 1 - RC4-01 OFF source and unresolved basis retained
+  ---
+  duration_ms: 2.483338
+  type: 'test'
+  ...
+# Subtest: RC4-02 rejects duplicate, spoofed source, invalid identity, fake confirmation and unsupported family
+ok 2 - RC4-02 rejects duplicate, spoofed source, invalid identity, fake confirmation and unsupported family
+  ---
+  duration_ms: 1.193138
+  type: 'test'
+  ...
+# Subtest: RC4-03 requires explicit confirmed basis; normalizes only to equivalent 100-unit draft
+ok 3 - RC4-03 requires explicit confirmed basis; normalizes only to equivalent 100-unit draft
+  ---
+  duration_ms: 1.001854
+  type: 'test'
+  ...
+# Subtest: RC4-04 flags block transfer, unknown not zero, explicit zero stays zero
+ok 4 - RC4-04 flags block transfer, unknown not zero, explicit zero stays zero
+  ---
+  duration_ms: 1.065703
+  type: 'test'
+  ...
+# Subtest: RC4-05 exact GTIN search, no fuzzy numeric match or name merge
+ok 5 - RC4-05 exact GTIN search, no fuzzy numeric match or name merge
+  ---
+  duration_ms: 1.688921
+  type: 'test'
+  ...
+# Subtest: RC4-06 secondary draft reuses confirmation and refuses flags or missing serving
+ok 6 - RC4-06 secondary draft reuses confirmation and refuses flags or missing serving
+  ---
+  duration_ms: 0.439324
+  type: 'test'
+  ...
+# Subtest: RC4-07 validates raw conversion, serving size and numeric null
+ok 7 - RC4-07 validates raw conversion, serving size and numeric null
+  ---
+  duration_ms: 0.850273
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 218.560244

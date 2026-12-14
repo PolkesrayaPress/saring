@@ -1,0 +1,20 @@
+# SARING RC7 | Test report | 2026-12-14
+Project SARING, MAJOR. RC6 FULL baseline SHA-256 be4052837c9886529cc5bef942d9f422fc9bc031cb066a8c8aeda8b39e7246f8; 536 members, CRC verified. RC6 worker matched separately supplied source SHA-256 8cddeec05f58b19d0bac6411ef0a952831dcd7560c732e8d8a1bd309106b6b66. Candidate identity and per-file hashes in external `SARING-RC7-MANIFEST.json`. Scope/mandatory tests in `docs/SARING_SCOPE_RC7.md`. Node v22.16.0, local isolated sandbox, authored mocked fetch tests only. No archive scripts/installers or FreeLLMAPI code run; no keys, real photos, live calls, or deployment. No RED stage executed. Review by same model, not independent audit.
+
+| ID | AC | Method and criterion | Actual / status | Evidence |
+|---|---|---|---|---|
+| A01-A13 | 01,02,03,04 | Authored Node worker tests: fixed endpoints, model, key isolation, gating, bounded fallback, cooldown/expiry, auth/consent/version, status, provenance, schema/null/zero, size bounds, preflight, network error | 13/13 PASS with mock fetch | gateway TEST_OUTPUT.txt; copy docs/TEST_OUTPUT_GATEWAY_RC7.txt |
+| N701-N706 | 01,03,04 | Authored Node client tests: URL/token/protocol, provider/provenance identity, status schema, mapped errors, null/zero, blocked destination | 6/6 PASS | docs/TEST_OUTPUT_NUTRIBESTIE_RC7.txt |
+| S01 | 05 | node --check all app JS plus gateway source/test | 60 checked, 0 errors PASS | docs/SYNTAX_RC7.txt |
+| S02 | 05 | baseline vs candidate byte comparison, no removal, allowed paths only, unchanged assets/CSS/app.js; core/index/sw/package version replacement only; precache paths present | 150/150 assets identical, CSS and app.js identical, 66/66 precache paths available, no deletion PASS | manifest diff and static_result.json |
+| S03 | 04,05 | source inspection of prior consent/confirmation/manual OCR/import and new input/consent listeners; no new storage schema | STATIC, browser behavior not proved | nutribestie.js/app.js source |
+| B01 | 03,04,05 | Authored isolated Playwright fixture, 390 dark and 1440 light, status, consent/cancel, draft, overflow | BLOCKED: process timed out at 25 seconds without any assertion result; exact cause not established | browser_fixture.py; browser_result.txt empty; timeout exit 124 |
+| R01 | 05 | Entire reviewed application regression suite | NOT_RUN, existing archived test scripts not executed | prior reports historical only |
+| R02 | 01,02,03,04 | Deployed staging Worker and live API keys, image test, real provider account/billing | NOT_RUN | no live calls or credentials |
+| R03 | 05 | Whole app browser, accessibility, PWA native, installation/cache and upgrade | NOT_RUN | not proven by static references |
+| D01 | 04 | Nutrition expert verification on real labels and privacy/domain review | NOT_RUN | synthetic data only |
+| L01 | 05 | Rights to redistribute all bundled legacy data and photos | BLOCKED | inherited unresolved rights |
+| SEC01 | 01,02,03,04 | Public service auth, abuse, quota, budget, retention/consent, independent security review | NOT_RUN; no individual auth or global quota | only pilot bearer token and isolate state |
+| P01 | 06 | Reopen final application and gateway ZIP; CRC, paths, versions, compare every member to build source | see external manifest | external manifest |
+
+Limitations: fixed curated registry, not dynamic provider discovery. Gemini billing confirmation is operator attestation only, not an API verification. OpenRouter free router chooses eligible available free model, not guaranteed availability or accuracy. Reported model metadata is provider claim; unknown stays null. Cooldown local to isolate (not globally accurate and not a quota limiter), concurrent requests may still hit provider. No live account check, no full runtime regression, no expert/rights/publication approval. Test texts and model responses synthetic. No price or performance savings measured. Candidate restricted; STABLE ineligible. Rollback paired RC6 FULL/RC6 Worker; retain user backups and do not clear IndexedDB blindly.

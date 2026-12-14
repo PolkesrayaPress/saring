@@ -1,0 +1,4 @@
+PASS T01 no gateway import/mount/precache
+PASS T02 personal prompt panel + parser + selected-mode guard
+PASS T03 common menu and professional evaluation
+PASS T04 RC8 version/cache
