@@ -1,0 +1,3 @@
+M01 reuse old portions for final: KILLED; exit 1; not ok 2 - R10-02 different portions can reverse conclusion; not ok 11 - R10-11 one portion draft uses final denominator and no auto-save; not ok 14 - R10-14 extreme denominator cannot produce infinity; not ok 15 - R10-15 positive zero final draft allowed, out-of-range rejected
+M02 allow illustrative draft: KILLED; exit 1; not ok 12 - R10-12 demo cannot transfer, even when all numbers known
+M03 ignore missing sodium when dividing: KILLED; exit 1; not ok 5 - R10-05 missing sodium never total, never per portion or transfer; not ok 13 - R10-13 no total for unknown with nonzero weight

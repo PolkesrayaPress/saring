@@ -1,0 +1,15 @@
+{
+  "source_hash_matches": 10,
+  "reference_count": 9878,
+  "recipes": 376,
+  "fragments": 3258,
+  "unmapped": 2237,
+  "single": 367,
+  "multiple": 654,
+  "repeat_hints": 118,
+  "missing_ingredients": 68,
+  "raw_sodium": 68,
+  "verified_sodium": 0
+}
+
+Actual PDF page counts matched: 10/10. Progas PDF p28 visually inspected: sodium row lacks explicit unit; purchase-weight table is not variant-specific ingredient recipe; retained null and missing. No full manual page review.

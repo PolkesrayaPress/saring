@@ -1,0 +1,17 @@
+# SARING RC10 | Panduan uji terbatas
+
+## Cara menghitung resep
+1. Masuk **Masak lebih sehat**, buka **Hitung seluruh bahan dan contoh resep pangan lokal** (pada mode masyarakat). Gunakan **Resep baru** untuk memulai. Nama masakan opsional.
+2. Masukkan semua bahan, termasuk garam, kecap, kaldu, saus, bumbu, dan cairan yang dimakan. Untuk setiap bahan, masukkan sumber dan angka natrium dari rujukan yang telah diperiksa, basis dan satuan yang cocok, serta jumlah awal/baru. Gunakan berat bagian yang dimakan untuk basis gram. Jangan menggabungkan hidangan utuh dengan bahan penyusunnya. Angka natrium kosong adalah belum diketahui; jumlah bahan 0 berarti tidak digunakan. Jangan mengonversi sdm/siung/butir tanpa penimbangan atau rujukan yang sesuai. Tidak ada konversi BDD otomatis baru.
+3. Masukkan jumlah porsi awal. Jika jumlah porsi baru berbeda, buka pengaturan opsional dan masukkan jumlah baru. Kosong berarti sama dengan awal. Opsional: timbang berat bersih masing-masing masakan siap santap tanpa wadah dan bagian yang dibuang (gram). Masukkan hanya jika diketahui. Jangan gunakan jumlah berat bahan mentah sebagai berat matang.
+4. Periksa semua bahan dan centang konfirmasi. Tekan **Hitung perubahan**. Hasil memisahkan total resep, per porsi, dan per 100 g siap santap. Perubahan total dan per porsi dapat berbeda arah. Rincian sumber tetap tersedia. Perhitungan mengasumsikan seluruh natrium bahan tetap dalam masakan dan porsi dibagi rata. Tidak ada faktor retensi masak yang ditetapkan; hasil bukan uji laboratorium, bukan saran diet atau jaminan kesehatan/rasa. Jangan gunakan untuk pengawetan atau fermentasi.
+5. Jika natrium resep baru lengkap dan bukan contoh ilustratif, gunakan **Rencanakan sebelum makan** atau **Siapkan catatan makan** untuk membawa satu porsi sebagai draf. Periksa dan konfirmasi lagi di halaman tujuan; tidak ada penyimpanan otomatis. Jika belum lengkap, draf ditahan. Contoh bawaan hanya latihan; gunakan Resep baru untuk menghitung resep aktual. Referensi 376 entri review Nusantara tetap lokal dan tidak otomatis memasukkan natrium atau takaran ke kalkulator.
+
+## Instalasi staging
+Cadangkan data melalui fitur Sumber, privasi & cadangan. Jika RC9 FULL benar-benar terpasang tanpa perubahan lokal, gunakan RC9-ke-RC10 UPDATE (semua file baru/berubah, tanpa penghapusan). Jika baseline tidak pasti, gunakan FULL enam bagian. Ekstrak dan upload isi, pertahankan path relatif, ke root branch staging yang sama. Jangan upload ZIP sebagai pengganti file, jangan deploy sebagian. Pastikan footer RC10, tutup tab versi lama dan muat ulang. Jangan hapus IndexedDB atau data situs. API tidak dibutuhkan. Jangan publikasi tanpa izin dan hak data/foto.
+
+## UAT wajib
+Uji kedua mode dan tema: resep contoh; resep aktual dengan nilai lengkap; nilai kosong; basis g/mL/sajian salah; porsi berbeda; berat siap santap kosong/diisi; perubahan input membatalkan hasil; contoh tidak dapat ditransfer; hasil lengkap menuju rencana/catatan sebagai draf tanpa simpan otomatis; fitur RC9, navigasi, OCR/AI pribadi, cache PWA offline, ponsel/desktop/keyboard. Catat versi dan hasil aktual. Validasi ahli gizi serta audit sumber dan hak terpisah.
+
+## Rollback
+Kembalikan RC9 FULL termasuk app.js, help-content.js, core.js, index.html, sw.js dan package.json. Pada staging, file baru RC10 boleh dihapus setelah backup jika ingin byte-identik. Tutup tab, muat ulang dan periksa versi RC9. Jangan menghapus data browser; schema storage tetap sama. Tidak ada tindakan GitHub/produksi otomatis.
