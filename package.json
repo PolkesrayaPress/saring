@@ -1,1 +1,1 @@
-{"name":"saring","version":"1.0.0-rc8","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js"}}
+{"name":"saring","version":"1.0.0-rc10","private":true,"type":"module","scripts":{"test":"node --test tests/*.test.js"}}
