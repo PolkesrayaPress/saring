@@ -1,0 +1,33 @@
+{
+  "baseline_members": 536,
+  "candidate_members_before_report": 543,
+  "changed": [
+    "CHANGELOG.md",
+    "README.md",
+    "core.js",
+    "docs/SARING_PROJECT_STATE.md",
+    "index.html",
+    "nutribestie.js",
+    "package.json",
+    "sw.js",
+    "tests/catalog.test.js",
+    "tests/hardening-alpha29.test.js",
+    "tests/nutribestie-rc6.test.js",
+    "tests/ui-static.test.js"
+  ],
+  "added": [
+    "docs/ADAPTIVE_AI_GATEWAY_ENGINEERING_PROFILE.md",
+    "docs/SARING_RC7_PANDUAN_API.md",
+    "docs/SARING_SCOPE_RC7.md",
+    "docs/SYNTAX_RC7.txt",
+    "docs/TEST_OUTPUT_GATEWAY_RC7.txt",
+    "docs/TEST_OUTPUT_NUTRIBESTIE_RC7.txt",
+    "tests/nutribestie-rc7.test.js"
+  ],
+  "removed": [],
+  "assets_unchanged": 150,
+  "precache_targets_available": 66,
+  "css_same": true,
+  "app_same": true,
+  "core_version_only": true
+}
