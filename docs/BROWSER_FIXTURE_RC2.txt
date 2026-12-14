@@ -1,0 +1,7 @@
+RC2 1440 light mode, route, calculators, validation, state, layout PASS
+RC2 1440 dark mode, route, calculators, validation, state, layout PASS
+RC2 768 light mode, route, calculators, validation, state, layout PASS
+RC2 768 dark mode, route, calculators, validation, state, layout PASS
+RC2 390 light mode, route, calculators, validation, state, layout PASS
+RC2 390 dark mode, route, calculators, validation, state, layout PASS
+RC2 no page errors PASS

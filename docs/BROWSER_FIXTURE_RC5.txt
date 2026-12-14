@@ -1,0 +1,2 @@
+PASS authored module browser fixture width=390: actual JSON import, source/query filter, source numeric disclaimer, invalid import preserves, remount session, explicit clear; no page errors. No SARING CSS or whole-app runtime.
+PASS authored module browser fixture width=1440: actual JSON import, source/query filter, source numeric disclaimer, invalid import preserves, remount session, explicit clear; no page errors. No SARING CSS or whole-app runtime.

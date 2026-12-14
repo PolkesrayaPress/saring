@@ -1,0 +1,7 @@
+B34 1440 light ALG/Nutri-Level/invalidations/layout/state PASS
+B34 1440 dark ALG/Nutri-Level/invalidations/layout/state PASS
+B34 768 light ALG/Nutri-Level/invalidations/layout/state PASS
+B34 768 dark ALG/Nutri-Level/invalidations/layout/state PASS
+B34 390 light ALG/Nutri-Level/invalidations/layout/state PASS
+B34 390 dark ALG/Nutri-Level/invalidations/layout/state PASS
+B34 no page errors PASS

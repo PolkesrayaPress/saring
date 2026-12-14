@@ -1,0 +1,13 @@
+RC1-REG 1440 light ALG/Nutri-Level/invalidations/layout/state PASS
+RC1-REG 1440 dark ALG/Nutri-Level/invalidations/layout/state PASS
+RC1-REG 768 light ALG/Nutri-Level/invalidations/layout/state PASS
+RC1-REG 768 dark ALG/Nutri-Level/invalidations/layout/state PASS
+RC1-REG 390 light ALG/Nutri-Level/invalidations/layout/state PASS
+RC1-REG 390 dark ALG/Nutri-Level/invalidations/layout/state PASS
+RC1-LABEL 1440 light import/search/escaping/rejection/layout PASS
+RC1-LABEL 1440 dark import/search/escaping/rejection/layout PASS
+RC1-LABEL 768 light import/search/escaping/rejection/layout PASS
+RC1-LABEL 768 dark import/search/escaping/rejection/layout PASS
+RC1-LABEL 390 light import/search/escaping/rejection/layout PASS
+RC1-LABEL 390 dark import/search/escaping/rejection/layout PASS
+RC1-REG no page errors PASS
