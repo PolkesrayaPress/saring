@@ -1,0 +1,14 @@
+MUT1 KILLED exit=1
+not ok 1 - AI-3 photo only clears all nutrition, basis and quantities
+not ok 2 - AI-4 photo only clears all nutrition, basis and quantities
+not ok 3 - AI-6 photo only clears all nutrition, basis and quantities
+
+MUT2 KILLED exit=1
+not ok 1 - AI-3 photo only clears all nutrition, basis and quantities
+not ok 2 - AI-4 photo only clears all nutrition, basis and quantities
+not ok 3 - AI-6 photo only clears all nutrition, basis and quantities
+
+MUT3 KILLED exit=1
+not ok 4 - AI-1 reject nutrient without basis
+not ok 5 - AI-2 reject nutrient without basis
+not ok 6 - AI-5 reject nutrient without basis

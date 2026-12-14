@@ -1,0 +1,446 @@
+TAP version 13
+# Subtest: AI-3 photo only clears all nutrition, basis and quantities
+not ok 1 - AI-3 photo only clears all nutrition, basis and quantities
+  ---
+  duration_ms: 6.078104
+  type: 'test'
+  location: '/tmp/saring11/tests/scientific-validation-rc11.test.js:10:24'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+    +   100,
+    +   2,
+    +   3,
+    +   12,
+    +   4,
+        null,
+    -   null,
+    -   null,
+    -   null,
+    -   null,
+    -   null
+      ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: ~
+    1: ~
+    2: ~
+    3: ~
+    4: ~
+    5: ~
+  actual:
+    0: 100
+    1: 2
+    2: 3
+    3: 12
+    4: 4
+    5: ~
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring11/tests/scientific-validation-rc11.test.js:10:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: AI-4 photo only clears all nutrition, basis and quantities
+not ok 2 - AI-4 photo only clears all nutrition, basis and quantities
+  ---
+  duration_ms: 0.391016
+  type: 'test'
+  location: '/tmp/saring11/tests/scientific-validation-rc11.test.js:10:24'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+    +   100,
+    +   2,
+    +   3,
+    +   12,
+    +   4,
+        null,
+    -   null,
+    -   null,
+    -   null,
+    -   null,
+    -   null
+      ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: ~
+    1: ~
+    2: ~
+    3: ~
+    4: ~
+    5: ~
+  actual:
+    0: 100
+    1: 2
+    2: 3
+    3: 12
+    4: 4
+    5: ~
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring11/tests/scientific-validation-rc11.test.js:10:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: AI-6 photo only clears all nutrition, basis and quantities
+not ok 3 - AI-6 photo only clears all nutrition, basis and quantities
+  ---
+  duration_ms: 0.879599
+  type: 'test'
+  location: '/tmp/saring11/tests/scientific-validation-rc11.test.js:10:24'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+    +   100,
+    +   2,
+    +   3,
+    +   12,
+    +   4,
+        null,
+    -   null,
+    -   null,
+    -   null,
+    -   null,
+    -   null
+      ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: ~
+    1: ~
+    2: ~
+    3: ~
+    4: ~
+    5: ~
+  actual:
+    0: 100
+    1: 2
+    2: 3
+    3: 12
+    4: 4
+    5: ~
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring11/tests/scientific-validation-rc11.test.js:10:132)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: AI-1 reject nutrient without basis
+not ok 4 - AI-1 reject nutrient without basis
+  ---
+  duration_ms: 0.37388
+  type: 'test'
+  location: '/tmp/saring11/tests/scientific-validation-rc11.test.js:11:24'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring11/tests/scientific-validation-rc11.test.js:11:138)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: AI-2 reject nutrient without basis
+not ok 5 - AI-2 reject nutrient without basis
+  ---
+  duration_ms: 0.423525
+  type: 'test'
+  location: '/tmp/saring11/tests/scientific-validation-rc11.test.js:11:24'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring11/tests/scientific-validation-rc11.test.js:11:138)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: AI-5 reject nutrient without basis
+not ok 6 - AI-5 reject nutrient without basis
+  ---
+  duration_ms: 0.107992
+  type: 'test'
+  location: '/tmp/saring11/tests/scientific-validation-rc11.test.js:11:24'
+  failureType: 'testCodeFailure'
+  error: 'Missing expected exception.'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  operator: 'throws'
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring11/tests/scientific-validation-rc11.test.js:11:138)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: AI-1 valid label stays draft
+ok 7 - AI-1 valid label stays draft
+  ---
+  duration_ms: 0.221472
+  type: 'test'
+  ...
+# Subtest: AI-2 valid label stays draft
+ok 8 - AI-2 valid label stays draft
+  ---
+  duration_ms: 0.120261
+  type: 'test'
+  ...
+# Subtest: AI-5 valid label stays draft
+ok 9 - AI-5 valid label stays draft
+  ---
+  duration_ms: 0.44655
+  type: 'test'
+  ...
+# Subtest: AI-07 unknown stays null
+ok 10 - AI-07 unknown stays null
+  ---
+  duration_ms: 0.455653
+  type: 'test'
+  ...
+# Subtest: AI-08 invalid numeric still rejected
+ok 11 - AI-08 invalid numeric still rejected
+  ---
+  duration_ms: 0.520711
+  type: 'test'
+  ...
+# Subtest: AI-09 legacy g/ml supported
+ok 12 - AI-09 legacy g/ml supported
+  ---
+  duration_ms: 0.120671
+  type: 'test'
+  ...
+# Subtest: AI-10 copy raw or fenced JSON+notice, all six modes
+ok 13 - AI-10 copy raw or fenced JSON+notice, all six modes
+  ---
+  duration_ms: 2.409703
+  type: 'test'
+  ...
+# Subtest: AI-11 arbitrary prose, two objects rejected
+ok 14 - AI-11 arbitrary prose, two objects rejected
+  ---
+  duration_ms: 0.292769
+  type: 'test'
+  ...
+# Subtest: AI-12 SANTAP compatible label
+ok 15 - AI-12 SANTAP compatible label
+  ---
+  duration_ms: 0.752449
+  type: 'test'
+  ...
+# Subtest: N01
+ok 16 - N01
+  ---
+  duration_ms: 0.309815
+  type: 'test'
+  ...
+# Subtest: N02
+ok 17 - N02
+  ---
+  duration_ms: 0.053961
+  type: 'test'
+  ...
+# Subtest: N03
+ok 18 - N03
+  ---
+  duration_ms: 0.115543
+  type: 'test'
+  ...
+# Subtest: N04
+ok 19 - N04
+  ---
+  duration_ms: 0.253941
+  type: 'test'
+  ...
+# Subtest: N05
+ok 20 - N05
+  ---
+  duration_ms: 0.10672
+  type: 'test'
+  ...
+# Subtest: N06
+ok 21 - N06
+  ---
+  duration_ms: 0.128733
+  type: 'test'
+  ...
+# Subtest: N07
+ok 22 - N07
+  ---
+  duration_ms: 0.129164
+  type: 'test'
+  ...
+# Subtest: N08
+ok 23 - N08
+  ---
+  duration_ms: 0.109745
+  type: 'test'
+  ...
+# Subtest: N09
+ok 24 - N09
+  ---
+  duration_ms: 0.163314
+  type: 'test'
+  ...
+# Subtest: N10
+ok 25 - N10
+  ---
+  duration_ms: 0.108633
+  type: 'test'
+  ...
+# Subtest: N11
+ok 26 - N11
+  ---
+  duration_ms: 1.478668
+  type: 'test'
+  ...
+# Subtest: N12
+ok 27 - N12
+  ---
+  duration_ms: 0.06693
+  type: 'test'
+  ...
+# Subtest: N13
+ok 28 - N13
+  ---
+  duration_ms: 0.098958
+  type: 'test'
+  ...
+# Subtest: N14
+ok 29 - N14
+  ---
+  duration_ms: 0.045538
+  type: 'test'
+  ...
+# Subtest: N15 incomplete sum and projection
+ok 30 - N15 incomplete sum and projection
+  ---
+  duration_ms: 0.862163
+  type: 'test'
+  ...
+# Subtest: N16 OCR ambiguity
+ok 31 - N16 OCR ambiguity
+  ---
+  duration_ms: 1.663995
+  type: 'test'
+  ...
+# Subtest: R01 total lower but per portion higher
+ok 32 - R01 total lower but per portion higher
+  ---
+  duration_ms: 0.482994
+  type: 'test'
+  ...
+# Subtest: R02 ready to eat weight
+ok 33 - R02 ready to eat weight
+  ---
+  duration_ms: 0.151107
+  type: 'test'
+  ...
+# Subtest: R03 missing weight unknown
+ok 34 - R03 missing weight unknown
+  ---
+  duration_ms: 0.097366
+  type: 'test'
+  ...
+# Subtest: R04 missing value not zero
+ok 35 - R04 missing value not zero
+  ---
+  duration_ms: 0.224437
+  type: 'test'
+  ...
+# Subtest: R05 zero amount not unknown
+ok 36 - R05 zero amount not unknown
+  ---
+  duration_ms: 0.220891
+  type: 'test'
+  ...
+# Subtest: R06 reject zero portions or no confirmation
+ok 37 - R06 reject zero portions or no confirmation
+  ---
+  duration_ms: 0.14005
+  type: 'test'
+  ...
+# Subtest: R07 demo cannot transfer
+ok 38 - R07 demo cannot transfer
+  ---
+  duration_ms: 0.087471
+  type: 'test'
+  ...
+# Subtest: R08 draft one modified portion
+ok 39 - R08 draft one modified portion
+  ---
+  duration_ms: 0.17368
+  type: 'test'
+  ...
+# Subtest: M01 plan requires complete flag and known numbers
+ok 40 - M01 plan requires complete flag and known numbers
+  ---
+  duration_ms: 2.931566
+  type: 'test'
+  ...
+# Subtest: M02 plan dates separate
+ok 41 - M02 plan dates separate
+  ---
+  duration_ms: 0.129324
+  type: 'test'
+  ...
+# Subtest: D01 backup does not change null or promote plan
+ok 42 - D01 backup does not change null or promote plan
+  ---
+  duration_ms: 0.361271
+  type: 'test'
+  ...
+# Subtest: D02 duplicate food IDs rejected
+ok 43 - D02 duplicate food IDs rejected
+  ---
+  duration_ms: 0.217016
+  type: 'test'
+  ...
+1..43
+# tests 43
+# suites 0
+# pass 37
+# fail 6
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 173.125845

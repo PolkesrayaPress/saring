@@ -1,0 +1,26 @@
+{
+  "file": "SARING_RESEP_NUSANTARA_REVIEW.json",
+  "sha256": "47b4a1d677c0cf169f81d0dc2909e4cf8440cb81b21c8e9aff3315774defdf55",
+  "records": 376,
+  "sources": 10,
+  "missing_ingredients": 68,
+  "fragments": 3258,
+  "raw_sodium_unit_unknown": 68,
+  "verified_sodium": 0,
+  "flags": {
+    "AUTO_EXTRACTED": 376,
+    "CHECK_INGREDIENT_COMPLETENESS": 308,
+    "SODIUM_NOT_VERIFIED": 308,
+    "COPYRIGHT_PAGE_REGION_CONFLICT": 44,
+    "MACRO_ENERGY_CONFLICT": 4,
+    "NUTRITION_UNPARSED": 32,
+    "SODIUM_UNIT_UNCONFIRMED": 68,
+    "VARIANT_SPECIFIC": 68,
+    "INGREDIENTS_NOT_EXTRACTED": 68,
+    "PORTION_BASIS_REVIEW": 68,
+    "DUPLICATE_TABLE_VALUES_REVIEW": 4,
+    "COLUMN_LAYOUT_REVIEW": 2,
+    "MULTIPAGE_MENU_CHECK": 8
+  },
+  "method": "structural check only; original pages/weights/units not re-read; no source approval"
+}

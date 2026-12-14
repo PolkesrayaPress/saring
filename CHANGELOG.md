@@ -245,3 +245,7 @@
 
 ## RC5 FULL reconstruction | 2026-12-14
 - Assemble exact supplied RC2 parts and RC3/RC4/RC5 updates. Runtime unchanged. Correct stale RC4 cache expectation in C08 only. Add full assembly/rollback documentation. No functional regression or deployment claim.
+
+## RC11 (2026-12-15) - Scientific & User Validation candidate
+- Guard AI: mode 3/4/6 membersihkan semua angka gizi, basis dan takaran hasil AI; label 1/2/5 menolak angka gizi tanpa basis. Tidak mengubah kalkulator manual, prompt Copy, SANTAP, atau penyimpanan.
+- 43 synthetic tests authored; RC10.2 37 pass/6 fail, RC11 43 pass. Review queue and separate local validation lab; expert/UAT/AI/rights gates remain open.

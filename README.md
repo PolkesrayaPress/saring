@@ -398,3 +398,6 @@ Mode Tenaga Kesehatan > Cari produk kemasan > Database hasil Harvester. Pilih JS
 7. Data tambahan tersedia sepanjang tab/sesi aplikasi, termasuk setelah pindah menu atau mode. Reload/tab ditutup menghapus data tambahan. Kosongkan data tambahan untuk menghapusnya dari sesi. File gagal tidak mengganti data sebelumnya. Pilihan mode dan penyimpanan catatan lama tidak berubah.
 
 Rollback: cadangkan catatan; tutup tab aplikasi; kembalikan seluruh file RC3 asli (gunakan snapshot/repo terverifikasi), termasuk version/cache, hapus hanya file tambahan RC4 dari deployment uji bila diperlukan. Jangan menghapus IndexedDB/site data. RC4 tetap kandidat uji terbatas, tidak ada izin publikasi atau STABLE. Lihat docs/TEST_REPORT.md dan docs/SARING_SCOPE_RC4.md.
+
+## RC11 - Scientific & User Validation (uji terbatas)
+RC11 memperketat validasi AI pribadi agar angka gizi dan takaran dari foto tanpa label tidak ikut terimpor. Penggunaan tanpa API tetap sama; tekan Copy pada blok JSON, kembali ke SARING, tempel, periksa, konfirmasi. Lihat docs/SARING_RC11_PANDUAN.md dan laporan pengujian. Lab validasi terpisah untuk reviewer, bukan menu baru. Belum ada validasi ahli atau izin publikasi.
