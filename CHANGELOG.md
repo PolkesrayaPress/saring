@@ -1,3 +1,14 @@
+# 1.0.0-rc10.2 | Candidate
+- Petunjuk kembali ke SARING setelah blok JSON pada keenam mode.
+- Parser menerima petunjuk tetap persis hanya setelah satu blok; prosa bebas tetap ditolak.
+- Petunjuk lokal dipertegas; schema, formula, API-off, data dan CSS tetap.
+
+# 1.0.0-rc10.1 | Candidate
+
+- Prompt enam mode meminta satu blok kode JSON yang dapat disalin, tanpa prosa tambahan.
+- Petunjuk Copy dan Tempel di panel NutriBestie. Parser, schema, mode guard dan formula tidak berubah.
+- Sinkronisasi versi/cache.
+
 # 1.0.0-rc10 | Candidate
 - Reuse core recipeInsights; optional separate portions and measured cooked weight; compare total, per portion, per 100 g separately.
 - Block synthetic demo and incomplete final sodium drafts; no automatic save. Reset clears stale confirmation.

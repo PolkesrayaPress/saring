@@ -1,0 +1,195 @@
+TAP version 13
+# Subtest: Prompt and exact footer mode 1
+not ok 1 - Prompt and exact footer mode 1
+  ---
+  duration_ms: 13.018839
+  type: 'test'
+  location: '/tmp/saring102work/new.test.js:6:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes(footer))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring102work/new.test.js:8:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Prompt and exact footer mode 2
+not ok 2 - Prompt and exact footer mode 2
+  ---
+  duration_ms: 0.255793
+  type: 'test'
+  location: '/tmp/saring102work/new.test.js:6:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes(footer))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring102work/new.test.js:8:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Prompt and exact footer mode 3
+not ok 3 - Prompt and exact footer mode 3
+  ---
+  duration_ms: 0.162464
+  type: 'test'
+  location: '/tmp/saring102work/new.test.js:6:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes(footer))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring102work/new.test.js:8:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Prompt and exact footer mode 4
+not ok 4 - Prompt and exact footer mode 4
+  ---
+  duration_ms: 0.158617
+  type: 'test'
+  location: '/tmp/saring102work/new.test.js:6:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes(footer))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring102work/new.test.js:8:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Prompt and exact footer mode 5
+not ok 5 - Prompt and exact footer mode 5
+  ---
+  duration_ms: 0.985195
+  type: 'test'
+  location: '/tmp/saring102work/new.test.js:6:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes(footer))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring102work/new.test.js:8:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Prompt and exact footer mode 6
+not ok 6 - Prompt and exact footer mode 6
+  ---
+  duration_ms: 0.112639
+  type: 'test'
+  location: '/tmp/saring102work/new.test.js:6:33'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(p.includes(footer))
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///tmp/saring102work/new.test.js:8:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: raw and fenced including CRLF
+not ok 7 - raw and fenced including CRLF
+  ---
+  duration_ms: 1.746174
+  type: 'test'
+  location: '/tmp/saring102work/new.test.js:14:1'
+  failureType: 'testCodeFailure'
+  error: 'Format JSON belum valid. Salin satu objek JSON lengkap dari AI.'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    parsePersonalJSON (file:///tmp/saring102work/personal-ai.js:5:308)
+    TestContext.<anonymous> (file:///tmp/saring102work/new.test.js:14:184)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: reject arbitrary prose, multiple blocks, malformed and oversize
+ok 8 - reject arbitrary prose, multiple blocks, malformed and oversize
+  ---
+  duration_ms: 0.637103
+  type: 'test'
+  ...
+# Subtest: wrong mode still rejected
+ok 9 - wrong mode still rejected
+  ---
+  duration_ms: 0.453489
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 2
+# fail 7
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 159.672346

@@ -1,3 +1,10 @@
+# RC10.2 FULL: Petunjuk kembali ke SARING (uji terbatas)
+Jawaban AI diminta berisi satu blok JSON dan satu petunjuk salin kode, kembali ke SARING, tempel, periksa. Salin blok kode saja. Parser menerima JSON biasa, blok kode, atau blok kode dengan petunjuk tetap persis. Tidak ada API. Lihat docs/SARING_RC10.2_PANDUAN.md.
+
+# RC10.1 FULL: Copy JSON NutriBestie (uji terbatas)
+
+Instruksi AI pribadi sekarang meminta satu blok kode Markdown JSON agar pengguna dapat menekan Salin kode jika antarmuka AI menyediakannya. Tempel hasil di SARING dan periksa label asli. Fallback salin manual tersedia. Tidak ada API baru. RC10 dan sebelumnya merupakan riwayat.
+
 # RC10 FULL: Nutrition Calculation Engine (uji terbatas)
 
 Kalkulator resep menggunakan jumlah porsi awal dan baru, berat siap santap opsional, serta perbandingan total/per porsi/per 100 g. Seluruh natrium bahan diasumsikan tetap; nilai tidak diketahui tetap null. Contoh ilustratif dan hasil baru tidak lengkap tidak dapat ditransfer. AI pribadi, menu, data, formula inti dan CSS dipertahankan. Lihat `docs/SARING_RC10_PANDUAN.md`. RC9 dan versi sebelumnya di bawah adalah riwayat.
@@ -40,7 +47,7 @@ Dokumentasi pengembangan sebelum rekonstruksi FULL (termasuk petunjuk paket UPDA
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `1.0.0-rc10` · **Status:** Kandidat rilis uji terbatas · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `1.0.0-rc10.2` · **Status:** Kandidat rilis uji terbatas · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 

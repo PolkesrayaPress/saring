@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: Prompt and exact footer mode 1
+ok 1 - Prompt and exact footer mode 1
+  ---
+  duration_ms: 2.710588
+  type: 'test'
+  ...
+# Subtest: Prompt and exact footer mode 2
+ok 2 - Prompt and exact footer mode 2
+  ---
+  duration_ms: 0.543414
+  type: 'test'
+  ...
+# Subtest: Prompt and exact footer mode 3
+ok 3 - Prompt and exact footer mode 3
+  ---
+  duration_ms: 0.396323
+  type: 'test'
+  ...
+# Subtest: Prompt and exact footer mode 4
+ok 4 - Prompt and exact footer mode 4
+  ---
+  duration_ms: 0.175483
+  type: 'test'
+  ...
+# Subtest: Prompt and exact footer mode 5
+ok 5 - Prompt and exact footer mode 5
+  ---
+  duration_ms: 0.24078
+  type: 'test'
+  ...
+# Subtest: Prompt and exact footer mode 6
+ok 6 - Prompt and exact footer mode 6
+  ---
+  duration_ms: 0.164716
+  type: 'test'
+  ...
+# Subtest: raw and fenced including CRLF
+ok 7 - raw and fenced including CRLF
+  ---
+  duration_ms: 0.640429
+  type: 'test'
+  ...
+# Subtest: reject arbitrary prose, multiple blocks, malformed and oversize
+ok 8 - reject arbitrary prose, multiple blocks, malformed and oversize
+  ---
+  duration_ms: 0.536283
+  type: 'test'
+  ...
+# Subtest: wrong mode still rejected
+ok 9 - wrong mode still rejected
+  ---
+  duration_ms: 0.882331
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 96.994432
