@@ -1,3 +1,6 @@
+## RC11.1 Nusantara Recipe Intelligence (current candidate)
+Katalog telaah Nusantara dapat diingat lokal setelah impor dengan persetujuan; hanya nama/fragmen bahan yang dipilih ditransfer sebagai draf kosong. Tidak ada dataset tambahan dalam paket, angka gizi terverifikasi atau API. Lihat `docs/SARING_RC11.1_PANDUAN.md`. Riwayat versi di bawah tetap historis.
+
 # RC10.2 FULL: Petunjuk kembali ke SARING (uji terbatas)
 Jawaban AI diminta berisi satu blok JSON dan satu petunjuk salin kode, kembali ke SARING, tempel, periksa. Salin blok kode saja. Parser menerima JSON biasa, blok kode, atau blok kode dengan petunjuk tetap persis. Tidak ada API. Lihat docs/SARING_RC10.2_PANDUAN.md.
 
