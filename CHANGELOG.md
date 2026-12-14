@@ -1,3 +1,13 @@
+# 1.0.0-rc10 | Candidate
+- Reuse core recipeInsights; optional separate portions and measured cooked weight; compare total, per portion, per 100 g separately.
+- Block synthetic demo and incomplete final sodium drafts; no automatic save. Reset clears stale confirmation.
+- No new source data, API, menus, CSS or storage changes. Scientific, rights and runtime gates remain open.
+
+# 1.0.0-rc9 | 2026-12-14 | Candidate
+- Add lexical ingredient review mapping and filter; retain raw ingredients and pending flags.
+- No sodium autofill, API, new menu, storage or formula change.
+- Local JSON remains separate; full domain/rights and runtime gates open.
+
 # RC8 | 1.0.0-rc8 (2026-12-14)
 
 - Nonaktifkan gateway API dari entry point dan precache; arsip client RC7 tetap tidak terhubung.

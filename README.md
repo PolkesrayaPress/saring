@@ -1,3 +1,11 @@
+# RC10 FULL: Nutrition Calculation Engine (uji terbatas)
+
+Kalkulator resep menggunakan jumlah porsi awal dan baru, berat siap santap opsional, serta perbandingan total/per porsi/per 100 g. Seluruh natrium bahan diasumsikan tetap; nilai tidak diketahui tetap null. Contoh ilustratif dan hasil baru tidak lengkap tidak dapat ditransfer. AI pribadi, menu, data, formula inti dan CSS dipertahankan. Lihat `docs/SARING_RC10_PANDUAN.md`. RC9 dan versi sebelumnya di bawah adalah riwayat.
+
+# RC9 FULL: Food & Recipe Intelligence (uji terbatas)
+
+RC8 Personal AI dan navigasi dipertahankan. RC9 menambah telaah kandidat rujukan bahan dalam Referensi resep Nusantara, filter prioritas, tanpa transfer ke kalkulator. JSON telaah tetap lokal terpisah. Tidak ada API baru, tidak ada validasi ilmiah atau izin redistribusi yang diklaim. Lihat `docs/SARING_RC9_PANDUAN.md`.
+
 # RC8 FULL: Personal AI Edition (uji terbatas)
 
 API gateway RC7 dinonaktifkan dari alur aktif. NutriBestie AI pribadi opsional menggunakan salin instruksi, unggah manual di AI pilihan pengguna, dan impor JSON; OCR/manual tetap tersedia. Enam kegiatan utama pada kedua mode, ditambah Evaluasi edukasi pada mode profesional. Semua URL lama dan modul tetap tersedia sesuai mode. Lihat `docs/SARING_RC8_PANDUAN.md`. Bagian RC7/RC6 di bawah merupakan riwayat, bukan petunjuk instalasi RC8. Jangan publikasi sebelum validasi domain, runtime, keamanan dan hak sumber.
@@ -32,7 +40,7 @@ Dokumentasi pengembangan sebelum rekonstruksi FULL (termasuk petunjuk paket UPDA
 
 **Aplikasi edukasi gizi preventif untuk membantu masyarakat lebih bijak mengonsumsi garam dan natrium.**
 
-**Versi:** `1.0.0-rc8` · **Status:** Kandidat rilis uji terbatas · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
+**Versi:** `1.0.0-rc10` · **Status:** Kandidat rilis uji terbatas · **Akses:** Gratis · **Katalog:** 9.810 referensi pangan awal + 9.266 entri produk + 85 entri pangan Dayak + 75 contoh resep lintas edisi
 
 SARING membantu masyarakat memeriksa informasi gizi pada kemasan, mengenali sumber natrium tersembunyi, mencari informasi pangan, menghitung jumlah natrium sesuai porsi, membandingkan pilihan makanan, serta mencoba mengurangi garam dalam masakan. Aplikasi ini gratis, nonkomersial, dan tidak memerlukan akun.
 
