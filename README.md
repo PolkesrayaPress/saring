@@ -1,3 +1,6 @@
+# RC13-design2.1 | OCR runtime integration (STAGING candidate)
+Pinned Tesseract.js 6.0.1, core 6.0.0 and Indonesian/English models bundled. Existing UX, calculations and verification unchanged. See docs/SARING_OCR_RC13-design2.1.md for actual verification status. Earlier entries historical. Do not publish before data rights and required tests.
+
 # RC13-design2 | OCR reliability & UX (candidate staging incomplete)
 OCR progress, cancel and specific errors, per-photo fallback. Two language models included, JS/worker/WASM engine not bundled. No claim full OCR success. See docs/SARING_OCR_RC13-design2.md. Prior sections are historical. Existing data, menus and formulas retained. Do not publish.
 
