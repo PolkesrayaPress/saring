@@ -1,0 +1,19 @@
+# SARING RC13-design2.2 | OCR startup diagnosis
+Status: candidate, staging only.
+
+## Diagnosis
+Owner screenshot: deployed diagnostic displays OCR_INIT_FAILED. User-reported runtime failure, not a new assistant browser execution. GitHub connector read-only blob SHA comparison: 12 runtime assets (library, worker, eight WASM/core JS, two models), scan.js, docs/ocr-check.js, package.json, index.html and sw.js all match exact design2.1 archive bytes (17/17). Repository equality does not prove HTTP delivery, worker startup or browser compatibility. Public Pages checks through web tool returned inaccessible; no HTTP status obtained. Root cause of reported runtime failure is not confirmed. Source inspection of supplied tesseract.js 6.0.1 package/src/createWorker.js: rejection of non-load jobs can call errorHandler without settling workerRes; initialization promise chain catches errors silently. Previous SARING adapter supplied no errorHandler and replaced the error with generic OCR_INIT_FAILED. This masks errors and may cause startup timeouts.
+
+## Correction
+Adapter bridges reported startup errors to rejection and records stage/cause through optional diagnostic callback; late returned worker disposed best effort. No automatic retry, no upstream vendor edits. Unreturned worker handle is inaccessible if vendor never resolves, so actual cleanup cannot be guaranteed. Developer page checks eight fixed local LSTM assets for HTTP response, length and SHA256 before starting synthetic OCR; logs environment, stages and reported error, no real photos or data upload. The preflight uses no-store requests but service-worker/browser/hosting behavior remains subject to actual testing. Public user UI retains simple error and manual/AI fallback.
+
+## Evidence
+- Baseline SHA256 1e553722a01fc88f770190d19c48445ae0ef27182265c593eaf96aa74c663df6; 640 archive members, CRC valid.
+- Five authored startup tests RED: 0/5 passed; GREEN: 5/5. Baseline failures correspond to missing callback/diagnostic and cleanup expectations, not real OCR execution.
+- Final local Node v22.16.0 regression: 22/22 pass (5 new startup tests, 2 preflight fixture tests, 15 existing reviewed adapter/barcode tests). Fake engines and HTTP responses only; exact local asset bytes for preflight fixtures.
+- Syntax checks: 74/74 non-vendor JS; assets 151/151 identical, vendor 23/23 identical, 75/75 precache path references present. CSS, data, storage and formula unchanged except version constant. No runtime/browser result.
+- Actual browser OCR: NOT_RUN in this batch; prior user screenshot failure remains unresolved until fresh test. Public Pages retrieval BLOCKED. Domain, rights, UAT, full browser and offline tests outstanding. No Android/API/deployment.
+- Framework matched alpha3 headers STATIC only, independent manifest and separate adoption evidence absent. Bounded app correction under owner scope, not full framework verification.
+
+## Install / rollback
+If design2.1 is fully installed on authorized private staging, extract update and replace files preserving paths. Maximum 100 files per upload; do not upload ZIP itself. Close all app tabs and reopen; hard refresh. Open docs/ocr-check.html?v=2.2 and verify heading Diagnosis RC13-design2.2, run test once. Report status and full JSON (synthetic only). If any asset is not MATCH, inspect path/HTTP/bytes/hash before attempting OCR. If all eight MATCH but initialization fails, inspect stages and error.diagnostic. If both synthetic cases pass, validate actual readable label in Periksa makanan, both modes, then test cancellation/phone/offline separately. Never clear user storage. Backup diary first. Rollback by restoring exact prior design2.1 package, preserving IndexedDB; remove only three new diagnostic/test files and this report from clean staging if needed. Existing deployed public site has unresolved rights; do not publish further until approved.

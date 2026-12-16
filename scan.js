@@ -24,7 +24,7 @@ const ocrError=(code,message)=>Object.assign(Error(message),{code});
 const missingEngine=()=>ocrError('OCR_ENGINE_MISSING','Pembaca foto lokal belum terpasang. Ketik informasi label atau gunakan AI pribadi.');
 let vendorPromise;
 async function loadLocalOCR(){if(globalThis.Tesseract&&typeof globalThis.Tesseract.createWorker==='function')return globalThis.Tesseract;if(!vendorPromise)vendorPromise=new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=localURL('./vendor/tesseract.min.js');const fail=()=>{clearTimeout(timer);s.remove();reject(missingEngine())};const timer=setTimeout(fail,10000);s.onload=()=>{clearTimeout(timer);if(typeof globalThis.Tesseract?.createWorker==='function')resolve(globalThis.Tesseract);else fail()};s.onerror=fail;document.head.append(s)}).catch(e=>{vendorPromise=null;throw e});return vendorPromise}
-export async function readLabelPhotos(files,{signal,onProgress=()=>{},onIssue=()=>{},decoder=globalThis.createImageBitmap,Detector=globalThis.TextDetector,loadEngine=loadLocalOCR,timeouts={}}={}){
+export async function readLabelPhotos(files,{signal,onProgress=()=>{},onIssue=()=>{},onDiagnostic=()=>{},decoder=globalThis.createImageBitmap,Detector=globalThis.TextDetector,loadEngine=loadLocalOCR,timeouts={}}={}){
  if(!Array.isArray(files)||!files.length||files.length>6||files.some(f=>!validScanFile(f)))throw Error('Pilih maksimal 6 foto JPG, PNG atau WebP, masing-masing 10 MB.');
  if(typeof decoder!=='function')throw ocrError('OCR_BROWSER_UNAVAILABLE','Browser belum mendukung pembacaan foto. Ketik informasi label atau gunakan AI pribadi.');
  const limit={decode:15000,init:90000,read:60000,...timeouts};const texts=Array(files.length).fill('');let detector=null,worker=null,engineFailure=null,firstFailure=null,readCompleted=false;
@@ -32,7 +32,22 @@ export async function readLabelPhotos(files,{signal,onProgress=()=>{},onIssue=()
  const progress=(index,stage,percent=null)=>{if(!signal?.aborted)onProgress({index,total:files.length,stage,percent})};
  const terminate=async w=>{if(w)try{await boundedOperation(()=>w.terminate(),5000)}catch{/* best effort; no claim of native cancellation */}};
  let currentIndex=0;
- const ensureWorker=async()=>{if(worker)return worker;if(engineFailure)throw engineFailure;try{const engine=await boundedOperation(loadEngine,15000,()=>{},signal);if(typeof engine?.createWorker!=='function')throw missingEngine();progress(currentIndex,'loading');worker=await boundedOperation(()=>engine.createWorker(['ind','eng'],1,{workerPath:localURL('./vendor/worker.min.js'),corePath:localURL('./vendor/core'),langPath:localURL('./vendor/lang'),workerBlobURL:false,cacheMethod:'none',logger:m=>{if(m?.status==='recognizing text'&&Number.isFinite(m.progress))progress(currentIndex,'reading',Math.round(Math.max(0,Math.min(1,m.progress))*100))}}),limit.init,terminate,signal);return worker}catch(e){if(e?.name==='AbortError')throw e;engineFailure=e?.code==='OCR_ENGINE_MISSING'?missingEngine():ocrError('OCR_INIT_FAILED','Pembaca foto lokal gagal disiapkan. Periksa koneksi ke aplikasi, lalu coba lagi atau ketik label.');throw engineFailure}};
+ // Tesseract 6 may report a language/API error through errorHandler without settling
+ // createWorker. Bridge that callback to rejection; dispose a worker returned later.
+ let initStage='loading library';
+ const diagnostic=(stage,detail=null)=>{try{onDiagnostic({stage,detail})}catch{/* diagnostic observers cannot interrupt OCR */}};
+ const errorDetail=e=>String(e?.message||e||'Unknown error').slice(0,500);
+ const startWorker=engine=>new Promise((resolve,reject)=>{
+  let settled=false;
+  const rejectOnce=e=>{if(settled)return;settled=true;reject(e)};
+  Promise.resolve().then(()=>engine.createWorker(['ind','eng'],1,{
+   workerPath:localURL('./vendor/worker.min.js'),corePath:localURL('./vendor/core'),langPath:localURL('./vendor/lang'),workerBlobURL:false,cacheMethod:'none',
+   errorHandler:e=>{if(!settled)rejectOnce(Error(errorDetail(e)))},
+   logger:m=>{if(typeof m?.status==='string'&&['loading tesseract core','initializing tesseract','loading language traineddata','initializing api'].includes(m.status)&&!settled){initStage=m.status;diagnostic(initStage);}
+    if(m?.status==='recognizing text'&&Number.isFinite(m.progress))progress(currentIndex,'reading',Math.round(Math.max(0,Math.min(1,m.progress))*100));}
+  })).then(w=>{if(settled){void terminate(w);return}settled=true;resolve(w)},rejectOnce);
+ });
+ const ensureWorker=async()=>{if(worker)return worker;if(engineFailure)throw engineFailure;try{initStage='loading library';diagnostic(initStage);const engine=await boundedOperation(loadEngine,15000,()=>{},signal);if(typeof engine?.createWorker!=='function')throw missingEngine();progress(currentIndex,'loading');initStage='starting worker';diagnostic(initStage);worker=await boundedOperation(()=>startWorker(engine),limit.init,terminate,signal);diagnostic('worker ready');return worker}catch(e){if(e?.name==='AbortError')throw e;const detail={stage:initStage,detail:errorDetail(e)};diagnostic(detail.stage,detail.detail);engineFailure=e?.code==='OCR_ENGINE_MISSING'?missingEngine():ocrError('OCR_INIT_FAILED','Pembaca foto lokal gagal disiapkan. Periksa koneksi ke aplikasi, lalu coba lagi atau ketik label.');engineFailure.diagnostic=detail;throw engineFailure}};
  try{
   if(typeof Detector==='function')try{detector=new Detector()}catch{/* optional */}
   for(let index=0;index<files.length;index++){

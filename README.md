@@ -1,3 +1,6 @@
+# RC13-design2.2 | OCR startup diagnosis (STAGING candidate)
+Worker-reported startup errors now propagate to the adapter; synthetic-label developer diagnostic checks eight relevant asset hashes and logs actual startup phase and error. No engine, model, nutrition, UX layout or storage changes. Actual browser recognition remains unverified. See docs/SARING_OCR_RC13-design2.2.md. Do not publish before required tests and rights.
+
 # RC13-design2.1 | OCR runtime integration (STAGING candidate)
 Pinned Tesseract.js 6.0.1, core 6.0.0 and Indonesian/English models bundled. Existing UX, calculations and verification unchanged. See docs/SARING_OCR_RC13-design2.1.md for actual verification status. Earlier entries historical. Do not publish before data rights and required tests.
 
