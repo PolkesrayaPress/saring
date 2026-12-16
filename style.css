@@ -360,3 +360,6 @@ body[data-route=vision] .vision-step .actions :is(button,.button),body[data-rout
  html{scroll-padding-top:12px}
 }
 @media(max-width:400px){.menu-disclosure[open] #nav{grid-template-columns:1fr}}
+
+/* RC13-design2: OCR progress, existing palette */
+.ocr-progress{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:12px}.ocr-progress label{display:block;margin:0 0 8px}.ocr-progress progress{width:100%;height:12px;accent-color:var(--action-bg)}#ocrCancel[hidden],#ocrProgress[hidden]{display:none!important}

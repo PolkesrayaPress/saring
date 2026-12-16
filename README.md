@@ -1,3 +1,6 @@
+# RC13-design2 | OCR reliability & UX (candidate staging incomplete)
+OCR progress, cancel and specific errors, per-photo fallback. Two language models included, JS/worker/WASM engine not bundled. No claim full OCR success. See docs/SARING_OCR_RC13-design2.md. Prior sections are historical. Existing data, menus and formulas retained. Do not publish.
+
 # RC13-design1 | Design & UX Foundation (staging terbatas)
 Beranda dan navigasi lebih terarah, Periksa makanan empat langkah, detail gizi terbuka default untuk tenaga kesehatan. Semua kontrak domain dipertahankan. Lihat docs/DESIGN_SYSTEM_RC13-design1.md. Pengujian aplikasi lengkap belum dilakukan; hak distribusi belum dikonfirmasi, jangan publikasikan. Riwayat di bawah historis.
 

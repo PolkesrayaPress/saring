@@ -1,3 +1,8 @@
+# RC13-design2 | Candidate staging incomplete
+- Native blank/error falls back per photo; progress, cancel, separate results and specific messages. Manual verification preserved.
+- Added licensed ind/eng models only; Tesseract.js browser engine remains blocked by asset retrieval.
+- No formula, recipe, storage, AI, palette, navigation or Android change. Browser runtime and domain validation remain open.
+
 # RC13-design1 | Design & UX Foundation (staging terbatas)
 Beranda dan navigasi lebih terarah, Periksa makanan empat langkah, detail gizi terbuka default untuk tenaga kesehatan. Semua kontrak domain dipertahankan. Lihat docs/DESIGN_SYSTEM_RC13-design1.md. Pengujian aplikasi lengkap belum dilakukan; hak distribusi belum dikonfirmasi, jangan publikasikan. Riwayat di bawah historis.
 
