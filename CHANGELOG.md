@@ -1,3 +1,6 @@
+# RC13-design1 | Design & UX Foundation (staging terbatas)
+Beranda dan navigasi lebih terarah, Periksa makanan empat langkah, detail gizi terbuka default untuk tenaga kesehatan. Semua kontrak domain dipertahankan. Lihat docs/DESIGN_SYSTEM_RC13-design1.md. Pengujian aplikasi lengkap belum dilakukan; hak distribusi belum dikonfirmasi, jangan publikasikan. Riwayat di bawah historis.
+
 # 1.0.0-rc12 | Candidate staging terbatas, batch 01
 - OCR hanya menyarankan angka pada baris natrium yang jelas dan tunggal, bukan zat gizi lain atau senyawa natrium.
 - Pergantian foto/jenis dan impor AI mengosongkan konteks lama; basis dan satuan harus dipilih jika angka diketahui. Hasil lama disembunyikan saat isian berubah.

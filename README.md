@@ -1,3 +1,6 @@
+# RC13-design1 | Design & UX Foundation (staging terbatas)
+Beranda dan navigasi lebih terarah, Periksa makanan empat langkah, detail gizi terbuka default untuk tenaga kesehatan. Semua kontrak domain dipertahankan. Lihat docs/DESIGN_SYSTEM_RC13-design1.md. Pengujian aplikasi lengkap belum dilakukan; hak distribusi belum dikonfirmasi, jangan publikasikan. Riwayat di bawah historis.
+
 # RC12 | Defensive Red Team, batch 01 (KANDIDAT STAGING TERBATAS)
 Pemeriksaan label lebih konservatif; pergantian foto/jenis makanan mengosongkan isian lama dan hasil, dasar angka serta satuan dipilih eksplisit. Resep Nusantara tetap menu tersendiri, dimuat otomatis tanpa impor pengguna. Tidak ada perubahan katalog, AI pribadi, CSS atau penyimpanan. Lihat docs/SARING_RC12_PANDUAN.md. Hak redistribusi belum dikonfirmasi, jangan unggah ke repository publik atau Pages. Riwayat sebelumnya bersifat historis.
 

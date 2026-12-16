@@ -339,3 +339,24 @@ body[data-route=home] .photo-grid .photo-tile:nth-child(4) img{object-position:5
 /* RC2: audience preference, existing theme tokens and images unchanged. */
 .audience-control{display:flex;flex-direction:column;gap:3px;font-size:.75rem;min-width:0;margin:0}.audience-control select{font:inherit;font-weight:700;width:auto;max-width:100%;min-width:0;margin:0;padding:7px 9px}.head-actions{flex-wrap:wrap}.audience-subnav{margin-top:1rem}.audience-subnav .actions{flex-wrap:wrap}
 @media(max-width:600px){.audience-control{max-width:100%}.head-actions{max-width:100%}}
+
+/* RC13-design1: scoped usability additions, existing palette and tokens retained. */
+.menu-disclosure{border:0;box-shadow:none;background:transparent;overflow:visible}
+.menu-disclosure>summary{cursor:pointer;font-weight:700;padding:10px 8px;min-height:44px;color:var(--ink)}
+@media(min-width:951px){.menu-disclosure>summary{display:none}}
+body[data-route=home] #home-modules{margin-top:24px}
+body[data-route=home] .photo-heading{margin-top:28px}
+.vision-step>h2{display:flex;align-items:center;gap:10px;line-height:1.35}
+.ux-step-number{display:inline-grid;place-items:center;flex:0 0 32px;height:32px;border-radius:50%;background:var(--action-bg);color:var(--action-ink);font-size:1rem;font-weight:800}
+.vision-extra>summary,#personalAI>summary{min-height:44px;padding-block:10px;cursor:pointer}
+body[data-route=vision] .vision-step .actions :is(button,.button),body[data-route=vision] .vision-step>button{min-height:44px}
+@media(max-width:950px){
+ .topbar{position:relative;flex-wrap:wrap;gap:10px}.quick-nav{order:3;flex-basis:100%;flex-wrap:wrap;justify-content:flex-start;overflow:visible;gap:4px}
+ .quick-nav a{min-height:44px;display:inline-flex;align-items:center;white-space:normal}
+ .head-actions button,.audience-control select{min-height:44px}.sidebar__intro{display:none}
+ .menu-disclosure[open] #nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;scroll-snap-type:none;gap:8px;padding:4px}
+ #nav a.nav-tile{min-width:0;max-width:none;min-height:44px;width:100%;white-space:normal;overflow-wrap:anywhere}
+ #nav a.nav-tile .nav-label{min-width:0}
+ html{scroll-padding-top:12px}
+}
+@media(max-width:400px){.menu-disclosure[open] #nav{grid-template-columns:1fr}}
