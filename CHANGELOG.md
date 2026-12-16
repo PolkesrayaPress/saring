@@ -1,3 +1,9 @@
+# 1.0.0-rc12 | Candidate staging terbatas, batch 01
+- OCR hanya menyarankan angka pada baris natrium yang jelas dan tunggal, bukan zat gizi lain atau senyawa natrium.
+- Pergantian foto/jenis dan impor AI mengosongkan konteks lama; basis dan satuan harus dipilih jika angka diketahui. Hasil lama disembunyikan saat isian berubah.
+- Katalog, formula, CSS, penyimpanan, SANTAP dan prompt AI tidak diubah. Audit inventaris sumber saja, Progas belum ditranskripsi seluruhnya.
+- Browser, validasi domain, hak dan persetujuan publik belum terpenuhi.
+
 # 1.0.0-rc11.2 | Candidate staging terbatas
 - Menu Resep Nusantara berdiri sendiri di sidebar, beranda, footer dan tautan Masak lebih sehat pada kedua mode; 7/8 menu utama. Rute lama tetap.
 - Pemuatan otomatis katalog 376 entri dari aset aplikasi, tanpa impor JSON atau menu penyimpanan resep untuk pengguna. Pencarian nama/bahan, wilayah, pagination, status gagal dan coba lagi; filter telaah lanjutan khusus tenaga kesehatan.
