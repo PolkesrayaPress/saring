@@ -1,3 +1,6 @@
+# RC13-design2.6 | Ingredient Intelligence (STAGING kandidat)
+Ekstraksi draf komposisi satu foto, pratinjau istilah natrium dari kamus existing, konfirmasi produk sama sebelum mengisi komposisi. Tidak menghitung natrium dari komposisi. Lihat docs/SARING_RC13-design2.6_PANDUAN.md dan docs/ocr-check-design2.6.html. Hak data dan validasi runtime/domain belum tuntas.
+
 # RC13-design2.5 | Nutrition Label Intelligence (STAGING kandidat)
 Draf OCR satu foto diperluas: energi, protein, lemak total, karbohidrat, gula; lemak jenuh hanya referensi teks. Angka ambigu ditolak; verifikasi pengguna dan dasar natrium tetap wajib. Mesin/model, formula, data, penyimpanan, desain dan seluruh rute existing dipertahankan. Lihat docs/SARING_RC13-design2.5_PANDUAN.md. Diagnostik docs/ocr-check-design2.5.html. Hak distribusi dan validasi runtime/domain belum tuntas.
 

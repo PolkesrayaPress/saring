@@ -1,0 +1,11 @@
+# SARING RC13-design2.6 | Panduan uji terbatas
+Gunakan UPDATE hanya jika RC13-design2.5 telah terpasang lengkap. Ekstrak dan unggah isi ZIP dengan struktur folder yang sama, bukan ZIP mentah. FULL dibagi <=100 file per tahap upload. Gunakan lingkungan staging berizin; hak redistribusi data existing belum terkonfirmasi. Jangan hapus data situs/IndexedDB. Simpan cadangan catatan melalui fitur existing sebelum pembaruan, tutup semua tab lama lalu buka versi baru.
+
+## Pengujian
+1. Buka `docs/ocr-check-design2.6.html`, pastikan Diagnosis RC13-design2.6, jalankan tes. Harapan: 8 MATCH, matches [true,true,true], draftMatches [true,true,true], ingredientMatch true, issues []. Label D hanya komposisi, tanpa angka natrium; ini target uji, bukan hasil browser yang sudah terbukti.
+2. Periksa makanan: pilih mode pangan/minuman kemasan atau bumbu, foto label/komposisi, Baca tulisan pada foto, pilih hasil satu foto. Panel Komposisi dari foto terpilih memberi petunjuk. Jika judul dan teks cukup jelas, tekan Isi daftar komposisi, pastikan foto dari produk yang sama, dan konfirmasi. Isian angka yang sudah ada tidak diganti, tetapi konfirmasi dan hasil sebelumnya dibatalkan. Draf angka dari satu foto juga bisa mengisi komposisi bila tersedia pada foto itu. Tidak menggabungkan beberapa foto otomatis.
+3. Cocokkan seluruh bahan dengan kemasan. Ketik manual jika tidak jelas, lalu gunakan tombol existing Periksa natrium tersembunyi. Hasil hanya pencocokan istilah dari kamus existing, bukan verifikasi kandungan, jumlah natrium, bahaya bahan, alergi atau rekomendasi diet. Angka natrium hanya dari label atau sumber kuantitatif yang diperiksa. Data tidak lengkap bukan bukti bebas natrium.
+4. Uji batal, ganti foto/mode, rotasi/potong, input manual, AI pribadi, hitung dan catat, kedua mode pengguna serta tema. Uji foto label nyata; laporkan kesalahan, termasuk satuan dan istilah. Jangan kirim data pribadi.
+
+## Rollback
+Jika bermasalah, cadangkan catatan, kembalikan semua file yang dimodifikasi dari FULL design2.5 termasuk sw.js; hapus file baru kandidat bila diperlukan setelah memastikan path. Tutup semua tab aplikasi dan buka versi yang dikembalikan. Jangan hapus IndexedDB. Tidak ada migrasi skema data.
