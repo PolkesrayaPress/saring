@@ -1,3 +1,6 @@
+# RC13-design2.5 | Nutrition Label Intelligence (STAGING kandidat)
+Draf OCR satu foto diperluas: energi, protein, lemak total, karbohidrat, gula; lemak jenuh hanya referensi teks. Angka ambigu ditolak; verifikasi pengguna dan dasar natrium tetap wajib. Mesin/model, formula, data, penyimpanan, desain dan seluruh rute existing dipertahankan. Lihat docs/SARING_RC13-design2.5_PANDUAN.md. Diagnostik docs/ocr-check-design2.5.html. Hak distribusi dan validasi runtime/domain belum tuntas.
+
 # RC13-design2.4 | Pengolahan foto OCR (staging terbatas)
 Editor foto lokal opsional: rotasi, crop tepi, kecerahan, kontras, abu-abu, perbandingan foto asli dan hasil, terapkan/reset per foto. OCR membaca foto aktif setelah konfirmasi dan baca ulang; draf lama dibatalkan. Tidak ada perubahan mesin OCR, formula atau data. Lihat docs/SARING_RC13-design2.4_PANDUAN.md dan docs/ocr-check-design2.4.html. Riwayat berikut historis. Hak distribusi dan pengujian domain/runtime belum tuntas.
 

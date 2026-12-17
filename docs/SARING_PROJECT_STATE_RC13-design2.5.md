@@ -1,0 +1,2 @@
+# SARING_PROJECT_STATE | RC13-design2.5
+17 Dec 2026. Baseline design2.4; scope integrated OCR research/application. Candidate expands conservative nutrition draft and developer smoke check C. No engine/model, database, CSS, storage or formula change. 44/44 parser and 10 isolated handler checks; historical 24 text replay legacy outputs unchanged. Full OCR/UX, real labels, domain, rights, approval unresolved. Android deferred. Next: composition extraction, then structure/basis and real label benchmark. One application, research evidence only. Rollback design2.4.
