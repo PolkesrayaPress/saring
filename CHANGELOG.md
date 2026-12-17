@@ -1,3 +1,9 @@
+# RC13-design2.4 | Intelligent Image Processing (STAGING candidate)
+- Editor foto opsional sebelum OCR: rotasi per 90°, crop tepi, kecerahan/kontras, abu-abu, pratinjau dan reset per foto; asli dipertahankan.
+- Penggantian foto aktif secara eksplisit membatalkan hasil OCR/draf lama.
+- Penanda versi diagnostik diselaraskan, URL baru tersedia. Tidak ada perubahan engine, data, formula (kecuali versi), storage atau menu.
+- Pengujian komponen terisolasi bukan validasi OCR label nyata atau aplikasi menyeluruh.
+
 # RC13-design2.3 | OCR label draft (STAGING candidate)
 One selected photo can fill conservative draft sodium, serving size and package count after explicit replacement confirmation. Basis and quantity still require human review; manual and AI paths retained. New diagnostic URL docs/ocr-check-design2.3.html. No crop/rotation or OCR accuracy claim.
 

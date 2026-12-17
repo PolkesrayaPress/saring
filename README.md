@@ -1,3 +1,6 @@
+# RC13-design2.4 | Pengolahan foto OCR (staging terbatas)
+Editor foto lokal opsional: rotasi, crop tepi, kecerahan, kontras, abu-abu, perbandingan foto asli dan hasil, terapkan/reset per foto. OCR membaca foto aktif setelah konfirmasi dan baca ulang; draf lama dibatalkan. Tidak ada perubahan mesin OCR, formula atau data. Lihat docs/SARING_RC13-design2.4_PANDUAN.md dan docs/ocr-check-design2.4.html. Riwayat berikut historis. Hak distribusi dan pengujian domain/runtime belum tuntas.
+
 # RC13-design2.3 | OCR label draft (staging only)
 See docs/SARING_SCOPE_RC13-design2.3.md. Open docs/ocr-check-design2.3.html for version-specific synthetic diagnostics. In Periksa makanan use Isi draf dari foto terpilih, check the original label, enter name and choose basis and amount unit manually. No public deployment until rights and validation are complete.
 

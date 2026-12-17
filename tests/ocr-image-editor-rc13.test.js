@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {imagePlan,DEFAULT_EDIT} from '../ocr-image-editor.js';
+const plan=(w,h,ed={})=>imagePlan(w,h,{...DEFAULT_EDIT,...ed});
+test('identity geometry',()=>assert.deepEqual(plan(400,200),{rw:400,rh:200,x:0,y:0,cw:400,ch:200,width:400,height:200}));
+for(const rotation of [90,270])test('swap orientation '+rotation,()=>assert.deepEqual(plan(400,200,{rotation,left:10,top:25,right:20,bottom:25}),{rw:200,rh:400,x:20,y:100,cw:140,ch:200,width:140,height:200}));
+test('180 degrees keeps dimensions',()=>assert.equal(plan(400,200,{rotation:180}).width,400));
+test('bounded large image',()=>{const p=plan(6000,4000);assert.ok(p.width*p.height<=6e6);assert.ok(p.width<=3200&&p.height<=3200)});
+test('tiny image remains nonzero',()=>{const p=plan(1,1,{left:45,right:45,top:45,bottom:45});assert.equal(p.width*p.height,1)});
+for(const [w,h,ed] of [[6001,4000,{}],[0,10,{}],[10.1,10,{}],[400,200,{rotation:45}],[400,200,{left:46}],[400,200,{right:-1}],[400,200,{brightness:51}],[400,200,{contrast:NaN}],[400,200,{gray:1}]])test('reject '+JSON.stringify([w,h,ed]),()=>assert.throws(()=>plan(w,h,ed)));
