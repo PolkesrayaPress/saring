@@ -1,3 +1,6 @@
+# RC13-design2.3 | OCR label draft (STAGING candidate)
+One selected photo can fill conservative draft sodium, serving size and package count after explicit replacement confirmation. Basis and quantity still require human review; manual and AI paths retained. New diagnostic URL docs/ocr-check-design2.3.html. No crop/rotation or OCR accuracy claim.
+
 # RC13-design2.2 | OCR startup diagnosis (STAGING candidate)
 Worker-reported startup errors now propagate to the adapter; synthetic-label developer diagnostic checks eight relevant asset hashes and logs actual startup phase and error. No engine, model, nutrition, UX layout or storage changes. Actual browser recognition remains unverified. See docs/SARING_OCR_RC13-design2.2.md. Do not publish before required tests and rights.
 

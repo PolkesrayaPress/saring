@@ -1,3 +1,6 @@
+# RC13-design2.3 | OCR label draft (staging only)
+See docs/SARING_SCOPE_RC13-design2.3.md. Open docs/ocr-check-design2.3.html for version-specific synthetic diagnostics. In Periksa makanan use Isi draf dari foto terpilih, check the original label, enter name and choose basis and amount unit manually. No public deployment until rights and validation are complete.
+
 # RC13-design2.2 | OCR startup diagnosis (STAGING candidate)
 Worker-reported startup errors now propagate to the adapter; synthetic-label developer diagnostic checks eight relevant asset hashes and logs actual startup phase and error. No engine, model, nutrition, UX layout or storage changes. Actual browser recognition remains unverified. See docs/SARING_OCR_RC13-design2.2.md. Do not publish before required tests and rights.
 
