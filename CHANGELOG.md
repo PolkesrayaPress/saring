@@ -1,3 +1,9 @@
+# RC13-design2.7-i18n1 | staging candidate
+
+- Add ID/EN control next to existing theme toggle. Indonesian default; language choice stored separately. English preview translates shell and home, including menus for both user modes. Tool workflows remain Indonesian with explicit preview notice. Switching language does not rerender, reload, or change OCR/input state.
+- Add developer-only diagnostic1 files with retry for temporary asset download errors. Vendor OCR assets and OCR/parser logic unchanged. The diagnosis still reports OCR baseline 2.7 plus diagnosticVersion.
+- No Android conversion or production deployment.
+
 # RC13-design2.7 | Table & Unit Intelligence (STAGING kandidat)
 Draf tabel dari satu foto dengan judul kolom eksplisit, pemilihan dasar angka, pemisahan %AKG dan penolakan satuan/kolom ambigu. Per kemasan hanya referensi; tidak ada konversi otomatis. Lihat docs/SARING_RC13-design2.7_PANDUAN.md dan docs/ocr-check-design2.7.html. Validasi label nyata dan hak distribusi belum tuntas.
 

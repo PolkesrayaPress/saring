@@ -366,3 +366,12 @@ body[data-route=vision] .vision-step .actions :is(button,.button),body[data-rout
 
 /* OCR photo editor; scoped to vision, uses existing semantic tokens. */
 #ocrEditor[hidden],.ocr-editor [hidden]{display:none!important}.ocr-editor{margin:12px 0}.ocr-editor .fields label{min-width:0}.ocr-editor input[type=range]{width:100%;min-height:44px;accent-color:var(--action-bg)}.ocr-editor .button{min-height:44px;white-space:normal}.ocr-editor-compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:12px 0}.ocr-editor-compare figure{margin:0;min-width:0}.ocr-editor-compare canvas{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:8px}.ocr-editor-compare figcaption{font-weight:600;margin-bottom:6px}
+
+/* Adjacent theme and language controls, existing colour and focus tokens. */
+.display-controls{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;max-width:100%}
+.display-controls button{min-height:44px;white-space:nowrap}
+#language{min-width:70px}
+html[lang=id] #language span[lang=id],html[lang=en] #language span[lang=en]{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+#language-scope{margin-bottom:12px}
+@media(max-width:1100px){.topbar{flex-wrap:wrap}.head-actions{max-width:100%}.quick-nav{order:3;flex-basis:100%;justify-content:flex-start;flex-wrap:wrap}}
+@media(max-width:600px){.display-controls{gap:4px}.display-controls button{padding-inline:8px}.head-actions{gap:6px}}

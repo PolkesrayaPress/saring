@@ -9,7 +9,7 @@
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./assets/icon.svg">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&amp;display=swap" referrerpolicy="no-referrer">
-  <link rel="stylesheet" href="./style.css?v=1.0.0-rc13-design2.7">
+  <link rel="stylesheet" href="./style.css?v=1.0.0-rc13-design2.7-i18n1">
 </head>
 <body>
   <a class="skip" href="#main">Lewati ke konten</a>
@@ -28,7 +28,7 @@
     <nav class="quick-nav" aria-label="Navigasi utama"><a href="#home">Beranda</a><a href="#vision">Periksa</a><a href="#diary">Catatan</a><a href="#literacy">Belajar</a><a href="#guide">Panduan</a></nav>
     <div class="head-actions">
       <label class="audience-control" for="audience">Mode penggunaan<select id="audience"><option value="public">Masyarakat</option><option value="professional">Tenaga Kesehatan</option></select></label>
-      <button id="theme" type="button" aria-label="Ubah tema">Mode gelap</button>
+      <div class="display-controls"><button id="theme" type="button" aria-label="Ubah tema">Mode gelap</button><button id="language" type="button" aria-pressed="false" aria-label="Bahasa: Indonesia. Beralih ke English" title="Switch to English"><span lang="id">ID</span><span aria-hidden="true"> / </span><span lang="en">EN</span></button></div>
       <button id="install" type="button" hidden>Pasang aplikasi</button>
     </div>
   </header>
@@ -42,15 +42,15 @@
       </div>
       <details id="menuDisclosure" class="menu-disclosure" open><summary>Semua menu SARING</summary><nav id="nav" aria-label="Menu SARING"></nav></details>
       <div class="side-note">
-        <p><strong>Versi</strong><br>v1.0.0-rc13-design2.7</p>
+        <p><strong>Versi</strong><br>v1.0.0-rc13-design2.7-i18n1</p>
         <p><strong>Penyimpanan</strong><br>Catatan di perangkat Anda</p>
         <p><strong>Fokus</strong><br>Kenali garam dan natrium sebelum makan</p>
       </div>
     </aside>
 
     <main id="main" class="content" tabindex="-1">
-      <div id="notice" role="status" class="notice" hidden></div>
-      <div id="view"></div>
+      <div id="notice" lang="id" role="status" class="notice" hidden></div>
+      <p id="language-scope" class="notice" lang="en" hidden>English preview: home and navigation are available in English. This activity remains in Indonesian. Changing language does not clear your inputs or saved records.</p><div id="view"></div>
     </main>
   </div>
 
@@ -59,7 +59,7 @@
       <section class="footer-identity">
         <a class="brand" href="#home"><img src="./assets/icon.svg" width="52" height="52" alt=""><span><strong>SARING</strong><small>Sistem Analisis dan Rekomendasi Interaktif tentang Natrium dan Garam</small></span></a>
         <p><b>Penafian.</b> SARING membantu Anda belajar memilih makanan. Aplikasi ini bukan alat diagnosis, pengobatan atau pengganti penilaian tenaga kesehatan. Acuan umum WHO dewasa kurang dari 2.000 mg natrium per hari; kebutuhan individu dapat berbeda.</p>
-        <p class="developer-credit"><b>Dikembangkan oleh:</b><br>Deddy Eko Heryanto, S.T. (Pranata Komputer Ahli Muda)<br>Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)<br>Poltekkes Kemenkes Palangka Raya</p>
+        <p class="developer-credit"><b>Dikembangkan oleh:</b><br><span lang="id" data-locale-preserve>Deddy Eko Heryanto, S.T. (Pranata Komputer Ahli Muda)<br>Yetti Wira Citerawati SY, S.Pd., S.Gz., M.Pd. (PLP Ahli Muda)</span><br>Poltekkes Kemenkes Palangka Raya</p>
       </section>
       <section><h2>Menu SARING</h2><ul class="footer-links" id="footerModuleLinks">
         <li><a href="#vision">▣ Periksa foto &amp; label</a></li><li><a href="#hidden">⌕ Natrium tersembunyi</a></li><li><a href="#calculator">＋ Hitung natrium</a></li><li><a href="#database">▤ Daftar pangan</a></li><li><a href="#compare">⇄ Bandingkan makanan</a></li><li><a href="#recipe">▧ Kurangi garam resep</a></li><li><a href="#budget">◷ Rencana natrium harian</a></li><li><a href="#umami">◇ Bumbu &amp; rempah</a></li><li><a href="#diary">▢ Catatan makan</a></li><li><a href="#literacy">✓ Belajar &amp; kuis gizi</a></li><li><a href="#family">⌂ Kebiasaan sehat keluarga</a></li><li><a href="#research">▥ Evaluasi edukasi</a></li>
@@ -68,9 +68,9 @@
         <li><a href="#guide">▤ Panduan penggunaan</a></li><li><a href="#faq">? Pertanyaan umum (FAQ)</a></li><li><a href="#about">▣ Sumber, privasi &amp; cadangan</a></li><li><a href="./DATA_SOURCES.md">↗ Dokumentasi sumber data</a></li><li><a href="https://polkesraya.ac.id" target="_blank" rel="noopener noreferrer">↗ Poltekkes Kemenkes Palangka Raya</a></li><li><a href="https://bibliotec.polkesraya.ac.id" target="_blank" rel="noopener noreferrer">↗ Perpustakaan Poltekkes</a></li><li><a href="https://gizi.polkesraya.ac.id" target="_blank" rel="noopener noreferrer">↗ Jurusan Gizi</a></li></ul>
       <p class="footer-status">Gratis · Tanpa akun</p></section>
     </div>
-    <div class="footer-meta"><p>SARING v1.0.0-rc13-design2.7 · Kandidat rilis uji terbatas · 2026</p><p>Poltekkes Kemenkes Palangka Raya</p></div>
+    <div class="footer-meta"><p>SARING v1.0.0-rc13-design2.7-i18n1 · Kandidat rilis uji terbatas · 2026</p><p>Poltekkes Kemenkes Palangka Raya</p></div>
   </footer>
 
-  <script type="module" src="./app.js?v=1.0.0-rc13-design2.7"></script>
+  <script type="module" src="./app.js?v=1.0.0-rc13-design2.7-i18n1"></script>
 </body>
 </html>
