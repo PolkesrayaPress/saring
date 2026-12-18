@@ -1,3 +1,6 @@
+## RC13-design2.7-i18n3 | Staging
+- Panduan foto label dekat alat OCR. Mesin OCR dan data tidak diubah.
+
 ## RC13-design2.7-i18n2 (staging)
 - Compact icon theme control and explicit ID/EN segments.
 - Strict joined nutrient-name OCR table replay fix.
