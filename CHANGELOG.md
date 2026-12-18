@@ -1,3 +1,6 @@
+# RC13-design2.7 | Table & Unit Intelligence (STAGING kandidat)
+Draf tabel dari satu foto dengan judul kolom eksplisit, pemilihan dasar angka, pemisahan %AKG dan penolakan satuan/kolom ambigu. Per kemasan hanya referensi; tidak ada konversi otomatis. Lihat docs/SARING_RC13-design2.7_PANDUAN.md dan docs/ocr-check-design2.7.html. Validasi label nyata dan hak distribusi belum tuntas.
+
 # RC13-design2.6 | Ingredient Intelligence (STAGING kandidat)
 Ekstraksi draf komposisi satu foto, pratinjau istilah natrium dari kamus existing, konfirmasi produk sama sebelum mengisi komposisi. Tidak menghitung natrium dari komposisi. Lihat docs/SARING_RC13-design2.6_PANDUAN.md dan docs/ocr-check-design2.6.html. Hak data dan validasi runtime/domain belum tuntas.
 

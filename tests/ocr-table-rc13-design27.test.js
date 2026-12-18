@@ -1,0 +1,26 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {labelTableDraft as parse} from '../ocr-table.js';import {detect,parseLabel,sodium} from '../core.js';import {nutritionLabelDraft} from '../ocr-draft.js';import {ingredientLabelDraft} from '../ocr-ingredients.js';
+const d=(t,m=1)=>parse(t,m), v=(t,b='serving',k='sodium_mg')=>d(t).columns.find(c=>c.basis===b)?.values[k]??null;
+const dual='Per sajian Per 100 g %AKG\nNatrium 300 mg 1000 mg 20%\nProtein 3 g 10 g 5%\nGula 6 g 20 g 8%';
+test('dual header exact column values',()=>{const r=d(dual);assert.equal(r.status,'candidate');assert.equal(r.columns.length,2);assert.equal(v(dual),300);assert.equal(v(dual,'100g'),1000);assert.equal(v(dual,'100g','protein_g'),10);assert.equal(v(dual,'serving','sugar_g'),6);assert.deepEqual(r.rejected,[]);});
+test('OCR joined header and cells',()=>assert.equal(v('Persajian Per100g %AKG\nNatrium 300mg 1000mg 20%','100g'),1000));
+test('same consumption different bases',()=>{assert.equal(sodium(v(dual),'serving',1,'serving'),300);assert.equal(sodium(v(dual,'100g'),'100g',30,'g'),300)});
+test('explicit reversed order',()=>assert.equal(v('Per 100 g | Per sajian\nNatrium 1000 mg | 300 mg'),300));
+test('English 100ml and package',()=>{const r=d('Per 100 mL / Per container %DV\nSodium 80 mg 400 mg 4%');assert.equal(r.columns[0].values.sodium_mg,80);assert.equal(r.columns[1].values.sodium_mg,400);assert.equal(r.columns[1].transferable,false);});
+test('package only reference',()=>assert.equal(d('Per kemasan\nNatrium 600 mg').columns[0].transferable,false));
+test('single column with percent',()=>assert.equal(v('Amount per serving\nSodium 0 mg 0%'),0));
+test('bilingual row',()=>assert.equal(v('Per sajian\nNatrium (Sodium) 38 mg'),38));
+test('decimal comma',()=>assert.equal(v('Per sajian\nNatrium 2,5 mg'),2.5));
+test('decimal point',()=>assert.equal(v('Per sajian\nNatrium 2.5 mg'),2.5));
+test('mixed separators Indonesia',()=>assert.equal(v('Per sajian\nNatrium 1.234,50 mg'),1234.5));
+test('mixed separators international',()=>assert.equal(v('Per sajian\nNatrium 1,234.50 mg'),1234.5));
+for(const [name,t] of [
+['ambiguous separator dot','Per sajian\nNatrium 1.000 mg'],['ambiguous separator comma','Per sajian\nNatrium 1,000 mg'],['wrong unit','Per sajian\nNatrium 0.3 g'],['percentage only','Per sajian\nNatrium 10%'],['missing column','Per sajian Per 100 g\nNatrium 300 mg'],['missing explicit unit','Per sajian Per 100 g\nNatrium 300 1000 mg'],['extra value','Per sajian Per 100 g\nNatrium 300 mg 1000 mg 300 mg'],['percent header missing cell','Per sajian Per 100 g %AKG\nNatrium 300 mg 1000 mg'],['duplicate rows','Per sajian\nNatrium 300 mg\nNatrium 300 mg'],['two heading rows','Per sajian\nPer 100 g\nNatrium 300 mg'],['unsupported basis','Per 50 g\nNatrium 300 mg'],['duplicate basis','Per sajian Per serving\nNatrium 300 mg 300 mg'],['row before heading','Natrium 300 mg\nPer sajian'],['inline basis','Natrium 300 mg per sajian'],['range','Per sajian\nNatrium 10-20 mg'],['inequality','Per sajian\nNatrium <10 mg'],['additive','Per sajian\nNatrium benzoat 30 mg'],['invalid group','Per sajian\nNatrium 12.34,50 mg'],['unbounded value','Per sajian\nNatrium 100001 mg'],['mixed labels','Nutrition Facts\nPer sajian\nNatrium 30 mg\nNutrition Facts\nNatrium 50 mg']])test(name,()=>{assert.equal(v(t),null);assert.notEqual(d(t).status,'candidate')});
+test('reject only ambiguous row, keep valid row',()=>{const t='Per sajian Per 100 g\nNatrium 30 mg\nProtein 3 g 10 g';assert.equal(v(t),null);assert.equal(v(t,'100g','protein_g'),10);assert.deepEqual(d(t).rejected,['sodium_mg'])});
+test('ingredients boundary',()=>{const t='Per sajian\nNatrium 30 mg\nKomposisi: garam\nNatrium 50 mg';assert.equal(v(t),30)});
+test('servings per package metadata is not basis',()=>assert.equal(d('Jumlah sajian per kemasan 2\nNatrium 380 mg').status,'not_found'));
+test('legacy labels no explicit basis',()=>{const t='Takaran saji 30 g\nNatrium 380 mg';assert.equal(d(t).status,'not_found');assert.equal(nutritionLabelDraft(t,1,parseLabel).sodium_mg,380)});
+for(const m of [3,4,6,'1'])test('unsupported mode '+m,()=>assert.equal(d(dual,m).status,'unavailable'));
+test('known ingredient generic redundant removed only in opt-in',()=>{const t='garam, MSG (INS 621), natrium benzoat (INS 211).';assert.equal(detect(t).length,4);assert.deepEqual(detect(t,{specificFirst:true}),['Garam / salt / NaCl','MSG / INS 621','Natrium benzoat / INS 211']);});
+test('unknown sodium still flagged alongside known',()=>assert.ok(detect('natrium benzoat, natrium laktat',{specificFirst:true}).includes('Senyawa natrium lain (periksa)')));
+test('ingredient draft never creates quantity',()=>{const t='Komposisi: garam, natrium benzoat.';assert.equal(ingredientLabelDraft(t,1,s=>detect(s,{specificFirst:true})).hits.length,2);assert.equal(nutritionLabelDraft(t,1,parseLabel).sodium_mg,null)});
+test('missing header and multiple nutrient amounts blocks whole table',()=>assert.equal(d('Natrium 30 mg\nProtein 3 g 10 g').status,'ambiguous'));
