@@ -102,8 +102,9 @@ export function localizeInterface(doc,lang,route){
  const meta=doc.querySelector('meta[name="description"]');
  if(meta)meta.content=translate(lang,'SARING (Sistem Analisis dan Rekomendasi Interaktif tentang Natrium dan Garam), aplikasi edukasi gizi preventif, gratis dan nonkomersial.');
  const control=doc.getElementById('language');
- control.setAttribute('aria-pressed',String(lang==='en'));control.setAttribute('aria-label',lang==='en'?'Language: English. Switch to Bahasa Indonesia':'Bahasa: Indonesia. Beralih ke English');
- control.title=lang==='en'?'Switch to Bahasa Indonesia':'Switch to English';
+ control.setAttribute('aria-label',lang==='en'?'Language':'Bahasa');
+ doc.getElementById('lang-id').setAttribute('aria-pressed',String(lang==='id'));
+ doc.getElementById('lang-en').setAttribute('aria-pressed',String(lang==='en'));
  const view=doc.getElementById('view'),note=doc.getElementById('language-scope');
  view.lang=route==='home'?lang:'id';note.hidden=lang!=='en'||route==='home'||!route;
  if(route==='home')localizeTree(view,lang,{home:true});

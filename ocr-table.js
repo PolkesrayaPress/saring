@@ -34,7 +34,7 @@ export function labelTableDraft(text,mode){
  if(![1,2,5].includes(mode)||typeof text!=='string'||text.length>30000)return blank('unavailable');
  const rows=text.split(/\r?\n/).map(s=>s.trim()).filter(Boolean);const stop=rows.findIndex(s=>boundary.test(s));const label=stop<0?rows:rows.slice(0,stop);
  const mentions=label.map((s,i)=>({s,i})).filter(({s})=>!meta.test(s)&&(basisMention.test(s)||/^(?:(?:jumlah|amount|nilai|nutrition|zat\s+gizi|nutrient)\s+)?per\s+/i.test(s)));
- if(!mentions.length){const multiple=label.some(row=>rowspec.some(([,aliases])=>new RegExp(`^(?:${aliases})(?![\\p{L}\\p{N}])`,'iu').test(row))&&[...row.matchAll(/\d[\d.,]*\s*(?:mg|g|kkal|kcal)(?![\p{L}\p{N}])/giu)].length>1);return blank(multiple?'ambiguous':'not_found');}
+ if(!mentions.length){const multiple=label.some(row=>rowspec.some(([,aliases])=>new RegExp(`^(?:${aliases})(?![\\p{L}])`,'iu').test(row))&&[...row.matchAll(/\d[\d.,]*\s*(?:mg|g|kkal|kcal)(?![\p{L}\p{N}])/giu)].length>1);return blank(multiple?'ambiguous':'not_found');}
  if(mentions.length!==1||label.filter(s=>headings.test(s)).length>1)return blank('ambiguous');
  const {s,i}=mentions[0],cols=columnsFrom(s);if(!cols)return blank('ambiguous');
  const result=cols.filter(b=>b!=='percent').map(b=>({basis:b,label:unitLabels[b],transferable:b!=='package',values:Object.fromEntries(rowspec.map(([k])=>[k,null]))}));
@@ -42,7 +42,7 @@ export function labelTableDraft(text,mode){
  for(let j=0;j<label.length;j++){
   if(j===i||child.test(label[j]))continue;
   for(const [key,aliases,unit,max] of rowspec){
-   const prefix=`(?:${aliases})(?![\\p{L}\\p{N}])`;
+   const prefix=`(?:${aliases})(?![\\p{L}])`;
    if(!new RegExp('^'+prefix,'iu').test(label[j]))continue;
    if(seen.has(key)||j<i){rejected.add(key);break;}seen.add(key);
    const row=label[j].match(new RegExp(`^${prefix}(?:\\s*\\(\\s*(?:${aliases})\\s*\\))?\\s*[:=]?\\s*(.*)$`,'iu'));

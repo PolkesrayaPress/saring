@@ -1,3 +1,7 @@
+## RC13-design2.7-i18n2 (staging)
+- Compact icon theme control and explicit ID/EN segments.
+- Strict joined nutrient-name OCR table replay fix.
+
 # RC13-design2.7-i18n1 | staging candidate
 
 - Add ID/EN control next to existing theme toggle. Indonesian default; language choice stored separately. English preview translates shell and home, including menus for both user modes. Tool workflows remain Indonesian with explicit preview notice. Switching language does not rerender, reload, or change OCR/input state.
