@@ -1,3 +1,11 @@
+# v1.0.0-rc13-design2.7-manualai1-bilingual1-publicux1 (kandidat staging)
+
+- Mode masyarakat menampilkan Periksa label sebagai aksi utama, Hitung natrium dan Catat makanan sebagai dua pilihan berikutnya.
+- Empat kegiatan lain tetap tersedia dalam panel kegiatan lainnya. Navigasi samping merangkum pilihan lanjutan.
+- Periksa makanan menampilkan isian label sebelum bantuan AI mandiri opsional. Nilai, dasar angka, jumlah, komposisi, dan konfirmasi tetap diperlukan sesuai alur sebelumnya.
+- Mode tenaga kesehatan dan logika kalkulasi tidak diubah.
+- Teks baru tersedia dalam bahasa Indonesia dan Inggris.
+
 # v1.0.0-rc13-design2.7-manualai1 (kandidat staging)
 
 - Tempatkan pilihan AI mandiri sebelum formulir, ringkas petunjuk empat langkah, dan fokuskan isian nama setelah impor JSON.

@@ -1,11 +1,11 @@
-# SARING bilingual1 | Staging update
+# SARING publicux1 | Pembaruan staging
 
-Base: SARING v1.0.0-rc13-design2.7-i18n4. This package includes the later manual entry and optional personal AI changes. It contains changed files only, not the full food/photo datasets.
+Basis pembaruan: SARING v1.0.0-rc13-design2.7-i18n4. ZIP ini kumulatif dan mencakup perubahan manualai1, bilingual1, serta publicux1. Berisi berkas yang berbeda dari basis, tanpa seluruh dataset/foto.
 
-1. Copy the complete i18n4 site to a staging folder. Back up the site and export any local records from the browser that will be used for testing.
-2. Compare the i18n4 files with the before hashes in the accompanying manifest. Stop if the version or hashes do not match; reconcile the source rather than overwriting an unknown version.
-3. Extract the ZIP at the root of the staging copy, preserving paths. Do not remove the unchanged assets and datasets.
-4. Serve the staging folder over HTTP/HTTPS. Open every route in ID and EN, including the photo manager; test the manual label flow, optional AI JSON import, calculation and diary, plus a reload after the new service worker activates.
-5. Review English health and BPOM wording with a qualified editor. Promote only after browser and domain checks. This package does not deploy itself.
+1. Salin situs i18n4 lengkap ke staging dan buat cadangan file serta ekspor catatan browser untuk pengujian.
+2. Cocokkan versi dan SHA-256 berkas basis dengan manifest. Hentikan bila berbeda.
+3. Ekstrak ZIP di akar salinan staging. Jangan hapus dataset atau aset yang tidak ada di paket.
+4. Jalankan melalui HTTP/HTTPS. Uji mode masyarakat di ID dan EN: beranda, navigasi tambahan, isi label manual, AI opsional, hitung, catat, kembali, pergantian mode, dan muat ulang setelah service worker baru aktif. Periksa mode tenaga kesehatan dan halaman lain.
+5. Tinjau terjemahan dan istilah kesehatan sebelum promosi. Paket ini tidak melakukan deploy.
 
-Rollback: restore the i18n4 copy and reload after its service worker cache activates. Browser records are not changed by this update, but keep a data backup before testing.
+Rollback: pulihkan salinan i18n4 dan muat ulang setelah cache service worker basis aktif. Catatan browser tidak diubah oleh paket, tetapi simpan ekspornya sebelum uji.

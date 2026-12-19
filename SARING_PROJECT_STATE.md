@@ -1,35 +1,35 @@
-# SARING | Checkpoint bilingual1
+# SARING | Checkpoint publicux1
 
 - Project ID: SARING
-- Candidate: 1.0.0-rc13-design2.7-manualai1-bilingual1
-- Development baseline: 1.0.0-rc13-design2.7-manualai1
-- Update ZIP baseline: 1.0.0-rc13-design2.7-i18n4 (includes the manualai1 changes)
+- Candidate: 1.0.0-rc13-design2.7-manualai1-bilingual1-publicux1
+- Baseline kandidat: 1.0.0-rc13-design2.7-manualai1-bilingual1
+- Baseline paket kumulatif: 1.0.0-rc13-design2.7-i18n4
 - Status: CANDIDATE, staging only
-- Scope: ID/EN presentation for active application routes, guide, FAQ and photo manager; preserve manual label entry and optional user-controlled AI JSON import.
-- Non-goals: OCR reactivation, API configuration, source catalog translation, dataset or calculation changes, production deployment.
+- Scope: penyederhanaan beranda dan navigasi masyarakat, urutan isian label sebelum AI opsional, padanan ID/EN untuk teks baru.
+- Non-goals: perubahan perhitungan, data, mode tenaga kesehatan, OCR/API, migrasi catatan, publikasi produksi.
 
-## Acceptance criteria and evidence
+## Kriteria dan bukti
 
-| ID | Criterion | Evidence | Status |
+| ID | Kriteria | Bukti | Status |
 | --- | --- | --- | --- |
-| BI-01 | ID/EN controls translate navigation, forms, options, results and help without clearing input | i18n unit tests, source inspection | STATIC / PASS for unit tests |
-| BI-02 | Fifteen guide sections and twenty FAQ entries have English counterparts | i18n-bilingual unit test | PASS |
-| BI-03 | Quiz questions/explanations, 30-day activities and meal categories translate | i18n-bilingual unit test | PASS |
-| BI-04 | AI prompt changes language; JSON schema and manual verification remain | targeted AI tests | PASS |
-| BI-05 | New translation assets are cached and file paths resolve | static asset check | STATIC |
-| BI-06 | Browser flow in ID and EN on mobile/desktop, async data, offline PWA and photo manager | no executable browser available in local environment | NOT_RUN |
-| BI-07 | Clinical and regulatory wording in English reviewed by a domain professional | no independent domain review | NOT_RUN |
+| UX-01 | Beranda masyarakat mengutamakan Periksa label, lalu Hitung dan Catat | Inspeksi source kandidat | STATIC |
+| UX-02 | Empat menu lain tetap dapat diakses | Inspeksi route dan disclosure | STATIC |
+| UX-03 | Isian label tampil sebelum AI mandiri opsional, konfirmasi tetap wajib | Inspeksi DOM assembly dan event lama | STATIC |
+| UX-04 | Mode tenaga kesehatan tetap menggunakan layout lama | Branch isPro dalam source | STATIC |
+| UX-05 | Teks baru memiliki padanan bahasa Inggris | Unit translate pada kandidat | PASS |
+| UX-06 | Browser mobile/desktop, navigasi, isi label, hitung, simpan, reload PWA | Chromium lokal tidak dapat diluncurkan | NOT_RUN |
+| UX-07 | Keberhasilan pengguna menemukan tugas tanpa kebingungan | Belum ada uji pengguna | NOT_RUN |
 
-## Test checkpoint
+## Pengujian
 
-- Targeted i18n and AI tests passed before final packaging; rerun after last edits.
-- Full legacy suite: 554/571 passed, 17 failed. The 17 match the prior manualai1 baseline categories: retired OCR flow expectations and pre-existing manifest/help checks. They are not evidence for bilingual runtime.
-- No production or staging deployment was performed.
+- Node syntax untuk app.js dan i18n.js: PASS.
+- Suite unit/static kandidat: 554/571 PASS, 17 FAIL sama dengan baseline bilingual1 (12 ekspektasi alur OCR yang sudah dihentikan dan 5 pemeriksaan manifest/panduan lama). Tidak ada kegagalan baru setelah pembaruan ekspektasi versi PWA.
+- Browser lokal: NOT_RUN. Wrapper Chromium mengarah ke binary yang tidak tersedia. Tidak ada deploy.
 
-## Changed files and rollback
+## Perubahan, risiko, rollback
 
-The update ZIP contains only changed/new files relative to i18n4 and includes the manualai1 changes. Apply it to a copy of that exact baseline. Before deployment, keep the previous package and export local records. Rollback by restoring the i18n4 files and reopening the site so its service worker cache activates. The source catalogs and user records are not part of this patch.
+Berkas berubah relatif kandidat bilingual1: app.js, style.css, i18n.js, core.js, index.html, sw.js, package.json, manifest.webmanifest, tests/i18n-preview.test.js, dokumentasi. Menu dan data dasar tetap ada. Risiko utama adalah interaksi tampilan disclosure, focus, dan service worker di perangkat nyata belum diverifikasi. Terapkan hanya pada salinan i18n4 yang hash-nya cocok; rollback dengan memulihkan basis dan cache.
 
-## Next checkpoint
+## Checkpoint berikutnya
 
-Inspect every route in a real browser at desktop and mobile widths, exercise an AI JSON import, calculation, diary save, guide/FAQ language switch, asynchronous catalog rendering, photo manager and offline reload. Review BPOM/WHO wording with a qualified editor before treating this as stable.
+Uji tugas label, masakan, dan catatan pada ponsel dan desktop dalam ID/EN, termasuk perubahan mode, tautan menu tambahan, penggunaan AI opsional, serta PWA offline. Catat jumlah peserta dan keberhasilan tugas sebelum menyatakan UI lebih mudah secara terukur.
