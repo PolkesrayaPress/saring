@@ -1,5 +1,6 @@
-// SARING bilingual preview: translate only the application shell and home page.
-// User-entered values, tool pages, OCR, data records and application logic are excluded.
+// SARING display translations. Input values and stored data are never rewritten.
+import {EXTRA_EN} from './i18n-extra.js';
+import {translateDynamic} from './i18n-dynamic.js';
 export const LOCALE_KEY='saring-language';
 export const languageOf=v=>v==='en'?'en':'id';
 export function loadLanguage(storage){try{return languageOf(storage.getItem(LOCALE_KEY))}catch{return 'id'}}
@@ -40,9 +41,25 @@ export const EN=Object.freeze(Object.fromEntries([
 ['Hitung natrium','Calculate sodium'],['Bijak berbelanja','Shop wisely'],['Masak lebih sehat','Cook more healthily'],['Resep Nusantara','Indonesian recipes'],['Catat makanan','Log food'],['Belajar bijak garam','Learn about salt'],['Evaluasi edukasi','Education assessment'],
 ['Baca label dan kenali sumber natrium.','Read labels and identify sodium sources.'],['Hitung jumlah dari label dan porsi.','Calculate the amount from labels and portions.'],['Cari dan bandingkan makanan.','Find and compare foods.'],['Coba kurangi garam dalam resep.','Try reducing salt in recipes.'],['Cari masakan, lihat bahan, dan coba hitung natrium.','Find dishes, view ingredients and try calculating sodium.'],['Lihat natrium dari catatan Anda.','Review sodium in your records.'],['Kuis dan kebiasaan keluarga.','Quizzes and family habits.'],['Catat hasil tes awal dan akhir kegiatan edukasi.','Record pre- and post-education assessment results.'],
 ['Ganti mode? Isian yang belum disimpan pada halaman ini akan ditutup. Catatan tersimpan tetap ada.','Change user mode? Unsaved inputs on this page will be closed. Saved records will remain.'],
+['Salin nilai natrium dari tabel gizi kemasan, bukan dari persentase AKG.','Copy sodium from the package nutrition table, not the daily value percentage.'],['Periksa apakah label memakai dasar per sajian atau per 100 mL.','Check whether the label uses per serving or per 100 mL.'],['Foto hidangan tidak menentukan natrium. Gunakan Hitung bahan dan porsi jika datanya tersedia.','A meal photo cannot determine sodium. Calculate from ingredients and portions if reliable data is available.'],['Gunakan sumber angka yang sesuai dengan bahan dan berat pangan.','Use sodium data that matches the ingredient and its weight.'],['Periksa label bumbu; jangan menambahkan MSG lagi bila sudah termasuk natrium total.','Check the seasoning label; do not count MSG again if it is already included in total sodium.'],['Gunakan Hitung bahan dan porsi untuk resep.','Use the ingredient and portion calculator for recipes.'],
+['Jenis makanan berubah. Isi ulang data sesuai label dan gunakan instruksi AI yang baru jika perlu.','Food type changed. Re-enter label data and use the updated AI instructions if needed.'],['Instruksi disalin. Buka AI pilihan Anda dan tempel bersama foto label.','Instructions copied. Open your chosen AI and paste them with the label photo.'],['Salin teks yang dipilih secara manual (Ctrl+C atau menu Salin).','Copy the selected text manually (Ctrl+C or Copy menu).'],['Format diterima sebagai draf. Cocokkan angka, satuan, dasar, nama dan komposisi dengan label.','Format accepted as a draft. Check the values, units, basis, name and ingredients against the label.'],['Nama belum diketahui, isi sebelum menghitung.','Name is unknown; enter it before calculating.'],['Gunakan menu Hitung natrium atau Hitung bahan dan porsi dengan berat yang sudah diperiksa.','Use the sodium or ingredient calculator with verified amounts.'],
+['Baca cara menggunakan menu ini','Read how to use this section'],['Pilihan dalam menu ini','Options in this section'],['Kenali sumber natrium','Identify sodium sources'],['Kembali ke Periksa makanan','Back to Check food'],['menu utama','main menu'],
+['1. Pilih jenis makanan','1. Choose food type'],['2. Pilih cara mengisi','2. Choose how to enter data'],['3. Periksa dan lengkapi isian dari label','3. Check and complete the label details'],['4. Periksa dan hitung','4. Check and calculate'],
+['Jenis makanan atau minuman','Food or drink type'],['Pangan kemasan','Packaged food'],['Minuman kemasan','Packaged drink'],['Makanan siap konsumsi','Ready-to-eat meal'],['Bahan mentah','Raw ingredient'],['Bumbu dan penyedap','Seasoning'],['Resep lengkap','Complete recipe'],
+['Gunakan AI mandiri (opsional)','Use your own AI (optional)'],['Instruksi untuk AI pilihan Anda','Instructions for your chosen AI'],['Salin instruksi AI','Copy AI instructions'],['Tempel hasil AI (SARING atau SANTAP)','Paste AI result (SARING or SANTAP)'],['Periksa data AI','Check AI data'],
+['Nama makanan atau minuman','Food or drink name'],['Natrium dari label (mg), kosong jika tidak diketahui','Sodium from the label (mg), leave blank if unknown'],['Angka natrium berlaku untuk','Sodium value applies to'],['Pilih dasar angka','Choose value basis'],['Per sajian','Per serving'],['Per 100 g','Per 100 g'],['Per 100 mL','Per 100 mL'],['Per gram','Per gram'],['Per mL','Per mL'],['Jumlah yang akan dimakan atau diminum','Amount you will eat or drink'],['Satuan jumlah','Amount unit'],['Pilih satuan jumlah','Choose amount unit'],['Sajian','Servings'],['Gram','Grams'],
+['Takaran kemasan dan nilai gizi lain, bila diketahui','Serving details and other nutrients, if known'],['Takaran saji (g)','Serving size (g)'],['Takaran saji (mL)','Serving size (mL)'],['Jumlah sajian per kemasan','Servings per package'],['Energi (kkal)','Energy (kcal)'],['Protein (g)','Protein (g)'],['Lemak (g)','Fat (g)'],['Karbohidrat (g)','Carbohydrate (g)'],['Gula (g)','Sugar (g)'],['Daftar bahan atau komposisi (salin dari kemasan)','Ingredients (copy from the package)'],
+['Hitung dan tampilkan hasil','Calculate and show result'],['Hitung bahan dan porsi','Calculate ingredients and portions'],['Catat hasil ke hari ini','Add result to today'],['Periksa natrium tersembunyi','Check hidden sodium'],['Rencanakan sebelum makan','Plan before eating'],['Siapkan catatan makan','Prepare a food record'],
+['Baca angka pada kemasan asli, isi sendiri, lalu hitung. Semua angka yang tidak diketahui dibiarkan kosong.','Read the original package, enter the values and calculate. Leave unknown values blank.'],
+['Isi langsung dari label pada langkah 3. Jika ingin bantuan, buka AI mandiri di bawah. SARING tidak mengirim foto dan tidak menggunakan API.','Enter values directly from the label in step 3. For help, open your own AI below. SARING does not send photos or use an API.'],
+['Unggah foto label di AI pilihan Anda, tempel instruksi, lalu salin satu blok JSON lengkap. Jangan sertakan wajah atau data pribadi.','Upload the label photo to your chosen AI, paste the instructions, then copy one complete JSON block. Do not include faces or personal data.'],
+['Nama yang belum terlihat boleh kosong saat impor, tetapi harus diisi sebelum menghitung. Angka, satuan dan dasar sajian wajib dicocokkan.','An unreadable name may stay blank on import, but you must fill it in before calculation. Check the values, units and serving basis.'],
+['Periksa nama, satuan natrium mg, dan dasar angka: per sajian, per 100 g, atau per 100 mL. Jangan menyalin persentase AKG sebagai miligram. Jika tidak terbaca, biarkan kosong.','Check the name, sodium in mg, and whether the value is per serving, per 100 g or per 100 mL. Do not copy a daily value percentage as milligrams. Leave unreadable values blank.'],
+['Saya sudah mencocokkan nama, natrium, satuan, dasar angka, jumlah dan bahan dengan label asli. Untuk hidangan tanpa label, gunakan perhitungan bahan dan porsi.','I checked the name, sodium, unit, value basis, amount and ingredients against the original label. For meals without a label, calculate from ingredients and portions.'],
+['Pilih jenis makanan yang valid.','Choose a valid food type.'],['Tulis nama makanan atau minuman.','Enter the food or drink name.'],['Catatan tersimpan di perangkat ini.','Record saved on this device.'],['Belum dapat dihitung','Cannot be calculated yet'],
 ['SARING (Sistem Analisis dan Rekomendasi Interaktif tentang Natrium dan Garam), aplikasi edukasi gizi preventif, gratis dan nonkomersial.','SARING (Interactive Sodium and Salt Analysis and Recommendation System), a free, non-commercial preventive nutrition education app.']
-]));
-// The numeric substitutions are for presentation only, and narrowly match known home UI strings.
+,...EXTRA_EN]));
+// Numeric substitutions are for presentation only; values used by calculations are untouched.
 const groupedInteger=s=>s.replace(/\./g,',');
 const decimal=s=>s.replace(/\./g,',').replace(/,(\d{1,2})$/g,'.$1'); // ID formatted decimal for sodium/percentage
 export function translate(lang,raw,{home=false}={}){
@@ -67,6 +84,16 @@ export function translate(lang,raw,{home=false}={}){
     .replace('Catatan belum tentu lengkap.','Records may be incomplete.');
   }else if(/^\d+(?:\.\d{3})+$/.test(key))out=groupedInteger(key);
  }
+ if(out===null&&key.includes('\n')){const lines=key.split('\n').map(line=>translate(lang,line,{home}));if(lines.some((line,i)=>line!==key.split('\n')[i]))out=lines.join('\n')}
+ if(out===null){let m;
+  if((m=key.match(/^Format diterima sebagai draf\. Cocokkan angka, satuan, dasar, nama dan komposisi dengan label\.(.*)$/)))out=EN['Format diterima sebagai draf. Cocokkan angka, satuan, dasar, nama dan komposisi dengan label.']+(m[1].includes('Nama belum diketahui')?' '+EN['Nama belum diketahui, isi sebelum menghitung.']:'');
+  else if((m=key.match(/^Natrium untuk jumlah yang dipilih: (.*)$/)))out='Sodium for the selected amount: '+m[1];
+  else if((m=key.match(/^([\d.,]+)% dari acuan umum dewasa 2\.000 mg\.$/)))out=m[1]+'% of the general adult reference of 2,000 mg.';
+  else if(key==='Nilai natrium belum diketahui. Gunakan Hitung bahan dan porsi jika ada sumber angka yang sesuai.')out='Sodium is unknown. Calculate from ingredients and portions if you have suitable source values.';
+  else if((m=key.match(/^Istilah bahan yang ditemukan: (.*)$/)))out='Ingredient terms found: '+(m[1]==='Tidak terdeteksi dari teks yang dimasukkan.'?'None found in the entered text.':m[1]);
+  else if(key==='Daftar bahan tidak menunjukkan jumlah natrium masing-masing.')out='The ingredient list does not show sodium amounts for individual ingredients.';
+ }
+ if(out===null)out=translateDynamic(key,s=>translate(lang,s));
  if(out===null)return raw;
  const start=raw.match(/^\s*/)[0],end=raw.match(/\s*$/)[0];
  return start+out+end;
@@ -84,10 +111,10 @@ export function localizeTree(root,lang,{home=false}={}){
   const next=localizeValue(node.nodeValue,textState.get(node),lang,home);
   textState.set(node,next);if(node.nodeValue!==next.rendered)node.nodeValue=next.rendered;
  }
- for(const el of [root,...root.querySelectorAll('[aria-label],[aria-valuetext],[title],[alt]')]){
+ for(const el of [root,...root.querySelectorAll('[aria-label],[aria-valuetext],[title],[alt],[placeholder]')]){
   if(el.closest('#language,[data-locale-preserve]'))continue;
   const previous=attrState.get(el)||{},next={...previous};
-  for(const attr of ['aria-label','aria-valuetext','title','alt'])if(el.hasAttribute(attr)){
+  for(const attr of ['aria-label','aria-valuetext','title','alt','placeholder'])if(el.hasAttribute(attr)){
    const value=localizeValue(el.getAttribute(attr),previous[attr],lang,home);next[attr]=value;
    if(el.getAttribute(attr)!==value.rendered)el.setAttribute(attr,value.rendered);
   }
@@ -106,6 +133,7 @@ export function localizeInterface(doc,lang,route){
  doc.getElementById('lang-id').setAttribute('aria-pressed',String(lang==='id'));
  doc.getElementById('lang-en').setAttribute('aria-pressed',String(lang==='en'));
  const view=doc.getElementById('view'),note=doc.getElementById('language-scope');
- view.lang=route==='home'?lang:'id';note.hidden=lang!=='en'||route==='home'||!route;
- if(route==='home')localizeTree(view,lang,{home:true});
+ const notice=doc.getElementById('notice');if(notice){notice.lang=lang;localizeTree(notice,lang)}
+ view.lang=lang;note.hidden=lang!=='en';
+ localizeTree(view,lang,{home:route==='home'});
 }

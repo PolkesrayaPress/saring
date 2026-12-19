@@ -330,3 +330,12 @@ Beranda dan navigasi lebih terarah, Periksa makanan empat langkah, detail gizi t
 ## RC11.1 (2026-12-15) - Nusantara Recipe Intelligence
 - Katalog Dayak/Nusantara satu area; filter wilayah, pagination, local opt-in persistence and clear.
 - Human-selected blank ingredient template; explicit basis/unit/porsi, no automatic nutrient or quantity transfer. Existing calculator, data, routes, CSS, personal AI and API-off preserved. Rights/domain/browser gates open.
+# v1.0.0-rc13-design2.7-manualai1-bilingual1 (kandidat staging)
+
+- Perluas pilihan ID/EN ke seluruh rute utama, mode masyarakat dan tenaga kesehatan, panduan, FAQ, kuis, tantangan keluarga, pesan hasil, konfirmasi, placeholder, serta pengelola foto.
+- Tambahkan konten Inggris terpisah untuk 15 bagian panduan dan 20 FAQ. Nama pangan, teks sumber dan catatan pengguna tetap dalam bahasa aslinya.
+- Pertahankan formulir dan catatan saat berganti bahasa. Prompt AI mandiri mengikuti bahasa terpilih; kontrak JSON dan pemeriksaan label tetap sama.
+- Lokalkan pesan yang muncul setelah pemuatan asinkron. Angka tampilan baru mengikuti format bahasa; kalkulasi dan data tersimpan tidak berubah.
+- Perbarui versi aset dan daftar cache PWA untuk berkas terjemahan baru. Tidak ada aktivasi OCR atau gateway API.
+- Status tetap kandidat staging; uji browser nyata dan telaah istilah kesehatan/regulasi bilingual belum dijalankan.
+

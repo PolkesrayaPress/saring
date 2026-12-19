@@ -34,19 +34,20 @@ function fixture(){
  const view=element(['Saring Sebelum','Memilih','380 mg']),note=element(),control=element(),meta={content:''};
  const input=element(['Natrium 380 mg']);input.value='380';const field=element(['Periksa makanan'],{},true);view.nodes.push(field.nodes[0]);
  const image=element([],{alt:'Logo SARING'});header.children.push(image);
+ const placeholder=element([],{placeholder:'Contoh: Indomie atau angka barcode'});view.children.push(placeholder);
  const map={'.skip':skip,'.topbar':header,'.sidebar':sidebar,'.site-footer':footer,'meta[name="description"]':meta,language:control,'lang-id':element(),'lang-en':element(),view,'language-scope':note};
  doc.querySelector=s=>map[s];doc.getElementById=s=>map[s];
- return {doc,header,sidebar,footer,skip,view,note,control,input,field,image};
+ return {doc,header,sidebar,footer,skip,view,note,control,input,field,image,placeholder};
 }
 test('I18N-04 ID→EN→ID round-trip preserves nodes, values, attributes and language scope',()=>{
  const f=fixture(),node=f.header.nodes[0];localizeInterface(f.doc,'en','home');
- assert.equal(node.nodeValue,'User mode');assert.equal(f.sidebar.nodes[1].nodeValue,'Check food');assert.equal(f.image.getAttribute('alt'),'SARING logo');assert.equal(f.view.nodes[0].nodeValue,'Check Before');assert.equal(f.field.nodes[0].nodeValue,'Periksa makanan');assert.equal(f.doc.documentElement.lang,'en');assert.equal(f.view.lang,'en');assert.equal(f.note.hidden,true);assert.equal(f.doc.getElementById('lang-en').getAttribute('aria-pressed'),'true');
- localizeInterface(f.doc,'id','home');assert.equal(f.header.nodes[0],node);assert.equal(node.nodeValue,'Mode penggunaan');assert.equal(f.image.getAttribute('alt'),'Logo SARING');assert.equal(f.view.nodes[0].nodeValue,'Saring Sebelum');assert.equal(f.doc.getElementById('lang-en').getAttribute('aria-pressed'),'false');
+ assert.equal(node.nodeValue,'User mode');assert.equal(f.sidebar.nodes[1].nodeValue,'Check food');assert.equal(f.image.getAttribute('alt'),'SARING logo');assert.equal(f.placeholder.getAttribute('placeholder'),'Example: Indomie or barcode digits');assert.equal(f.view.nodes[0].nodeValue,'Check Before');assert.equal(f.field.nodes[0].nodeValue,'Periksa makanan');assert.equal(f.doc.documentElement.lang,'en');assert.equal(f.view.lang,'en');assert.equal(f.note.hidden,false);assert.equal(f.doc.getElementById('lang-en').getAttribute('aria-pressed'),'true');
+ localizeInterface(f.doc,'id','home');assert.equal(f.header.nodes[0],node);assert.equal(node.nodeValue,'Mode penggunaan');assert.equal(f.image.getAttribute('alt'),'Logo SARING');assert.equal(f.placeholder.getAttribute('placeholder'),'Contoh: Indomie atau angka barcode');assert.equal(f.view.nodes[0].nodeValue,'Saring Sebelum');assert.equal(f.doc.getElementById('lang-en').getAttribute('aria-pressed'),'false');
 });
-test('I18N-05 untranslated tool remains Indonesian and preserves form data/active OCR',()=>{
- const f=fixture();f.view.nodes=f.input.nodes;f.view.value='380';const node=f.view.nodes[0];
- localizeInterface(f.doc,'en','vision');assert.equal(f.view.lang,'id');assert.equal(f.note.hidden,false);assert.equal(f.view.nodes[0],node);assert.equal(node.nodeValue,'Natrium 380 mg');assert.equal(f.view.value,'380');
- localizeInterface(f.doc,'id','vision');assert.equal(f.note.hidden,true);assert.equal(f.view.value,'380');
+test('I18N-05 vision tool switches languages without clearing form data',()=>{
+ const f=fixture();f.view.nodes=f.input.nodes;f.view.nodes.push({nodeValue:'1. Pilih jenis makanan',parentElement:f.view});f.view.value='380';const node=f.view.nodes[1];
+ localizeInterface(f.doc,'en','vision');assert.equal(f.view.lang,'en');assert.equal(f.note.hidden,false);assert.equal(f.view.nodes[1],node);assert.equal(node.nodeValue,'1. Choose food type');assert.equal(f.view.value,'380');
+ localizeInterface(f.doc,'id','vision');assert.equal(node.nodeValue,'1. Pilih jenis makanan');assert.equal(f.view.value,'380');
  const handler=app.match(/const chooseLanguage=next=>(.*?)\};/);assert.ok(handler);assert.doesNotMatch(handler[1],/go\(|location\.|abort\(|innerHTML|save\(/);
 });
 test('I18N-06 theme change and dynamically replaced nav text retain active locale and reversible translations',()=>{
@@ -55,10 +56,10 @@ test('I18N-06 theme change and dynamically replaced nav text retain active local
  f.sidebar.nodes[1].nodeValue='Evaluasi edukasi';localizeInterface(f.doc,'en','home');assert.equal(f.sidebar.nodes[1].nodeValue,'Education assessment');
  localizeInterface(f.doc,'id','home');assert.equal(f.header.nodes[1].nodeValue,'Mode terang');assert.equal(f.sidebar.nodes[1].nodeValue,'Evaluasi edukasi');
 });
-test('I18N-07 adjacent controls and existing theme, default ID, explicit preview, PWA cache paths',()=>{
+test('I18N-07 adjacent controls and existing theme, default ID, source-data notice, PWA cache paths',()=>{
  assert.match(html,/<div class="display-controls"><button id="theme"[^>]+>/);assert.match(html,/<div id="language" role="group"/);assert.match(html,/id="lang-id"[^>]+aria-pressed="true"/);assert.match(html,/id="lang-en"[^>]+aria-pressed="false"/);
  assert.match(html,/<html lang="id">/);assert.match(html,/id="language-scope"[^>]+lang="en" hidden/);assert.match(css,/\.display-controls\{display:flex/);assert.match(css,/\.display-controls button\{min-height:44px/);
- assert.match(app,/loadLanguage\(localStorage\)/);assert.match(sw,/i18n\.js\?v=1\.0\.0-rc13-design2\.7-manualai1/);assert.match(sw,/CACHE_VERSION='saring-1\.0\.0-rc13-design2\.7-manualai1'/);
+ assert.match(app,/loadLanguage\(localStorage\)/);assert.match(sw,/i18n\.js\?v=1\.0\.0-rc13-design2\.7-manualai1-bilingual1/);assert.match(sw,/CACHE_VERSION='saring-1\.0\.0-rc13-design2\.7-manualai1-bilingual1'/);
 });
 test('I18N-08 unknown strings and official credits remain unchanged; no arbitrary translations',()=>{
  assert.equal(translate('en','Deddy Eko Heryanto, S.T. (Pranata Komputer Ahli Muda)'),'Deddy Eko Heryanto, S.T. (Pranata Komputer Ahli Muda)');

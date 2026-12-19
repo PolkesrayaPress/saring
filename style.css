@@ -384,3 +384,5 @@ html[data-theme=light] .display-controls #theme .theme-moon{display:block}
 #language-scope{margin-bottom:12px}
 @media(max-width:1100px){.topbar{flex-wrap:wrap}.head-actions{max-width:100%}.quick-nav{order:3;flex-basis:100%;justify-content:flex-start;flex-wrap:wrap}}
 @media(max-width:600px){.display-controls{gap:4px}.display-controls button{padding-inline:8px}.head-actions{gap:6px}}
+
+.manager-language{display:flex;gap:.5rem;justify-content:flex-end;margin:0 0 1rem}.manager-language button[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:2px}

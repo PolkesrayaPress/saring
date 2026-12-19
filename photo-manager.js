@@ -1,7 +1,14 @@
 import {loadDayak} from './dayak-catalog.js';
+import {loadLanguage,saveLanguage,localizeTree,translate} from './i18n.js';
 import {loadAtlas,atlasMatches,mergeAtlas} from './atlas.js';
 const $=id=>document.getElementById(id),MB=1024*1024,limit=50*MB,ext=/\.(jpe?g|png|webp)$/i;
 let data,original=[],queue=[],busy=false;
+let language='id',localizationQueued=false;try{language=loadLanguage(localStorage)}catch{}
+function applyLanguage(){document.documentElement.lang=language;document.title='SARING | '+translate(language,'Pengelola foto');localizeTree(document.querySelector('main'),language);$('manager-lang-id').setAttribute('aria-pressed',String(language==='id'));$('manager-lang-en').setAttribute('aria-pressed',String(language==='en'));}
+function chooseLanguage(next){language=next;try{saveLanguage(localStorage,next)}catch{}applyLanguage();}
+$('manager-lang-id').onclick=()=>chooseLanguage('id');$('manager-lang-en').onclick=()=>chooseLanguage('en');
+new MutationObserver(()=>{if(language!=='en'||localizationQueued)return;localizationQueued=true;queueMicrotask(()=>{localizationQueued=false;applyLanguage()})}).observe(document.querySelector('main'),{subtree:true,childList:true,characterData:true});
+applyLanguage();
 const status=(s,id='status')=>{$(id).textContent=s};
 function element(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e}
 function labeled(parent,label,input){const l=element('label',label);l.append(input);parent.append(l);return input}
