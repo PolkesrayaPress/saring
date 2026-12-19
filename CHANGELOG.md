@@ -1,3 +1,9 @@
+# v1.0.0-rc13-design2.7-i18n4 (kandidat staging)
+
+- Terima nama AI yang tidak diketahui sebagai kosong; minta pengguna mengisinya sebelum menghitung.
+- Pertahankan validasi basis, mode, konfirmasi, dan nama maksimum 200 karakter.
+- Tidak mengubah OCR atau koneksi AI.
+
 ## RC13-design2.7-i18n3 | Staging
 - Panduan foto label dekat alat OCR. Mesin OCR dan data tidak diubah.
 
