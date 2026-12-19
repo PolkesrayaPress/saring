@@ -1,4 +1,14 @@
-# v1.0.0-rc13-design2.7-i18n4 (kandidat staging)
+# v1.0.0-rc13-design2.7-i18n6 (kandidat staging)
+
+- Saat mengganti foto di tengah pembacaan, tunggu proses lama berhenti lalu jalankan OCR foto hasil perbaikan.
+- Tampilkan kode dan tahap bila pembaca foto gagal memulai, agar dapat didiagnosis tanpa mengunggah foto.
+
+# v1.0.0-rc13-design2.7-i18n6 (kandidat staging)
+
+- Setelah memilih Gunakan hasil dan baca tulisan, foto hasil perbaikan langsung dibaca dengan OCR lokal.
+- Foto hasil perbaikan masih perlu diperiksa sebelum dipakai; pembacaan awal dari foto asli tetap tersedia.
+
+# v1.0.0-rc13-design2.7-i18n6 (kandidat staging)
 
 - Terima nama AI yang tidak diketahui sebagai kosong; minta pengguna mengisinya sebelum menghitung.
 - Pertahankan validasi basis, mode, konfirmasi, dan nama maksimum 200 karakter.
