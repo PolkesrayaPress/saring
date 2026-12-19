@@ -1,14 +1,17 @@
-# v1.0.0-rc13-design2.7-i18n6 (kandidat staging)
+# v1.0.0-rc13-design2.7-manualai1 (kandidat staging)
 
-- Saat mengganti foto di tengah pembacaan, tunggu proses lama berhenti lalu jalankan OCR foto hasil perbaikan.
-- Tampilkan kode dan tahap bila pembaca foto gagal memulai, agar dapat didiagnosis tanpa mengunggah foto.
+- Tempatkan pilihan AI mandiri sebelum formulir, ringkas petunjuk empat langkah, dan fokuskan isian nama setelah impor JSON.
+- Aktifkan bantuan AI mandiri melalui salin instruksi dan impor JSON, sambil mempertahankan isian manual.
+- Otomatiskan satuan jumlah saat dasar angka dipilih; saat jenis makanan berganti, kosongkan draf lama.
+- Nama hasil AI yang kosong tetap kosong dan perlu diisi sebelum menghitung.
+- OCR lokal dan gateway API tetap tidak tersedia pada rute Periksa makanan.
 
-# v1.0.0-rc13-design2.7-i18n6 (kandidat staging)
+# v1.0.0-rc13-design2.7-manualai1 (kandidat staging)
 
-- Setelah memilih Gunakan hasil dan baca tulisan, foto hasil perbaikan langsung dibaca dengan OCR lokal.
-- Foto hasil perbaikan masih perlu diperiksa sebelum dipakai; pembacaan awal dari foto asli tetap tersedia.
+- Menu Periksa makanan memakai isian label manual; OCR, gateway API dan impor AI tidak tampil atau aktif pada rute ini.
+- Perhitungan, konfirmasi, catatan dan penyimpanan tetap menggunakan mekanisme semula.
 
-# v1.0.0-rc13-design2.7-i18n6 (kandidat staging)
+# v1.0.0-rc13-design2.7-manualai1 (kandidat staging)
 
 - Terima nama AI yang tidak diketahui sebagai kosong; minta pengguna mengisinya sebelum menghitung.
 - Pertahankan validasi basis, mode, konfirmasi, dan nama maksimum 200 karakter.

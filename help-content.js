@@ -2,18 +2,18 @@
 export const GUIDE = [
   {
     "route": "vision",
-    "title": "01. Periksa foto dan label (NutriVision)",
+    "title": "01. Periksa label secara manual",
     "when": "Gunakan saat memegang bungkus makanan, botol minuman, bumbu, atau ingin memeriksa hidangan.",
     "steps": [
       "Pilih jenis makanan: makanan kemasan, minuman kemasan, makanan siap makan, bahan mentah, bumbu, atau resep lengkap. Pilihan ini menentukan cara aplikasi menangani angka natrium.",
-      "Jika ada kemasan, foto bagian Informasi Nilai Gizi dan daftar komposisi. Pastikan angka, satuan mg, dan takaran saji terlihat jelas. Anda boleh memilih beberapa foto (maksimal 6, masing-masing 10 MB).",
-      "Untuk foto komposisi pangan kemasan, pilih hasil foto lalu Isi daftar komposisi jika tersedia; pastikan produknya sama dan periksa semua bahan. Untuk angka gizi, tekan Baca teks foto bila tersedia, pilih satu hasil foto dan tekan Gunakan teks foto terpilih. Koreksi teks terlebih dahulu. Jika tidak berhasil, ketik sendiri baris natrium, takaran saji dan jumlah sajian per kemasan seperti tertulis pada label, lalu tekan Cari angka natrium. SARING menyarankan angka yang jelas terbaca; periksa kembali semua isian dan pilih sendiri apakah angka berlaku per sajian atau per 100 g/mL. Masukkan komposisi pada kolom bahan.",
-      "Bila ingin bantuan AI, buka NutriBestie AI pribadi (opsional), salin instruksi, buka AI pilihan Anda, unggah foto tanpa informasi pribadi, tempel instruksi, ikuti petunjuk di bawah jawaban AI: tekan Salin kode (Copy) pada blok JSON jika tersedia, kembali ke tab atau aplikasi SARING dan tempel ke kolom hasil AI, lalu tekan Periksa data AI. Jika tombol Salin tidak tersedia, salin objek JSON lengkap secara manual. Tidak perlu API key.",
+      "Jika ada kemasan, baca langsung bagian Informasi Nilai Gizi dan komposisi. Pastikan angka natrium, satuan mg, dan dasar per sajian atau per 100 g/mL terlihat jelas.",
+      "Isi nama makanan, natrium dalam mg dan dasar angkanya langsung dari label. Isi jumlah yang benar-benar dimakan serta daftar bahan yang terbaca. Biarkan angka yang tidak diketahui kosong.",
+      "Jika ingin bantuan AI mandiri, buka petunjuk pada Periksa makanan, salin instruksi, unggah foto di AI pilihan Anda, lalu tempel satu objek JSON. Periksa hasilnya dengan label asli sebelum menghitung; nama kosong perlu diisi sendiri.",
       "Periksa nama produk, angka natrium, apakah angka tersebut per sajian atau per 100 g/mL, serta jumlah yang benar-benar akan dimakan. Isi kolom tambahan jika datanya tersedia. Jangan mengisi 0 jika angka tidak diketahui.",
       "Centang kotak konfirmasi setelah cocok dengan label, lalu tekan Hitung dan tampilkan hasil. Pilih Rencanakan sebelum makan untuk membawa jumlah natrium ke rencana harian, atau Siapkan catatan makan bila sudah dikonsumsi. Periksa kembali sebelum menyimpan. Gunakan Periksa natrium tersembunyi untuk membaca bahan. Untuk hidangan gunakan Hitung bahan dan porsi. Panel referensi BPOM 10/2026 menyediakan persen ALG natrium dan simulasi Nutri-Level khusus minuman; baca syarat dan konfirmasi label. Hasil tidak otomatis masuk catatan makan."
     ],
     "example": "Contoh label: 380 mg per sajian, satu bungkus berisi dua sajian. Jika Anda menghabiskan bungkus itu, isi jumlah 2 sajian. Hasilnya 760 mg natrium. Jika makan satu sajian, hasilnya 380 mg.",
-    "note": "Foto saja tidak dapat memastikan kadar garam hidangan. Pembacaan foto otomatis belum tersedia di semua browser. Jangan menganggap hasil AI sudah benar hanya karena format datanya diterima."
+    "note": "Foto hidangan tidak dapat memastikan kadar garam. Pada menu ini OCR dan gateway API dinonaktifkan. Bantuan AI mandiri opsional, dan hasilnya harus dicocokkan dengan label asli."
   },
   {
     "route": "hidden",
@@ -208,7 +208,7 @@ export const GUIDE = [
     "when": "Baca langkah ini jika aplikasi tidak tampil atau hasil tidak sesuai harapan.",
     "steps": [
       "Daftar pangan belum lengkap: pastikan koneksi internet tersedia, muat ulang halaman, dan tunggu jumlah data selesai dimuat. Jika masih gagal, hubungi pengelola.",
-      "Foto tidak terbaca: ambil foto label lebih dekat dan terang, ketik angka sendiri, atau gunakan bantuan AI sesuai panduan NutriVision.",
+      "Jika label tidak terbaca, jangan menebak angkanya. Biarkan kosong atau cari sumber angka yang dapat diperiksa.",
       "Hasil perhitungan tidak masuk akal: periksa satuan mg atau g, dasar nilai (per sajian atau per 100 g/mL), jumlah yang dimakan, dan apakah ada bahan dihitung dua kali.",
       "Warna atau tampilan lama: tutup seluruh tab SARING dan buka kembali setelah tersambung internet. Jika aplikasi masih memakai versi lama, mintalah bantuan pengelola. Jangan hapus data situs sebelum mengunduh cadangan.",
       "Catatan tidak terlihat di perangkat baru: pulihkan cadangan dari perangkat lama. Jika tidak memiliki cadangan, catatan lama mungkin tidak dapat dipulihkan."
@@ -240,7 +240,7 @@ export const FAQ = [
   ],
   [
     "Haruskah saya membuka NutriBestie atau SANTAP?",
-    "Tidak. SARING mandiri. Panel NutriBestie AI pribadi opsional memakai AI pilihan pengguna melalui salin instruksi dan impor JSON. SARING tidak mengirim foto ke AI dan tidak membutuhkan API key. OCR, input manual, dan impor JSON SANTAP tetap tersedia."
+    "Tidak. SARING mandiri. Menu Periksa makanan menggunakan isian manual dari label asli. OCR dan gateway API dinonaktifkan pada menu ini. Impor JSON dari AI pilihan pengguna tersedia sebagai draf dan tidak membutuhkan API key."
   ],
   [
     "Apakah saya perlu memasukkan database sendiri?",
