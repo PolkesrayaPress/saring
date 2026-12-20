@@ -387,5 +387,7 @@ html[data-theme=light] .display-controls #theme .theme-moon{display:block}
 
 .manager-language{display:flex;gap:.5rem;justify-content:flex-end;margin:0 0 1rem}.manager-language button[aria-pressed="true"]{outline:2px solid currentColor;outline-offset:2px}
 
-/* Public task-first navigation and home. Professional layout stays unchanged. */
-body[data-audience=public] .nav-more{margin:.3rem 0;border:1px solid var(--line,#555);border-radius:12px;padding:.5rem}body[data-audience=public] .nav-more summary{cursor:pointer;font-weight:700;padding:.45rem}body[data-audience=public] .nav-more .nav-tile{margin-top:.25rem}body[data-audience=public] .public-hero{min-height:0}body[data-audience=public] .public-actions{margin-bottom:1rem}body[data-audience=public] .public-more{margin:1rem 0}body[data-audience=public] .public-more summary{cursor:pointer;font-weight:700}body[data-audience=public] .public-more-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.75rem;margin-top:1rem}body[data-audience=public] .public-more-links a{display:grid;gap:.25rem;padding:.8rem;border:1px solid currentColor;border-radius:.7rem}body[data-audience=public] .public-more-links span{font-size:.9rem}body[data-audience=public] .public-daily{margin-top:1rem}
+/* Compact public sidebar; homepage retains its hero, menu cards and four photos. */
+body[data-audience=public] .nav-more{margin:.3rem 0;border:1px solid var(--line,#555);border-radius:12px;padding:.5rem}
+body[data-audience=public] .nav-more summary{cursor:pointer;font-weight:700;padding:.45rem}
+body[data-audience=public] .nav-more .nav-tile{margin-top:.25rem}

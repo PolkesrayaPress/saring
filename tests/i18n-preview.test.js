@@ -59,7 +59,7 @@ test('I18N-06 theme change and dynamically replaced nav text retain active local
 test('I18N-07 adjacent controls and existing theme, default ID, source-data notice, PWA cache paths',()=>{
  assert.match(html,/<div class="display-controls"><button id="theme"[^>]+>/);assert.match(html,/<div id="language" role="group"/);assert.match(html,/id="lang-id"[^>]+aria-pressed="true"/);assert.match(html,/id="lang-en"[^>]+aria-pressed="false"/);
  assert.match(html,/<html lang="id">/);assert.match(html,/id="language-scope"[^>]+lang="en" hidden/);assert.match(css,/\.display-controls\{display:flex/);assert.match(css,/\.display-controls button\{min-height:44px/);
- assert.match(app,/loadLanguage\(localStorage\)/);assert.match(sw,/i18n\.js\?v=1\.0\.0-rc13-design2\.7-manualai1-bilingual1/);assert.match(sw,/CACHE_VERSION='saring-1\.0\.0-rc13-design2\.7-manualai1-bilingual1-publicux1'/);
+ assert.match(app,/loadLanguage\(localStorage\)/);assert.match(sw,/i18n\.js\?v=1\.0\.0-rc13-design2\.7-manualai1-bilingual1/);assert.match(sw,/CACHE_VERSION='saring-1\.0\.0-rc13-design2\.7-manualai1-bilingual1-publicux2'/);
 });
 test('I18N-08 unknown strings and official credits remain unchanged; no arbitrary translations',()=>{
  assert.equal(translate('en','Deddy Eko Heryanto, S.T. (Pranata Komputer Ahli Muda)'),'Deddy Eko Heryanto, S.T. (Pranata Komputer Ahli Muda)');

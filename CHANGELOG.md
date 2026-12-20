@@ -1,3 +1,9 @@
+# v1.0.0-rc13-design2.7-manualai1-bilingual1-publicux2 (kandidat staging)
+
+- Pulihkan beranda masyarakat: hero bergambar, tujuh kartu menu utama, dan empat thumbnail kegiatan tampil lagi.
+- Perbaiki regresi publicux1 yang mengganti seluruh beranda dengan halaman ringkas.
+- Pertahankan navigasi samping yang lebih ringkas dan isian label sebelum AI mandiri opsional.
+
 # v1.0.0-rc13-design2.7-manualai1-bilingual1-publicux1 (kandidat staging)
 
 - Mode masyarakat menampilkan Periksa label sebagai aksi utama, Hitung natrium dan Catat makanan sebagai dua pilihan berikutnya.
