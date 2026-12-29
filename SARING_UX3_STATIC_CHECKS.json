@@ -1,0 +1,90 @@
+{
+  "project_id": "SARING",
+  "candidate": "ux3",
+  "method": "source parse and path inspection; no app script execution",
+  "checks": [
+    {
+      "id": "JS-app.js",
+      "status": "PASS",
+      "actual": "syntax parsed"
+    },
+    {
+      "id": "JS-core.js",
+      "status": "PASS",
+      "actual": "syntax parsed"
+    },
+    {
+      "id": "JS-help-content.js",
+      "status": "PASS",
+      "actual": "syntax parsed"
+    },
+    {
+      "id": "JS-help-content-en.js",
+      "status": "PASS",
+      "actual": "syntax parsed"
+    },
+    {
+      "id": "JS-i18n.js",
+      "status": "PASS",
+      "actual": "syntax parsed"
+    },
+    {
+      "id": "JS-nutrition-tools.js",
+      "status": "PASS",
+      "actual": "syntax parsed"
+    },
+    {
+      "id": "JS-sw.js",
+      "status": "PASS",
+      "actual": "syntax parsed"
+    },
+    {
+      "id": "NAV-4",
+      "status": "PASS",
+      "actual": "inspeksi statis"
+    },
+    {
+      "id": "NAV-SYNC",
+      "status": "PASS",
+      "actual": "inspeksi statis"
+    },
+    {
+      "id": "NAV-MOBILE-CSS",
+      "status": "PASS",
+      "actual": "inspeksi statis"
+    },
+    {
+      "id": "I18N-NAV",
+      "status": "PASS",
+      "actual": "inspeksi statis"
+    },
+    {
+      "id": "COPY-AI",
+      "status": "PASS",
+      "actual": "inspeksi statis"
+    },
+    {
+      "id": "SW-NUTRITION",
+      "status": "PASS",
+      "actual": "inspeksi statis"
+    },
+    {
+      "id": "CORE-VERSION",
+      "status": "PASS",
+      "actual": "inspeksi statis"
+    },
+    {
+      "id": "IMPORTS",
+      "status": "PASS",
+      "actual": "0 missing"
+    },
+    {
+      "id": "SW-ASSETS",
+      "status": "PASS",
+      "actual": "89 refs; 0 missing"
+    }
+  ],
+  "browser": "NOT_RUN, Chromium binary unavailable",
+  "static_pass": 16,
+  "static_fail": 0
+}

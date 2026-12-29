@@ -22,3 +22,7 @@
 ## Risiko dan rollback
 
 Belum ada verifikasi tampilan langsung. Risiko tersisa pada render foto, perilaku navigasi dan cache service worker di staging. Terapkan hanya pada salinan basis yang hash-nya cocok. Rollback ke basis dan cache sebelumnya bila uji gagal. Tidak ada perubahan data pengguna atau deployment produksi.
+
+
+## UX3 candidate, 29 Desember 2026
+Basis inspeksi: arsip lengkap bilingual1 dan pembaruan kumulatif publicux2 sebagai overlay kerja. Basis i18n4 yang diminta paket belum diverifikasi; jangan terapkan perubahan ini pada versi situs yang belum dicocokkan. Perubahan hanya pada navigasi, copy, i18n, identitas cache. Tidak ada perubahan rumus, data, hak akses, URL atau palet. Uji browser dan perangkat masih NOT_RUN.

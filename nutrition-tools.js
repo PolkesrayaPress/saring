@@ -1,13 +1,13 @@
 // SARING RC2: shared, deterministic education helpers, not clinical prescribing.
 import {num,required,sodium,reformulate} from './core.js';
 export const PUBLIC_MENUS=Object.freeze([
- ['vision','Periksa makanan','Baca label dan kenali sumber natrium.'],
+ ['vision','Periksa label makanan','Isi angka natrium dari label dan sesuaikan dengan porsi.'],
  ['calculator','Hitung natrium','Hitung jumlah dari label dan porsi.'],
- ['products','Bijak berbelanja','Cari dan bandingkan makanan.'],
- ['recipe','Masak lebih sehat','Coba kurangi garam dalam resep.'],
+ ['products','Cari produk kemasan','Cari nama atau barcode. Angka natrium perlu dibaca dari kemasan.'],
+ ['recipe','Kurangi garam pada resep','Coba sesuaikan takaran garam dan bumbu dalam resep.'],
  ['nusantara','Resep Nusantara','Cari masakan, lihat bahan, dan coba hitung natrium.'],
  ['diary','Catat makanan','Lihat natrium dari catatan Anda.'],
- ['literacy','Belajar bijak garam','Kuis dan kebiasaan keluarga.']
+ ['literacy','Belajar tentang garam','Kuis dan kebiasaan keluarga.']
 ].map(Object.freeze));
 export const PROFESSIONAL_MENUS=Object.freeze([...PUBLIC_MENUS,Object.freeze(['research','Evaluasi edukasi','Catat hasil tes awal dan akhir kegiatan edukasi.'])]);
 export const PUBLIC_PARENT=Object.freeze({hidden:'vision',database:'products',compare:'products',intelligence:'calculator',umami:'recipe',budget:'diary',family:'literacy'});

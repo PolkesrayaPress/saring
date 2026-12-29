@@ -353,3 +353,7 @@ Beranda dan navigasi lebih terarah, Periksa makanan empat langkah, detail gizi t
 - Perbarui versi aset dan daftar cache PWA untuk berkas terjemahan baru. Tidak ada aktivasi OCR atau gateway API.
 - Status tetap kandidat staging; uji browser nyata dan telaah istilah kesehatan/regulasi bilingual belum dijalankan.
 
+
+
+## UX3 candidate, 29 Desember 2026
+Navigasi ponsel diringkas menjadi empat tujuan; tablet menggunakan satu panel menu. Teks label, produk, AI opsional, bantuan, ID/EN, dan status catatan parsial diperjelas. Belum diuji di browser nyata.

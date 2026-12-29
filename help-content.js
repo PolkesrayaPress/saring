@@ -8,12 +8,12 @@ export const GUIDE = [
       "Pilih jenis makanan: makanan kemasan, minuman kemasan, makanan siap makan, bahan mentah, bumbu, atau resep lengkap. Pilihan ini menentukan cara aplikasi menangani angka natrium.",
       "Jika ada kemasan, baca langsung bagian Informasi Nilai Gizi dan komposisi. Pastikan angka natrium, satuan mg, dan dasar per sajian atau per 100 g/mL terlihat jelas.",
       "Isi nama makanan, natrium dalam mg dan dasar angkanya langsung dari label. Isi jumlah yang benar-benar dimakan serta daftar bahan yang terbaca. Biarkan angka yang tidak diketahui kosong.",
-      "Jika ingin bantuan AI mandiri, buka petunjuk pada Periksa makanan, salin instruksi, unggah foto di AI pilihan Anda, lalu tempel satu objek JSON. Periksa hasilnya dengan label asli sebelum menghitung; nama kosong perlu diisi sendiri.",
+      "Jika ingin bantuan AI pilihan Anda, buka petunjuk pada Periksa label makanan, salin instruksi, unggah foto di AI pilihan Anda, lalu tempel satu objek JSON. Periksa hasilnya dengan label asli sebelum menghitung; nama kosong perlu diisi sendiri.",
       "Periksa nama produk, angka natrium, apakah angka tersebut per sajian atau per 100 g/mL, serta jumlah yang benar-benar akan dimakan. Isi kolom tambahan jika datanya tersedia. Jangan mengisi 0 jika angka tidak diketahui.",
       "Centang kotak konfirmasi setelah cocok dengan label, lalu tekan Hitung dan tampilkan hasil. Pilih Rencanakan sebelum makan untuk membawa jumlah natrium ke rencana harian, atau Siapkan catatan makan bila sudah dikonsumsi. Periksa kembali sebelum menyimpan. Gunakan Periksa natrium tersembunyi untuk membaca bahan. Untuk hidangan gunakan Hitung bahan dan porsi. Panel referensi BPOM 10/2026 menyediakan persen ALG natrium dan simulasi Nutri-Level khusus minuman; baca syarat dan konfirmasi label. Hasil tidak otomatis masuk catatan makan."
     ],
     "example": "Contoh label: 380 mg per sajian, satu bungkus berisi dua sajian. Jika Anda menghabiskan bungkus itu, isi jumlah 2 sajian. Hasilnya 760 mg natrium. Jika makan satu sajian, hasilnya 380 mg.",
-    "note": "Foto hidangan tidak dapat memastikan kadar garam. Pada menu ini OCR dan gateway API dinonaktifkan. Bantuan AI mandiri opsional, dan hasilnya harus dicocokkan dengan label asli."
+    "note": "Foto hidangan tidak dapat memastikan kadar garam. Pada menu ini foto tidak dibaca otomatis. Bantuan dari AI pilihan Anda bersifat opsional, dan hasilnya harus dicocokkan dengan label asli."
   },
   {
     "route": "hidden",
@@ -97,7 +97,7 @@ export const GUIDE = [
       "Isi jumlah porsi awal. Jika berbeda, buka pengaturan opsional untuk mengisi jumlah porsi baru; jika kosong, jumlahnya sama dengan awal. Masukkan berat bersih masing-masing masakan siap santap jika sudah ditimbang untuk mendapatkan natrium per 100 g.",
       "Catat semua bahan tanpa menghitung ganda, periksa sumber, bentuk pangan, berat bersih, satuan dan porsi. Biarkan natrium yang belum diketahui kosong. Centang konfirmasi; simulasi mengasumsikan seluruh natrium bahan tetap dalam masakan dan porsi dibagi rata. Tekan Hitung perubahan.",
       "Bandingkan total resep, per porsi dan per 100 g siap santap secara terpisah. Total turun belum tentu per porsi turun. Baca rincian dan sumber; subtotal bukan total jika angka belum lengkap. Hanya hasil resep baru yang lengkap dan bukan contoh ilustratif dapat dibawa sebagai draf satu porsi ke rencana atau catatan makan. Tidak ada pencatatan otomatis. Tekan Resep baru untuk mulai dari isian kosong.",
-      "Buka menu Resep Nusantara di beranda atau dari Masak lebih sehat. Cari nama masakan, bahan atau wilayah; pilih resep, periksa sumber dan halaman, lalu Gunakan bahan terpilih. Takaran, sumber angka, natrium dan porsi tetap kosong. Lengkapi semua bahan sebelum menghitung.",
+      "Buka menu Resep Nusantara di beranda atau dari Kurangi garam pada resep. Cari nama masakan, bahan atau wilayah; pilih resep, periksa sumber dan halaman, lalu Gunakan bahan terpilih. Takaran, sumber angka, natrium dan porsi tetap kosong. Lengkapi semua bahan sebelum menghitung.",
       "Untuk latihan, pilih Contoh resep untuk memakai ilustrasi Bijak Garam, atau pilih Contoh resep khas Kalimantan Tengah. Baca bahan dan takaran dari buku, tekan Gunakan daftar bahan, lalu lengkapi sumber angka natrium, berat dan jumlah porsi. Anda juga dapat mencari resep berdasarkan nama bahan, misalnya kalakai. Jika tersedia, buka Rujukan natrium untuk diperiksa pada baris bahan, periksa nama serta bentuk pangan, lalu pilih sumber. Angka natrium tetap kosong sampai Anda mengisinya sendiri. Jika satuan berubah, isi ulang jumlah awal dan baru. Beberapa resep pengawetan atau pilihan bumbu tidak dapat dimuat langsung."
     ],
     "example": "Contoh bawaan: 2 g garam menjadi 1 g garam + 1 g MSG, bahan lain tetap 1.470 mg natrium. Total berubah dari 2.256 menjadi 1.986 mg untuk empat porsi, atau dari 564 menjadi sekitar 496,5 mg per porsi.",
@@ -236,11 +236,11 @@ export const FAQ = [
   ],
   [
     "Bagaimana jika foto label tidak terbaca?",
-    "Ambil foto dengan pencahayaan yang baik atau ketik informasi natrium dan komposisi sendiri. Pembacaan foto otomatis belum tersedia pada semua perangkat."
+    "Ambil foto dengan pencahayaan yang baik atau ketik informasi natrium dan komposisi sendiri. Pada menu Periksa label makanan, foto tidak dibaca otomatis. Ketik angka dari label atau gunakan AI pilihan Anda, lalu periksa hasilnya."
   ],
   [
-    "Haruskah saya membuka NutriBestie atau SANTAP?",
-    "Tidak. SARING mandiri. Menu Periksa makanan menggunakan isian manual dari label asli. OCR dan gateway API dinonaktifkan pada menu ini. Impor JSON dari AI pilihan pengguna tersedia sebagai draf dan tidak membutuhkan API key."
+    "Apakah saya perlu memakai aplikasi AI lain?",
+    "Tidak. Anda dapat mengisi angka dari label secara manual. Jika memakai AI pilihan Anda, unggah foto sendiri lalu periksa draf hasilnya dengan label asli sebelum menghitung."
   ],
   [
     "Apakah saya perlu memasukkan database sendiri?",

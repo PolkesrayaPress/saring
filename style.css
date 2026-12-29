@@ -391,3 +391,8 @@ html[data-theme=light] .display-controls #theme .theme-moon{display:block}
 body[data-audience=public] .nav-more{margin:.3rem 0;border:1px solid var(--line,#555);border-radius:12px;padding:.5rem}
 body[data-audience=public] .nav-more summary{cursor:pointer;font-weight:700;padding:.45rem}
 body[data-audience=public] .nav-more .nav-tile{margin-top:.25rem}
+
+/* UX3: one phone navigation and one tablet menu; preserve existing colors. */
+.mobile-nav{display:none}
+@media(max-width:950px){.quick-nav{display:none}.menu-disclosure>summary{min-height:48px;padding:12px;color:var(--ink)}.menu-disclosure[open] #nav{display:grid}}
+@media(max-width:600px){body{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}.mobile-nav{position:fixed;z-index:100;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;padding:5px max(5px,env(safe-area-inset-left,5px)) calc(5px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--line);box-shadow:0 -4px 18px #0003}.mobile-nav :is(a,button){display:grid;place-items:center;min-width:0;min-height:48px;padding:7px 2px;border-radius:9px;background:transparent;color:var(--fg);font-size:.82rem;font-weight:700;text-decoration:none}.mobile-nav :is(a[aria-current=page],button[aria-expanded=true],button[aria-current=page]){background:var(--surface-soft);outline:2px solid var(--focus);outline-offset:-2px}.mobile-nav button{border:0}.sidebar{display:none}body.mobile-menu-open .sidebar{display:block}.menu-disclosure[open] #nav{grid-template-columns:1fr}.grid.module-grid{grid-template-columns:1fr}.module-grid .module{min-height:0}.daily-track[aria-hidden=true]{display:none}.topbar__left .brand small{display:none}}

@@ -1,0 +1,71 @@
+{
+  "project_id": "SARING",
+  "candidate": "1.0.0-rc13-design2.7-manualai1-bilingual1-publicux2-ux3",
+  "status": "CANDIDATE",
+  "source_publicux2_zip_sha256": "c398f004825653c91605d4cbc403cc600fdaec86fea817191b7f5a7a70c6c010",
+  "source_full_zip_sha256": "75687a4a219b9b2fc4f67fec87964c447fd493bcebe9b8810b12569034e7ab39",
+  "files": {
+    "CHANGELOG.md": {
+      "before_sha256": "e86588a055ee1111bfbd53b8bee70d96a4f32a6c7aa3d7edb00252bee4a597c5",
+      "after_sha256": "497815e087fb4706f4eee20d54a5739b41ce217a97a6864b3d2168f4333ecc62",
+      "origin": "publicux2 update"
+    },
+    "SARING_PROJECT_STATE.md": {
+      "before_sha256": "3f5a8d4fdac531bdc8f28ae9808e3da6545695c82999399f40782edd9f16ad56",
+      "after_sha256": "515df3298623769b8a1bef2c303765e160ab1f7896becf356554bd6cff67a041",
+      "origin": "publicux2 update"
+    },
+    "app.js": {
+      "before_sha256": "87bd27dc7a07a76dc702414995186cbbd62cded43330cdd7efa7371503fb0b01",
+      "after_sha256": "672551d8aa38f1f789a057e1a1e56f34dbd12c0c1ad323d538eb39f461887d00",
+      "origin": "publicux2 update"
+    },
+    "core.js": {
+      "before_sha256": "c565be1d42e02f8005d9c5ccdd01cd1a6f4cbe31a1b7c6ee28a22889822334cb",
+      "after_sha256": "6a7ba387b84247871cfa0b575e2608be2a299cac4d6a07bf23a03d56b40621be",
+      "origin": "publicux2 update"
+    },
+    "help-content-en.js": {
+      "before_sha256": "a143ad4da82ae6eb92045d180561bfffeeb95a1f23a7fa33b3404d1ca5677d1b",
+      "after_sha256": "5c04a609cfe01c866cf92608336748b6a5796b3b7ef4c35d0570a0f891c40fa7",
+      "origin": "publicux2 update"
+    },
+    "help-content.js": {
+      "before_sha256": "8aa86c4bd6cfbeb3968cec2873bbb143fc2efe697350a12e1727e135fb6c1049",
+      "after_sha256": "4d301c2426d30c5dee09023213bc101b4e48a7b3930043121c3d2fa433a29079",
+      "origin": "publicux2 update"
+    },
+    "i18n.js": {
+      "before_sha256": "4329b6f90114f93838228447689c6835a5c76a833f5152bb57838980c665a0bc",
+      "after_sha256": "9d1969c57792eed550a2243c3e0b4899c368b2c61bd739186b3d293e5fc66720",
+      "origin": "publicux2 update"
+    },
+    "index.html": {
+      "before_sha256": "3699631cce151839f29dd891e6e74f0ceaed751b9b3bd942dd6d8efa7e24e60c",
+      "after_sha256": "a94a1706549ff3c4960cdd72745658411ff9d627ac9a3b55f1188e86f65588a2",
+      "origin": "publicux2 update"
+    },
+    "nutrition-tools.js": {
+      "before_sha256": "deb601391dde5a7d96b415d990b124508c5d3a885d89740b35df6aae0691f860",
+      "after_sha256": "0d3609b3e52c4a75cf4bdf73e6345e02f1bd09cf8dcf93c9b96079ddbd02c1d0",
+      "origin": "full archive"
+    },
+    "package.json": {
+      "before_sha256": "bb5351589b1e5b13c9c83e9aa78df0788835cd157d153a2f9b23fd01788a06f2",
+      "after_sha256": "d61e2c15e0e395e34b36967aff858c5f27fa29baa87dc777f409e7fed4c95ba2",
+      "origin": "publicux2 update"
+    },
+    "style.css": {
+      "before_sha256": "ef1cd3d51233c73cb01dc807d44afc94a0c499dfc2c61fe167bb3c2c4c050518",
+      "after_sha256": "833e314f891adf4bbba67b14e24eaf0963b6eb0bd905150ad10986178efa1812",
+      "origin": "publicux2 update"
+    },
+    "sw.js": {
+      "before_sha256": "532ae752c53b4d3644a8150b4d114300ad7aa2c3c489c00edab053dbcde7af3e",
+      "after_sha256": "7351299939f168278bf3f79be7ab4eff10743ab6c7a4d1d98975ca42638f3952",
+      "origin": "publicux2 update"
+    }
+  },
+  "runtime": "NOT_RUN",
+  "domain_review": "NOT_RUN"
+}
